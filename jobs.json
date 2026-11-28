@@ -6052,7 +6052,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-11-28",
-   "closedStreak": 152
+   "closedStreak": 153
   },
   {
    "id": "681b5a5acb",
@@ -9040,7 +9040,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-11-28",
-   "closedStreak": 85
+   "closedStreak": 86
   },
   {
    "id": "bad760ffba",
@@ -11884,6 +11884,27 @@
    "reason": "no longer in the employer's job feed",
    "feed": "greenhouse:gongio",
    "notInFeed": "2026-11-28"
+  },
+  {
+   "id": "4655fedd2b",
+   "kind": "review",
+   "company": "Micron",
+   "title": "Senior Manager, Talent Acquisition",
+   "location": "Hiroshima - Fab 15, Japan, Japan",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
+   "comp": "",
+   "added": "2026-11-28",
+   "status": "live",
+   "lastChecked": "2026-11-28",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "workday:micron:External",
+   "inFeed": "2026-11-28",
+   "pageTitle": "Senior Manager, Talent Acquisition",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-11-28",
+   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
   }
  ]
 }
