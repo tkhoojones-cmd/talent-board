@@ -2474,9 +2474,9 @@
    "url": "https://careers-jobyaviation.icims.com/jobs/4912/talent-acquisition-lead-(head-of-ta)/job",
    "comp": "",
    "added": "2026-10-09",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-11-29",
-   "reason": null,
+   "reason": "title mismatch: we have 'Talent Acquisition Lead (Head of TA)', page says 'Careers | Joby Aviation'",
    "feed": "icims:careers-jobyaviation",
    "inFeed": "2026-11-29",
    "closedStreak": 0
@@ -3819,7 +3819,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-11-29",
-   "pageLocation": "Location: US, Tennessee, Memphis"
+   "pageLocation": "Location: US, Mississippi, Jackson"
   },
   {
    "id": "780a3e80f9",
@@ -6052,7 +6052,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-11-29",
-   "closedStreak": 157
+   "closedStreak": 158
   },
   {
    "id": "681b5a5acb",
@@ -7891,9 +7891,9 @@
    "url": "https://hubcareers-docusign.icims.com/jobs/30892/director%2c-talent-acquisition/job",
    "comp": "",
    "added": "2026-11-12",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-11-29",
-   "reason": null,
+   "reason": "title mismatch: we have 'Director, Talent Acquisition', page says 'DocuSign Careers'",
    "source": "feed",
    "feed": "icims:hubcareers-docusign",
    "inFeed": "2026-11-29",
@@ -8875,12 +8875,16 @@
    "title": "Director, People Business Partner - AMER Field Sales",
    "location": "",
    "url": "https://www.okta.com/company/careers/ga/director-people-business-partner-amer-field-sales-8406342/",
-   "comp": "",
+   "comp": "$219,000—$301,000",
    "added": "2026-11-14",
-   "status": "new",
+   "status": "live",
    "lastChecked": "2026-11-29",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "opened normally with an Apply control",
+   "closedStreak": 0,
+   "compMax": 301000,
+   "pageTitle": "Director, People Business Partner – AMER Field Sales",
+   "failStreak": 0,
+   "lastLive": "2026-11-29"
   },
   {
    "id": "e257a0a619",
@@ -9040,7 +9044,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-11-29",
-   "closedStreak": 90
+   "closedStreak": 91
   },
   {
    "id": "bad760ffba",
@@ -11937,27 +11941,6 @@
    "failStreak": 0,
    "lastLive": "2026-11-29",
    "pageLocation": "Alameda, CA"
-  },
-  {
-   "id": "4655fedd2b",
-   "kind": "review",
-   "company": "Micron",
-   "title": "Senior Manager, Talent Acquisition",
-   "location": "Hiroshima - Fab 15, Japan, Japan",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
-   "comp": "",
-   "added": "2026-11-29",
-   "status": "live",
-   "lastChecked": "2026-11-29",
-   "reason": "in the employer's job feed today and the page shows the role",
-   "source": "feed",
-   "feed": "workday:micron:External",
-   "inFeed": "2026-11-29",
-   "pageTitle": "Senior Manager, Talent Acquisition",
-   "closedStreak": 0,
-   "failStreak": 0,
-   "lastLive": "2026-11-29",
-   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
   }
  ]
 }
