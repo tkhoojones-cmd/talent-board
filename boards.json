@@ -319,9 +319,7 @@
   "insify",
   "findem",
   "q-ctrl",
-  "cohere",
-  "neednova",
-  "gametime"
+  "knownwell"
  ],
  "ashby": [
   "pylon-labs",
@@ -510,7 +508,8 @@
   "Gumloop",
   "rogo",
   "pano-ai",
-  "seccl"
+  "seccl",
+  "beaconsoftware"
  ],
  "workday": [
   {
@@ -779,8 +778,7 @@
   }
  ],
  "candidates": [
-  "Zinc",
-  "knownwell"
+  "cohere"
  ],
  "tried": {
   "UniUni": 1,
@@ -1273,7 +1271,7 @@
   "LarpGPT": 4,
   "VoltEdge": 4,
   "East 57th Street Partners": 4,
-  "Zinc": 3
+  "Zinc": 4
  },
  "dead": [
   "Slate Auto",
@@ -1753,7 +1751,8 @@
   "ORO Labs",
   "LarpGPT",
   "VoltEdge",
-  "East 57th Street Partners"
+  "East 57th Street Partners",
+  "Zinc"
  ],
  "workable": [
   "montera",
@@ -2400,9 +2399,8 @@
   "ashby:seccl": 0,
   "lever:findem": 0,
   "lever:q-ctrl": 0,
-  "lever:cohere": 2,
-  "lever:gametime": 2,
-  "lever:neednova": 2
+  "lever:knownwell": 1,
+  "ashby:beaconsoftware": 1
  },
  "names": {
   "rippling:uniuni": "UniUni",
@@ -2894,55 +2892,53 @@
  ],
  "successfactors": [],
  "feedFails": {
-  "greenhouse:admarketplaceinc": 281,
-  "greenhouse:notion": 281,
-  "greenhouse:marqeta": 281,
-  "greenhouse:alphahawaii": 281,
-  "lever:knownwell": 281,
-  "workday:walmart:WalmartExternal": 281,
-  "workday:comcast:Comcast_Careers": 281,
-  "workday:dell:External": 281,
-  "workday:qualcomm:External": 281,
-  "bigtech:microsoft": 281,
-  "bigtech:meta": 281,
-  "greenhouse:clickhouse": 266,
-  "greenhouse:visiersolutionsinc": 251,
-  "greenhouse:alignmenthealth": 250,
-  "lever:neednova": 196,
+  "greenhouse:admarketplaceinc": 282,
+  "greenhouse:notion": 282,
+  "greenhouse:marqeta": 282,
+  "greenhouse:alphahawaii": 282,
+  "lever:knownwell": 282,
+  "workday:walmart:WalmartExternal": 282,
+  "workday:comcast:Comcast_Careers": 282,
+  "workday:dell:External": 282,
+  "workday:qualcomm:External": 282,
+  "bigtech:microsoft": 282,
+  "bigtech:meta": 282,
+  "greenhouse:clickhouse": 267,
+  "greenhouse:visiersolutionsinc": 252,
+  "greenhouse:alignmenthealth": 251,
+  "lever:neednova": 197,
   "lever:wandb": 10,
-  "lever:cohere": 209,
-  "ashby:beaconsoftware": 177,
-  "greenhouse:rollstack": 176,
-  "greenhouse:iconiqcapital": 175,
+  "lever:cohere": 210,
+  "ashby:beaconsoftware": 178,
+  "greenhouse:rollstack": 177,
+  "greenhouse:iconiqcapital": 176,
   "recruitee:google": 3,
-  "greenhouse:generalcatalyst": 165,
-  "greenhouse:amplitude": 164,
-  "greenhouse:grammarly": 151,
-  "greenhouse:fireworksai": 151,
+  "greenhouse:generalcatalyst": 166,
+  "greenhouse:amplitude": 165,
+  "greenhouse:grammarly": 152,
+  "greenhouse:fireworksai": 152,
   "lever:mistral": 3,
-  "greenhouse:conductor": 115,
-  "lever:gametime": 115,
-  "greenhouse:beaconsoftware": 114,
-  "greenhouse:trmlabs": 114,
-  "greenhouse:turingportal": 114,
-  "greenhouse:interfaceai": 114,
-  "greenhouse:vannahealth": 112,
+  "greenhouse:conductor": 116,
+  "lever:gametime": 116,
+  "greenhouse:beaconsoftware": 115,
+  "greenhouse:trmlabs": 115,
+  "greenhouse:turingportal": 115,
+  "greenhouse:interfaceai": 115,
+  "greenhouse:vannahealth": 113,
   "rippling:elevationcapital": 9,
-  "greenhouse:changedotorgsourcing": 105,
-  "greenhouse:bedrockrobotics": 86,
-  "greenhouse:xplatform": 81,
+  "greenhouse:changedotorgsourcing": 106,
+  "greenhouse:bedrockrobotics": 87,
+  "greenhouse:xplatform": 82,
   "lever:netflix": 4,
-  "greenhouse:gigs": 77,
-  "greenhouse:cherryventures": 57,
-  "greenhouse:visier": 32,
-  "greenhouse:hightouch": 26,
-  "greenhouse:retool": 26,
-  "greenhouse:shapercapital": 17,
+  "greenhouse:gigs": 78,
+  "greenhouse:cherryventures": 58,
+  "greenhouse:visier": 33,
+  "greenhouse:hightouch": 27,
+  "greenhouse:retool": 27,
+  "greenhouse:shapercapital": 18,
   "lever:kraken": 3,
-  "greenhouse:hotwireprus": 4,
-  "greenhouse:spacex": 1,
-  "lever:palantir": 1,
-  "lever:jobgether": 1
+  "greenhouse:hotwireprus": 5,
+  "lever:jobgether": 2
  },
  "registry": {
   "workday:adobe": {
