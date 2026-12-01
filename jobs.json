@@ -1277,16 +1277,17 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-01",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: job is no longer); last confirmed 2026-12-01",
    "source": "feed",
    "feed": "workable:montera",
    "inFeed": "2026-12-01",
    "pageTitle": "Vice President, People",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-01",
    "pageLocation": "Remote",
-   "compMax": 325000
+   "compMax": 325000,
+   "notInFeed": "2026-12-01"
   },
   {
    "id": "ed6aa9aa1e",
@@ -3819,7 +3820,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-01",
-   "pageLocation": "Location: US, New York, New York"
+   "pageLocation": "Location: US, South Carolina, West Columbia"
   },
   {
    "id": "780a3e80f9",
@@ -6054,7 +6055,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-01",
-   "closedStreak": 168
+   "closedStreak": 169
   },
   {
    "id": "681b5a5acb",
@@ -6301,16 +6302,17 @@
    "added": "2026-11-03",
    "status": "live",
    "lastChecked": "2026-12-01",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-01",
    "source": "feed",
    "feed": "ashby:amplitude",
    "inFeed": "2026-12-01",
    "compMax": 476000,
    "pageTitle": "Head of Global Total Rewards",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-01",
-   "pageLocation": "San Francisco, California, United States"
+   "pageLocation": "San Francisco, California, United States",
+   "notInFeed": "2026-12-01"
   },
   {
    "id": "98e09a6157",
@@ -6781,9 +6783,9 @@
    "url": "https://job-boards.greenhouse.io/atoms/jobs/8891489002",
    "comp": "$200,000 - $240,000",
    "added": "2026-11-08",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-01",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "redirected to board with error=true",
    "source": "feed",
    "feed": "greenhouse:atoms",
    "inFeed": "2026-12-01",
@@ -6792,7 +6794,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-01",
-   "pageLocation": "Seattle, Washington"
+   "pageLocation": "Seattle, Washington",
+   "notInFeed": "2026-12-01"
   },
   {
    "id": "d81ad70f45",
@@ -6803,9 +6806,9 @@
    "url": "https://job-boards.greenhouse.io/atoms/jobs/8891480002",
    "comp": "$200,000 - $250,000",
    "added": "2026-11-08",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-01",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "redirected to board with error=true",
    "source": "feed",
    "feed": "greenhouse:atoms",
    "inFeed": "2026-12-01",
@@ -6814,7 +6817,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-01",
-   "pageLocation": "San Francisco"
+   "pageLocation": "San Francisco",
+   "notInFeed": "2026-12-01"
   },
   {
    "id": "a9b3ec9de8",
@@ -9046,7 +9050,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-01",
-   "closedStreak": 101
+   "closedStreak": 102
   },
   {
    "id": "bad760ffba",
@@ -12002,8 +12006,8 @@
    "added": "2026-12-01",
    "status": "unverifiable",
    "lastChecked": "2026-12-01",
-   "reason": "HTTP 403",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "9c1d2ece1e",
@@ -12036,6 +12040,114 @@
    "reason": "no longer in the employer's job feed",
    "feed": "greenhouse:quantumspacellc",
    "notInFeed": "2026-12-01"
+  },
+  {
+   "id": "a08c8a53a2",
+   "kind": "review",
+   "company": "Neko Health",
+   "title": "Leadership Talent Acquisition Lead",
+   "location": "London / New York / Stockholm",
+   "url": "https://jobs.ashbyhq.com/neko-health/2f5fdc97-b43c-47b6-b138-7b62dbeafefe",
+   "comp": "$256.5K – $313.5K",
+   "added": "2026-12-01",
+   "status": "live",
+   "lastChecked": "2026-12-01",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:neko-health",
+   "inFeed": "2026-12-01",
+   "compMax": 313500,
+   "pageTitle": "Leadership Talent Acquisition Lead",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-01",
+   "pageLocation": "London, United Kingdom"
+  },
+  {
+   "id": "f7b5e59416",
+   "kind": "role",
+   "company": "Raydar",
+   "title": "Head of People",
+   "location": "San Francisco, California, United States",
+   "url": "https://apply.workable.com/raydar/j/B676BA509A/",
+   "comp": "$180K to $230K",
+   "added": "2026-12-01",
+   "status": "live",
+   "lastChecked": "2026-12-01",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "workable:raydar",
+   "inFeed": "2026-12-01",
+   "compMax": 230000,
+   "pageTitle": "Head of People",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-01",
+   "pageLocation": "San Francisco, California, United States"
+  },
+  {
+   "id": "4716310bce",
+   "kind": "ic",
+   "company": "Raydar",
+   "title": "Lead Technical Recruiter",
+   "location": "San Leandro, California, United States",
+   "url": "https://apply.workable.com/raydar/j/3C5F6B3B4C/",
+   "comp": "$150K to $200K",
+   "added": "2026-12-01",
+   "status": "live",
+   "lastChecked": "2026-12-01",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "workable:raydar",
+   "inFeed": "2026-12-01",
+   "compMax": 200000,
+   "pageTitle": "Lead Technical Recruiter",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-01",
+   "pageLocation": "San Leandro, California, United States"
+  },
+  {
+   "id": "2e0a8930e1",
+   "kind": "role",
+   "company": "Gilead",
+   "title": "Executive Director, Internal Communications & Employee Engagement",
+   "location": "United States - California - Foster City",
+   "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Executive-Director--Internal-Communications---Employee-Engagement_R0056739-2",
+   "comp": "",
+   "added": "2026-12-01",
+   "status": "live",
+   "lastChecked": "2026-12-01",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "workday:gilead:gileadcareers",
+   "inFeed": "2026-12-01",
+   "pageTitle": "Executive Director, Internal Communications &amp; Employee Engagement",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-01",
+   "pageLocation": "US - CA - Foster City, United States of America"
+  },
+  {
+   "id": "4655fedd2b",
+   "kind": "review",
+   "company": "Micron",
+   "title": "Senior Manager, Talent Acquisition",
+   "location": "Hiroshima - Fab 15, Japan, Japan",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
+   "comp": "",
+   "added": "2026-12-01",
+   "status": "live",
+   "lastChecked": "2026-12-01",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "workday:micron:External",
+   "inFeed": "2026-12-01",
+   "pageTitle": "Senior Manager, Talent Acquisition",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-01",
+   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
   }
  ]
 }
