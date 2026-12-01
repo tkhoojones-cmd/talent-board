@@ -267,7 +267,8 @@
   "testlio",
   "rondoenergy",
   "hotwireprus",
-  "quantumspacellc"
+  "quantumspacellc",
+  "isomorphiclabs"
  ],
  "lever": [
   "zoox",
@@ -320,7 +321,6 @@
   "insify",
   "findem",
   "q-ctrl",
-  "knownwell",
   "gametime",
   "cohere",
   "neednova",
@@ -513,8 +513,7 @@
   "Gumloop",
   "rogo",
   "pano-ai",
-  "seccl",
-  "beaconsoftware"
+  "seccl"
  ],
  "workday": [
   {
@@ -784,11 +783,9 @@
  ],
  "candidates": [
   "Luna Grill",
-  "Luminary Cloud",
-  "Isomorphic Labs",
   "Kepler Communications",
-  "Merlin Labs",
-  "Vitrivax"
+  "Vitrivax",
+  "knownwell"
  ],
  "tried": {
   "UniUni": 1,
@@ -1282,7 +1279,9 @@
   "VoltEdge": 4,
   "East 57th Street Partners": 4,
   "Zinc": 4,
-  "Luna Grill": 1
+  "Luna Grill": 2,
+  "Vitrivax": 1,
+  "Kepler Communications": 1
  },
  "dead": [
   "Slate Auto",
@@ -1803,7 +1802,8 @@
   "hyperlayer",
   "pathos",
   "lyte",
-  "spectrocloud"
+  "spectrocloud",
+  "luminarycloud"
  ],
  "smartrecruiters": [
   "glean",
@@ -2410,11 +2410,13 @@
   "ashby:seccl": 0,
   "lever:findem": 0,
   "lever:q-ctrl": 0,
-  "lever:knownwell": 2,
-  "ashby:beaconsoftware": 2,
-  "lever:gametime": 1,
-  "lever:cohere": 1,
-  "lever:neednova": 1
+  "lever:gametime": 2,
+  "lever:cohere": 2,
+  "lever:neednova": 2,
+  "greenhouse:quantumspacellc": 0,
+  "greenhouse:isomorphiclabs": 0,
+  "rippling:luminarycloud": 0,
+  "lever:nominal": 0
  },
  "names": {
   "rippling:uniuni": "UniUni",
@@ -2873,7 +2875,10 @@
   "workable:ellison-institute-of-technology": "Ellison Institute of Technology",
   "lever:insify": "Insify",
   "ashby:seccl": "Seccl",
-  "lever:q-ctrl": "Q-CTRL"
+  "lever:q-ctrl": "Q-CTRL",
+  "greenhouse:isomorphiclabs": "Isomorphic Labs",
+  "lever:merlinlabs": "Merlin Labs",
+  "rippling:luminarycloud": "Luminary Cloud"
  },
  "icims": [
   "careers-uhnjcareers",
@@ -2906,52 +2911,52 @@
  ],
  "successfactors": [],
  "feedFails": {
-  "greenhouse:admarketplaceinc": 283,
-  "greenhouse:notion": 283,
-  "greenhouse:marqeta": 283,
-  "greenhouse:alphahawaii": 283,
-  "lever:knownwell": 283,
-  "workday:walmart:WalmartExternal": 283,
-  "workday:comcast:Comcast_Careers": 283,
-  "workday:dell:External": 283,
-  "workday:qualcomm:External": 283,
-  "bigtech:microsoft": 283,
-  "bigtech:meta": 283,
-  "greenhouse:clickhouse": 268,
-  "greenhouse:visiersolutionsinc": 253,
-  "greenhouse:alignmenthealth": 252,
-  "lever:neednova": 198,
+  "greenhouse:admarketplaceinc": 284,
+  "greenhouse:notion": 284,
+  "greenhouse:marqeta": 284,
+  "greenhouse:alphahawaii": 284,
+  "lever:knownwell": 284,
+  "workday:walmart:WalmartExternal": 284,
+  "workday:comcast:Comcast_Careers": 284,
+  "workday:dell:External": 284,
+  "workday:qualcomm:External": 284,
+  "bigtech:microsoft": 284,
+  "bigtech:meta": 284,
+  "greenhouse:clickhouse": 269,
+  "greenhouse:visiersolutionsinc": 254,
+  "greenhouse:alignmenthealth": 253,
+  "lever:neednova": 199,
   "lever:wandb": 10,
-  "lever:cohere": 211,
-  "ashby:beaconsoftware": 179,
-  "greenhouse:rollstack": 178,
-  "greenhouse:iconiqcapital": 177,
+  "lever:cohere": 212,
+  "ashby:beaconsoftware": 180,
+  "greenhouse:rollstack": 179,
+  "greenhouse:iconiqcapital": 178,
   "recruitee:google": 3,
-  "greenhouse:generalcatalyst": 167,
-  "greenhouse:amplitude": 166,
-  "greenhouse:grammarly": 153,
-  "greenhouse:fireworksai": 153,
+  "greenhouse:generalcatalyst": 168,
+  "greenhouse:amplitude": 167,
+  "greenhouse:grammarly": 154,
+  "greenhouse:fireworksai": 154,
   "lever:mistral": 3,
-  "greenhouse:conductor": 117,
-  "lever:gametime": 117,
-  "greenhouse:beaconsoftware": 116,
-  "greenhouse:trmlabs": 116,
-  "greenhouse:turingportal": 116,
-  "greenhouse:interfaceai": 116,
-  "greenhouse:vannahealth": 114,
+  "greenhouse:conductor": 118,
+  "lever:gametime": 118,
+  "greenhouse:beaconsoftware": 117,
+  "greenhouse:trmlabs": 117,
+  "greenhouse:turingportal": 117,
+  "greenhouse:interfaceai": 117,
+  "greenhouse:vannahealth": 115,
   "rippling:elevationcapital": 9,
-  "greenhouse:changedotorgsourcing": 107,
-  "greenhouse:bedrockrobotics": 88,
-  "greenhouse:xplatform": 83,
+  "greenhouse:changedotorgsourcing": 108,
+  "greenhouse:bedrockrobotics": 89,
+  "greenhouse:xplatform": 84,
   "lever:netflix": 4,
-  "greenhouse:gigs": 79,
-  "greenhouse:cherryventures": 59,
-  "greenhouse:visier": 34,
-  "greenhouse:hightouch": 28,
-  "greenhouse:retool": 28,
-  "greenhouse:shapercapital": 19,
+  "greenhouse:gigs": 80,
+  "greenhouse:cherryventures": 60,
+  "greenhouse:visier": 35,
+  "greenhouse:hightouch": 29,
+  "greenhouse:retool": 29,
+  "greenhouse:shapercapital": 20,
   "lever:kraken": 3,
-  "greenhouse:hotwireprus": 6
+  "greenhouse:hotwireprus": 7
  },
  "registry": {
   "workday:adobe": {
