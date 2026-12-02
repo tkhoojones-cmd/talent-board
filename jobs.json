@@ -63,7 +63,7 @@
    "lastLive": "2026-10-12",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-10-12",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "4b22290326",
@@ -124,7 +124,7 @@
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "pageTitle": "VP Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-02",
    "feed": "workday:adventhealth:AH_External_Career_Site",
    "inFeed": "2026-12-02"
@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-02"
@@ -390,13 +390,13 @@
    "comp": "",
    "added": "2026-10-07",
    "status": "live",
-   "lastChecked": "2026-12-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
+   "lastChecked": "2026-12-02",
+   "reason": "opened normally with an Apply control",
    "pageLocation": "St Louis Park, MN, US, United States of America",
    "pageTitle": "Vice President, Human Resources",
    "closedStreak": 0,
-   "failStreak": 2,
-   "lastLive": "2026-12-01",
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-01"
   },
@@ -712,7 +712,7 @@
    "pageLocation": "US - CA - Foster City, United States of America",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-10-12",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "36eaa7fe3a",
@@ -725,11 +725,11 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-01",
    "source": "feed",
    "pageTitle": "VP Talent Acquisition",
-   "closedStreak": 0,
-   "failStreak": 2,
+   "closedStreak": 1,
+   "failStreak": 3,
    "lastLive": "2026-12-01",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "feed": "workday:adventhealth:AH_External_Career_Site",
@@ -1244,7 +1244,7 @@
    "inFeed": "2026-12-02",
    "pageTitle": "VP, Learning and Development",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-01",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America"
   },
@@ -1334,7 +1334,7 @@
    "closedStreak": 0,
    "compMax": 395000,
    "pageTitle": "SVP, IT &amp; HR Service Sales",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-01",
    "pageLocation": "Illinois - Chicago, United States of America"
   },
@@ -1422,7 +1422,7 @@
    "inFeed": "2026-12-01",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-02",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000
@@ -1460,13 +1460,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-12-01",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
   },
@@ -3115,7 +3115,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-18",
    "pageLocation": "Austin, TX, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "17c9428719",
@@ -3611,13 +3611,13 @@
    "added": "2026-10-13",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
    "source": "feed",
    "feed": "workday:sunlife:Experienced-Jobs",
    "inFeed": "2026-12-01",
    "pageTitle": "VP, Head of Talent Management &amp; Learning",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "pageLocation": "Sun Life Indonesia - HO, Indonesia"
   },
@@ -3825,7 +3825,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-02",
-   "pageLocation": "Location: US, Pennsylvania, Carlisle"
+   "pageLocation": "Location: US, South Carolina, West Columbia"
   },
   {
    "id": "780a3e80f9",
@@ -5004,13 +5004,13 @@
    "added": "2026-10-23",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
@@ -5319,7 +5319,7 @@
    "inFeed": "2026-12-01",
    "pageTitle": "Head of Early Career Talent for Banking",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-02",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -6061,7 +6061,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-02",
-   "closedStreak": 171
+   "closedStreak": 172
   },
   {
    "id": "681b5a5acb",
@@ -6884,7 +6884,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-12",
    "pageLocation": "144039-NC-550 S Tryon, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "c5ec59b861",
@@ -9056,7 +9056,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-02",
-   "closedStreak": 104
+   "closedStreak": 105
   },
   {
    "id": "bad760ffba",
@@ -9097,7 +9097,7 @@
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-01",
    "pageLocation": "Toronto, Canada"
   },
@@ -9609,14 +9609,14 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-12-02",
    "compMax": 374400,
    "pageTitle": "VP, Employee Success Business Partner - Applications &amp; Marketing",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "pageLocation": "Washington - Seattle, United States of America"
   },
@@ -9735,7 +9735,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-27",
    "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "91ec92b6dd",
@@ -11748,9 +11748,9 @@
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Alabang-Muntinlupa-City/Sr-Manager--Recruiting_R1006572",
    "comp": "",
    "added": "2026-11-27",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:capitalone:Capital_One",
    "inFeed": "2026-12-01",
@@ -11758,7 +11758,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-02",
-   "pageLocation": "Alabang, Muntinlupa City, Philippines"
+   "pageLocation": "Alabang, Muntinlupa City, Philippines",
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "0fde3f3a72",
@@ -12127,9 +12128,9 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Executive-Director--Internal-Communications---Employee-Engagement_R0056739-2",
    "comp": "",
    "added": "2026-12-01",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-01",
@@ -12137,7 +12138,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-02",
-   "pageLocation": "US - CA - Foster City, United States of America"
+   "pageLocation": "US - CA - Foster City, United States of America",
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "809c7b3585",
