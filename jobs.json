@@ -42,7 +42,7 @@
    "feed": "lever:minesense",
    "inFeed": "2026-11-19",
    "compMax": 200000,
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "ad81226139",
@@ -107,7 +107,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "aba406458f",
@@ -120,14 +120,14 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "pageTitle": "VP Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "feed": "workday:adventhealth:AH_External_Career_Site",
-   "inFeed": "2026-12-01"
+   "inFeed": "2026-12-02"
   },
   {
    "id": "a1c305e260",
@@ -190,7 +190,7 @@
    "lastLive": "2026-10-21",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "5a4e8ab135",
@@ -210,7 +210,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-26",
    "feed": "workday:manh:External",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "d8a44c471f",
@@ -243,13 +243,13 @@
    "comp": "",
    "added": "2026-10-07",
    "status": "live",
-   "lastChecked": "2026-12-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
+   "lastChecked": "2026-12-02",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
-   "lastLive": "2026-12-01",
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-02"
   },
@@ -293,7 +293,7 @@
    "lastLive": "2026-10-25",
    "feed": "workday:synchronyfinancial:careers",
    "inFeed": "2026-10-25",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "a603a39037",
@@ -356,7 +356,7 @@
    "lastLive": "2026-10-09",
    "feed": "workday:wwecorp:wwecorp",
    "inFeed": "2026-10-08",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "ff2cd61018",
@@ -395,7 +395,7 @@
    "pageLocation": "St Louis Park, MN, US, United States of America",
    "pageTitle": "Vice President, Human Resources",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-01",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-01"
@@ -646,7 +646,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "a863d6b8a3",
@@ -668,7 +668,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "da087f01eb",
@@ -690,7 +690,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "aa800c87a5",
@@ -729,11 +729,11 @@
    "source": "feed",
    "pageTitle": "VP Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-01",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "feed": "workday:adventhealth:AH_External_Career_Site",
-   "inFeed": "2026-12-01"
+   "inFeed": "2026-12-02"
   },
   {
    "id": "fa36168b71",
@@ -1214,9 +1214,9 @@
    "url": "https://manh.wd5.myworkdayjobs.com/External/job/Atlanta-GA/Senior-Director-Talent-Management_16995",
    "comp": "",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
+   "status": "closed",
+   "lastChecked": "2026-12-02",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-01",
@@ -1224,7 +1224,8 @@
    "closedStreak": 0,
    "failStreak": 1,
    "lastLive": "2026-12-01",
-   "pageLocation": "Atlanta, GA, United States of America"
+   "pageLocation": "Atlanta, GA, United States of America",
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "857490b7a7",
@@ -1240,10 +1241,10 @@
    "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
    "source": "feed",
    "feed": "workday:adventhealth:AH_External_Career_Site",
-   "inFeed": "2026-12-01",
+   "inFeed": "2026-12-02",
    "pageTitle": "VP, Learning and Development",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-01",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America"
   },
@@ -1313,7 +1314,7 @@
    "lastLive": "2026-10-13",
    "pageLocation": "Washington - Seattle, United States of America",
    "compMax": 374400,
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "a4354e0d23",
@@ -1329,11 +1330,11 @@
    "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
-   "inFeed": "2026-12-01",
+   "inFeed": "2026-12-02",
    "closedStreak": 0,
    "compMax": 395000,
    "pageTitle": "SVP, IT &amp; HR Service Sales",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-01",
    "pageLocation": "Illinois - Chicago, United States of America"
   },
@@ -1346,9 +1347,9 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Director--Talent-Attraction_JR362987",
    "comp": "$164,000 - $261,500",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-10-22",
@@ -1358,7 +1359,7 @@
    "lastLive": "2026-10-22",
    "pageLocation": "Texas - Dallas, United States of America",
    "compMax": 261500,
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "19d343af88",
@@ -1369,9 +1370,9 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Director--Talent-Attraction_JR363191",
    "comp": "",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-10-22",
@@ -1380,7 +1381,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-22",
    "pageLocation": "Canada - Toronto, Canada",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "a1a909b213",
@@ -1415,13 +1416,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-01",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000
@@ -3069,7 +3070,7 @@
    "failStreak": 4,
    "lastLive": "2026-10-12",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "5691de0d78",
@@ -3609,15 +3610,15 @@
    "comp": "",
    "added": "2026-10-13",
    "status": "live",
-   "lastChecked": "2026-12-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
+   "lastChecked": "2026-12-02",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:sunlife:Experienced-Jobs",
    "inFeed": "2026-12-01",
    "pageTitle": "VP, Head of Talent Management &amp; Learning",
    "closedStreak": 0,
-   "failStreak": 1,
-   "lastLive": "2026-12-01",
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
    "pageLocation": "Sun Life Indonesia - HO, Indonesia"
   },
   {
@@ -3764,15 +3765,15 @@
    "comp": "",
    "added": "2026-10-14",
    "status": "live",
-   "lastChecked": "2026-12-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
+   "lastChecked": "2026-12-02",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 1,
-   "lastLive": "2026-12-01",
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
   {
@@ -3942,7 +3943,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-04",
    "pageLocation": "Stamford Hub, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "1ced805f29",
@@ -4140,9 +4141,9 @@
    "url": "https://jobs.smartrecruiters.com/servicenow/744000156131909",
    "comp": "$192,400 to $336,700",
    "added": "2026-10-17",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "no Apply control found",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "smartrecruiters:servicenow",
    "inFeed": "2026-10-27",
@@ -5002,15 +5003,15 @@
    "comp": "",
    "added": "2026-10-23",
    "status": "live",
-   "lastChecked": "2026-12-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
+   "lastChecked": "2026-12-02",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 1,
-   "lastLive": "2026-12-01",
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
   {
@@ -5312,13 +5313,13 @@
    "added": "2026-10-26",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
    "pageTitle": "Head of Early Career Talent for Banking",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -5495,7 +5496,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-23",
    "pageLocation": "TP HIDDEN RIVER CORP CENTER, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "90d4152585",
@@ -6060,7 +6061,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-02",
-   "closedStreak": 170
+   "closedStreak": 171
   },
   {
    "id": "681b5a5acb",
@@ -6088,9 +6089,9 @@
    "url": "https://www.salesloft.com/company/careers?gh_jid=8328765",
    "comp": "",
    "added": "2026-11-01",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "no Apply control found",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "greenhouse:salesloft",
    "inFeed": "2026-11-17",
@@ -9055,7 +9056,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-02",
-   "closedStreak": 103
+   "closedStreak": 104
   },
   {
    "id": "bad760ffba",
@@ -9096,7 +9097,7 @@
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-01",
    "pageLocation": "Toronto, Canada"
   },
@@ -9608,10 +9609,10 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
-   "inFeed": "2026-12-01",
+   "inFeed": "2026-12-02",
    "compMax": 374400,
    "pageTitle": "VP, Employee Success Business Partner - Applications &amp; Marketing",
    "closedStreak": 0,
@@ -10046,9 +10047,9 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Employee-Success-M-A-PMO--Senior-Director_JR368187",
    "comp": "$181,700 - $304,700",
    "added": "2026-11-20",
-   "status": "live",
-   "lastChecked": "2026-12-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
+   "status": "closed",
+   "lastChecked": "2026-12-02",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-12-01",
@@ -10057,7 +10058,8 @@
    "closedStreak": 0,
    "failStreak": 1,
    "lastLive": "2026-12-01",
-   "pageLocation": "California - San Francisco, United States of America"
+   "pageLocation": "California - San Francisco, United States of America",
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "83428d5a28",
@@ -11583,9 +11585,9 @@
    "url": "https://apply.workable.com/hadley-designs/jobs/view/B66ADD6524.md",
    "comp": "",
    "added": "2026-11-25",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "looked closed once, rechecking: HTTP 404",
+   "reason": "no longer in the employer's job feed",
    "feed": "workable:hadley-designs",
    "notInFeed": "2026-12-02",
    "closedStreak": 1
@@ -12126,15 +12128,15 @@
    "comp": "",
    "added": "2026-12-01",
    "status": "live",
-   "lastChecked": "2026-12-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-01",
+   "lastChecked": "2026-12-02",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-01",
    "pageTitle": "Executive Director, Internal Communications &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 1,
-   "lastLive": "2026-12-01",
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
@@ -12203,110 +12205,6 @@
    "pageLocation": "New York, New York, United States"
   },
   {
-   "id": "0313fdc598",
-   "kind": "role",
-   "company": "Greenhouse",
-   "title": "VP, Talent",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/greenhouse/jobs/7875615",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "2aeafd75a9",
-   "kind": "role",
-   "company": "Baidu USA",
-   "title": "Head of Human Resources",
-   "location": "Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/baidu/jobs/7344738",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "531a97dadb",
-   "kind": "role",
-   "company": "Wellist",
-   "title": "Chief People Officer (Operator CPO – Hands-On Builder)",
-   "location": "Boston, MA (hybrid)",
-   "url": "https://job-boards.greenhouse.io/wellist/jobs/8431772002",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "29bbdea91b",
-   "kind": "role",
-   "company": "Conductor",
-   "title": "Head of Human Resources",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/conductor/jobs/7078709",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "91430c9eb0",
-   "kind": "role",
-   "company": "GitLab",
-   "title": "Senior Director, People Business Partner",
-   "location": "Remote, US",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8592710002",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "4832d87e8c",
-   "kind": "role",
-   "company": "VRChat",
-   "title": "Head of Talent",
-   "location": "",
-   "url": "https://jobs.lever.co/vrchat/05229da3-4145-402d-b4ae-2d9a1157b796",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "318ae62486",
-   "kind": "role",
-   "company": "Gametime",
-   "title": "Chief People Officer",
-   "location": "Remote",
-   "url": "https://jobs.lever.co/gametime/6710eb48-3de8-4f37-b272-7a321d76e1c9",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b09f63a10a",
-   "kind": "role",
-   "company": "People.ai",
-   "title": "VP of People",
-   "location": "",
-   "url": "https://jobs.lever.co/people-ai/145cfacf-3f14-4d32-8a63-8b04c7e83908",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
    "id": "c3c5c4a921",
    "kind": "role",
    "company": "OpenAI",
@@ -12315,61 +12213,10 @@
    "url": "https://openai.com/careers/director-people-operations-san-francisco/",
    "comp": "",
    "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "c6cb579ebe",
-   "kind": "role",
-   "company": "Uber",
-   "title": "Sr Director, Global Head of People Partner",
-   "location": "San Francisco, CA / New York, NY",
-   "url": "https://jobs.uber.com/en/jobs/300223/",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "95e4c395a3",
-   "kind": "role",
-   "company": "Etsy",
-   "title": "Director, People Systems and Technology",
-   "location": "New York, NY",
-   "url": "https://careers.etsy.com/jobs/director-people-systems-and-technology-new-york-united-states",
-   "comp": "$183K – $237K",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "6f188bf006",
-   "kind": "role",
-   "company": "Expedia Group",
-   "title": "Talent Strategy Partner, Senior Director",
-   "location": "Seattle, WA (hybrid)",
-   "url": "https://careers.expediagroup.com/job/talent-strategy-partner-senior-director/seattle-wa/R-105725/",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "8cb8945dbc",
-   "kind": "role",
-   "company": "Expedia Group",
-   "title": "Director, HR Business Partner (Product & Tech)",
-   "location": "Seattle, WA",
-   "url": "https://careers.expediagroup.com/job/director-hr-business-partner-product-amp-tech/seattle-WA/R-98794",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-02",
+   "reason": "HTTP 403",
+   "closedStreak": 0
   },
   {
    "id": "81dad81b16",
@@ -12380,100 +12227,31 @@
    "url": "https://careers.expediagroup.com/job/director-global-compensation/seattle-wa/R-107344/",
    "comp": "",
    "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-02",
+   "reason": "HTTP 410"
   },
   {
-   "id": "5f535bbdfd",
+   "id": "a17f2a79f2",
    "kind": "role",
-   "company": "Procore Technologies",
-   "title": "Director, Talent Operations & Analytics",
-   "location": "Austin, TX",
-   "url": "https://careers.procore.com/jobs/director-talent-operations-analytics-austin-tx-united-states",
-   "comp": "$172K – $237K",
+   "company": "Neko Health",
+   "title": "Director, People Operations ",
+   "location": "New York",
+   "url": "https://jobs.ashbyhq.com/neko-health/a206b5a4-3c3d-400f-8e19-3a5f2469eebf",
+   "comp": "$243K – $297K",
    "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "7ec1e0fbbf",
-   "kind": "role",
-   "company": "Procore Technologies",
-   "title": "Senior Director, People Partner",
-   "location": "Austin, TX",
-   "url": "https://careers.procore.com/jobs/senior-director-people-partner-austin-texas-united-states",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "2926cd2df5",
-   "kind": "role",
-   "company": "Procore Technologies",
-   "title": "Director People M&A and People Solutions",
-   "location": "Austin, TX / San Francisco, CA / New York, NY",
-   "url": "https://careers.procore.com/jobs/director-people-m-a-and-people-solutions-austin-texas-united-states-san-francisco-california-new-york",
-   "comp": "$220.8K – $303.6K",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "a4b4288775",
-   "kind": "role",
-   "company": "Klaviyo",
-   "title": "Senior Director, HRBPs (R&D)",
-   "location": "",
-   "url": "https://klaviyo.com/careers/jobs/5907440003",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "53d04cce36",
-   "kind": "role",
-   "company": "Asana",
-   "title": "Head of People Partners, R&D",
-   "location": "",
-   "url": "https://asana.com/jobs/apply/8072574",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "36d6241989",
-   "kind": "role",
-   "company": "Asana",
-   "title": "Head of Technical Recruiting",
-   "location": "Vancouver, BC",
-   "url": "https://asana.com/jobs/apply/8049872",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0a0747f1d1",
-   "kind": "role",
-   "company": "Art Gallery of Ontario",
-   "title": "Chief, People",
-   "location": "Toronto, ON",
-   "url": "https://jobs.jobvite.com/ago/job/od8oAfw3",
-   "comp": "",
-   "added": "2026-12-02",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-02",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:neko-health",
+   "inFeed": "2026-12-02",
+   "compMax": 297000,
+   "pageTitle": "Director, People Operations",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
+   "pageLocation": "New York, New York, United States"
   }
  ]
 }
