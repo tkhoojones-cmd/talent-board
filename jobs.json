@@ -391,11 +391,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
    "pageLocation": "St Louis Park, MN, US, United States of America",
    "pageTitle": "Vice President, Human Resources",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-02"
@@ -1245,7 +1245,8 @@
    "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-01",
-   "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America"
+   "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "23a69e1fb2",
@@ -1413,18 +1414,19 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Vice-President--Total-Rewards--Executive-Compensation_R-292621",
    "comp": "$221,000 - $353,000",
    "added": "2026-10-08",
-   "status": "live",
+   "status": "unverifiable",
    "lastChecked": "2026-12-02",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-02",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-02",
    "pageLocation": "Purchase, New York, United States of America",
-   "compMax": 353000
+   "compMax": 353000,
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "316397a1e0",
@@ -1459,13 +1461,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-12-01",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 0,
    "lastLive": "2026-12-02",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
   },
@@ -3825,7 +3827,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-02",
-   "pageLocation": "Location: US, Nebraska, Omaha"
+   "pageLocation": "Location: US, Pennsylvania, Carlisle"
   },
   {
    "id": "780a3e80f9",
@@ -4991,7 +4993,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-06",
    "pageLocation": "Minneapolis, MN, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "b4f71f5dd5",
@@ -5010,7 +5012,7 @@
    "inFeed": "2026-12-01",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-02",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
@@ -5311,15 +5313,15 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Banking_261002549",
    "comp": "",
    "added": "2026-10-26",
-   "status": "live",
+   "status": "unverifiable",
    "lastChecked": "2026-12-02",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
    "pageTitle": "Head of Early Career Talent for Banking",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-02",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -6061,7 +6063,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-02",
-   "closedStreak": 173
+   "closedStreak": 174
   },
   {
    "id": "681b5a5acb",
@@ -7848,7 +7850,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-02",
-   "pageLocation": "Redwood City, CA, United States"
+   "pageLocation": "Redwood City, CA"
   },
   {
    "id": "6405d7841a",
@@ -8909,8 +8911,8 @@
    "added": "2026-11-14",
    "status": "unverifiable",
    "lastChecked": "2026-12-02",
-   "reason": "no Apply control found",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: redirected away from the job: https://careers.hubspot.com/en/jobs/",
+   "closedStreak": 1
   },
   {
    "id": "70c21b464b",
@@ -9056,7 +9058,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-02",
-   "closedStreak": 106
+   "closedStreak": 107
   },
   {
    "id": "bad760ffba",
@@ -10008,13 +10010,13 @@
    "added": "2026-11-19",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: job is no longer); last confirmed 2026-12-02",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-11-19",
    "pageTitle": "Client & Employee Experience – Commercial Real Estate Sales Optimization - Vice President",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-02",
    "pageLocation": "New York, NY, United States"
   },
@@ -11131,15 +11133,16 @@
    "added": "2026-11-23",
    "status": "live",
    "lastChecked": "2026-12-02",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: This job has expired); last confirmed 2026-12-02",
    "source": "feed",
    "feed": "smartrecruiters:priviahealth",
    "inFeed": "2026-12-02",
    "compMax": 145000,
    "pageTitle": "Sorry, Internet Explorer 11 is no longer supported by SmartRecruiters",
-   "closedStreak": 0,
-   "failStreak": 0,
-   "lastLive": "2026-12-02"
+   "closedStreak": 1,
+   "failStreak": 1,
+   "lastLive": "2026-12-02",
+   "notInFeed": "2026-12-02"
   },
   {
    "id": "a2200fd8b0",
@@ -12262,10 +12265,10 @@
    "url": "https://jobs.intuit.com/job/mountain-view/director-performance-management-and-voice-of-employee/27595/69881001296",
    "comp": "",
    "added": "2026-12-02",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "1591b0782b",
@@ -12334,10 +12337,10 @@
    "url": "https://apply.workable.com/move-talent/jobs/view/D368650364",
    "comp": "",
    "added": "2026-12-02",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "ccb8adcc8a",
@@ -12348,10 +12351,10 @@
    "url": "https://apply.workable.com/move-talent/jobs/view/B76635BF90",
    "comp": "",
    "added": "2026-12-02",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-02",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "90f151ed23",
@@ -12367,6 +12370,92 @@
    "reason": "no longer in the employer's job feed",
    "feed": "greenhouse:adyen",
    "notInFeed": "2026-12-02"
+  },
+  {
+   "id": "4ed3fffc52",
+   "kind": "role",
+   "company": "Cloudflare",
+   "title": "Senior Director, Global HR Operations",
+   "location": "Hybrid",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8430872?gh_jid=8430872",
+   "comp": "",
+   "added": "2026-12-02",
+   "status": "live",
+   "lastChecked": "2026-12-02",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:cloudflare",
+   "inFeed": "2026-12-02",
+   "pageTitle": "Senior Director, Global HR Operations",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
+   "pageLocation": "Hybrid"
+  },
+  {
+   "id": "31a2932668",
+   "kind": "role",
+   "company": "attentive",
+   "title": "Director of Total Rewards ",
+   "location": "New York, NY (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/attentive/jobs/4530209009",
+   "comp": "$220,000 - $280,000",
+   "added": "2026-12-02",
+   "status": "live",
+   "lastChecked": "2026-12-02",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:attentive",
+   "inFeed": "2026-12-02",
+   "compMax": 280000,
+   "pageTitle": "Director of Total Rewards",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
+   "pageLocation": "New York, NY (Hybrid)"
+  },
+  {
+   "id": "dff0b2f6c8",
+   "kind": "role",
+   "company": "Evergreen Services Group",
+   "title": "Cedar Director of People",
+   "location": "Washington, D.C.",
+   "url": "https://job-boards.greenhouse.io/evergreenservicesgroup/jobs/4760248005",
+   "comp": "",
+   "added": "2026-12-02",
+   "status": "live",
+   "lastChecked": "2026-12-02",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:evergreenservicesgroup",
+   "inFeed": "2026-12-02",
+   "pageTitle": "Cedar Director of People",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
+   "pageLocation": "Washington, D.C."
+  },
+  {
+   "id": "7bf91b024e",
+   "kind": "role",
+   "company": "Rogo",
+   "title": "Talent Acquisition | Director of GTM Recruiting",
+   "location": "New York City",
+   "url": "https://jobs.ashbyhq.com/Rogo/91b2ceda-c980-4dda-b26e-ab060d62d6b0",
+   "comp": "$200K – $250K",
+   "added": "2026-12-02",
+   "status": "live",
+   "lastChecked": "2026-12-02",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:rogo",
+   "inFeed": "2026-12-02",
+   "compMax": 250000,
+   "pageTitle": "Talent Acquisition | Director of GTM Recruiting",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-02",
+   "pageLocation": "New York , New York, USA"
   }
  ]
 }
