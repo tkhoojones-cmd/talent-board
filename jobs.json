@@ -124,7 +124,7 @@
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "pageTitle": "VP Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-03",
    "feed": "workday:adventhealth:AH_External_Career_Site",
    "inFeed": "2026-12-03"
@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-03",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-03"
@@ -725,11 +725,11 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-03",
    "source": "feed",
    "pageTitle": "VP Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-03",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "feed": "workday:adventhealth:AH_External_Career_Site",
@@ -1222,10 +1222,9 @@
    "inFeed": "2026-12-03",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-03",
-   "pageLocation": "Atlanta, GA, United States of America",
-   "notInFeed": "2026-12-03"
+   "pageLocation": "Atlanta, GA, United States of America"
   },
   {
    "id": "857490b7a7",
@@ -1334,7 +1333,7 @@
    "closedStreak": 0,
    "compMax": 395000,
    "pageTitle": "SVP, IT &amp; HR Service Sales",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-03",
    "pageLocation": "Illinois - Chicago, United States of America"
   },
@@ -1392,9 +1391,9 @@
    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/VP-People--Enterprise-Operations_3147272-2",
    "comp": "",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-03",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:hp:ExternalCareerSite",
    "inFeed": "2026-10-12",
@@ -1403,7 +1402,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-12",
    "pageLocation": "TEX01 - Houston, Texas (TEX01), United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "f646f3ccf4",
@@ -1422,7 +1421,7 @@
    "inFeed": "2026-12-03",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-03",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000
@@ -1458,9 +1457,9 @@
    "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/VP--Wealth-Management-Recruiting---Prudential-Wealth-Advisors_R-125055-2",
    "comp": "",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-02",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
+   "status": "closed",
+   "lastChecked": "2026-12-03",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-12-01",
@@ -1468,7 +1467,8 @@
    "closedStreak": 0,
    "failStreak": 3,
    "lastLive": "2026-12-02",
-   "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
+   "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America",
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "3a8f938c9a",
@@ -2333,7 +2333,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-23",
    "pageLocation": "TEX01 - Houston, Texas (TEX01), United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "ca124f3fff",
@@ -2479,9 +2479,9 @@
    "url": "https://careers-jobyaviation.icims.com/jobs/4912/talent-acquisition-lead-(head-of-ta)/job?in_iframe=1",
    "comp": "",
    "added": "2026-10-09",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-03",
-   "reason": null,
+   "reason": "title mismatch: we have 'Talent Acquisition Lead (Head of TA)', page says 'Careers | Joby Aviation'",
    "feed": "icims:careers-jobyaviation",
    "inFeed": "2026-12-03",
    "closedStreak": 0
@@ -3092,7 +3092,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-15",
    "pageLocation": "Plaza, 751 Broad St., Newark, NJ, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "10f1577d88",
@@ -3765,9 +3765,9 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Operations-and-Technology_261000677",
    "comp": "",
    "added": "2026-10-14",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-03",
-   "reason": "opened normally with an Apply control",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
@@ -3775,7 +3775,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-03",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "cbb49c7758",
@@ -3826,7 +3827,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-03",
-   "pageLocation": "Location: US, Tennessee, Nashville"
+   "pageLocation": "Location: US, Tennessee, Memphis"
   },
   {
    "id": "780a3e80f9",
@@ -4646,9 +4647,9 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Product-Engineering--HR-Total-Rewards---C15---Director---C15---NEW-YORK_261001217",
    "comp": "",
    "added": "2026-10-21",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-03",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-10-29",
@@ -4657,7 +4658,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-29",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "639269755f",
@@ -5003,9 +5004,9 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Head-of-Talent-Planning_261003869",
    "comp": "",
    "added": "2026-10-23",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-03",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
@@ -5013,7 +5014,8 @@
    "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-02",
-   "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
+   "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada",
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "cb4033cd48",
@@ -5035,7 +5037,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-27",
    "pageLocation": "USA-SAN JOSE, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "6f188bf006",
@@ -5312,9 +5314,9 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Banking_261002549",
    "comp": "",
    "added": "2026-10-26",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-03",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-03",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
@@ -5322,7 +5324,8 @@
    "closedStreak": 0,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "bb485d4967",
@@ -6062,7 +6065,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-03",
-   "closedStreak": 177
+   "closedStreak": 178
   },
   {
    "id": "681b5a5acb",
@@ -7222,13 +7225,13 @@
    "url": "https://www.okta.com/company/careers/ga/director-people-business-partner-amer-field-sales-8282692/",
    "comp": "$219,000—$301,000",
    "added": "2026-11-11",
-   "status": "live",
-   "lastChecked": "2026-12-02",
-   "reason": "kept: last check failed (redirected to a different page: https://www.okta.com/company/careers/); last confirmed 2026-12-02",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-03",
+   "reason": "redirected to a different page: https://www.okta.com/company/careers/",
    "closedStreak": 0,
    "compMax": 301000,
    "pageTitle": "Director, People Business Partner – AMER Field Sales",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-02"
   },
   {
@@ -7904,9 +7907,9 @@
    "url": "https://hubcareers-docusign.icims.com/jobs/30892/director%2c-talent-acquisition/job?in_iframe=1",
    "comp": "",
    "added": "2026-11-12",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-03",
-   "reason": null,
+   "reason": "title mismatch: we have 'Director, Talent Acquisition', page says 'DocuSign Careers'",
    "source": "feed",
    "feed": "icims:hubcareers-docusign",
    "inFeed": "2026-12-03",
@@ -8890,13 +8893,13 @@
    "url": "https://www.okta.com/company/careers/ga/director-people-business-partner-amer-field-sales-8406342/",
    "comp": "$219,000—$301,000",
    "added": "2026-11-14",
-   "status": "live",
-   "lastChecked": "2026-12-02",
-   "reason": "kept: last check failed (redirected to a different page: https://www.okta.com/company/careers/); last confirmed 2026-12-02",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-03",
+   "reason": "redirected to a different page: https://www.okta.com/company/careers/",
    "closedStreak": 0,
    "compMax": 301000,
    "pageTitle": "Director, People Business Partner – AMER Field Sales",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-02"
   },
   {
@@ -9057,7 +9060,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-03",
-   "closedStreak": 110
+   "closedStreak": 111
   },
   {
    "id": "bad760ffba",
@@ -9100,8 +9103,7 @@
    "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-01",
-   "pageLocation": "Toronto, Canada",
-   "notInFeed": "2026-12-03"
+   "pageLocation": "Toronto, Canada"
   },
   {
    "id": "7dbaf70482",
@@ -9609,16 +9611,16 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Seattle/VP--Employee-Success-Business-Partner---Applications---Marketing_JR368178",
    "comp": "$212,700 - $374,400",
    "added": "2026-11-18",
-   "status": "live",
-   "lastChecked": "2026-12-02",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-03",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-12-03",
    "compMax": 374400,
    "pageTitle": "VP, Employee Success Business Partner - Applications &amp; Marketing",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-02",
    "pageLocation": "Washington - Seattle, United States of America"
   },
@@ -10051,14 +10053,14 @@
    "added": "2026-11-20",
    "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-03",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-12-03",
    "compMax": 304700,
    "pageTitle": "Employee Success M&amp;A PMO, Senior Director",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-03",
    "pageLocation": "California - San Francisco, United States of America",
    "notInFeed": "2026-12-03"
@@ -12135,13 +12137,13 @@
    "added": "2026-12-01",
    "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-03",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-03",
    "pageTitle": "Executive Director, Internal Communications &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-03",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -12219,10 +12221,12 @@
    "url": "https://jobs.ashbyhq.com/openai/23e9c4e8-bbfa-4af0-873a-b6f644cdc6e3",
    "comp": "",
    "added": "2026-12-02",
-   "status": "new",
+   "status": "closed",
    "lastChecked": "2026-12-03",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 0,
+   "feed": "ashby:openai",
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "81dad81b16",
