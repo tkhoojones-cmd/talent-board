@@ -120,11 +120,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-03",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "pageTitle": "VP Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-03",
    "feed": "workday:adventhealth:AH_External_Career_Site",
    "inFeed": "2026-12-03"
@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-03",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-03",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-03"
@@ -723,14 +723,14 @@
    "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/VP-Talent-Acquisition_R-0373281",
    "comp": "",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "pageTitle": "VP Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 4,
-   "lastLive": "2026-12-01",
+   "failStreak": 0,
+   "lastLive": "2026-12-03",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "feed": "workday:adventhealth:AH_External_Career_Site",
    "inFeed": "2026-12-03"
@@ -1222,9 +1222,10 @@
    "inFeed": "2026-12-03",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-03",
-   "pageLocation": "Atlanta, GA, United States of America"
+   "pageLocation": "Atlanta, GA, United States of America",
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "857490b7a7",
@@ -1333,7 +1334,7 @@
    "closedStreak": 0,
    "compMax": 395000,
    "pageTitle": "SVP, IT &amp; HR Service Sales",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-03",
    "pageLocation": "Illinois - Chicago, United States of America"
   },
@@ -1415,13 +1416,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-03",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-03",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-03",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000
@@ -1465,7 +1466,7 @@
    "inFeed": "2026-12-01",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-02",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
   },
@@ -3102,9 +3103,9 @@
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Director--Talent-Acquisition_REF089374W",
    "comp": "$166,700 to $216,800",
    "added": "2026-10-09",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-03",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:visa:Visa",
    "inFeed": "2026-11-18",
@@ -3114,7 +3115,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-18",
    "pageLocation": "Austin, TX, United States of America",
-   "notInFeed": "2026-12-02"
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "17c9428719",
@@ -3714,9 +3715,9 @@
    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Talent---Performance-Strategy-Principal---Hybrid_26012575",
    "comp": "",
    "added": "2026-10-13",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-03",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:cigna:cignacareers",
    "inFeed": "2026-11-25",
@@ -3725,7 +3726,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-25",
    "pageLocation": "CT, Bloomfield, 900 Cottage Grove Rd Wilde Bldg, United States of America",
-   "notInFeed": "2026-12-01"
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "bd6e3d254b",
@@ -3765,15 +3766,15 @@
    "comp": "",
    "added": "2026-10-14",
    "status": "live",
-   "lastChecked": "2026-12-02",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-02",
+   "lastChecked": "2026-12-03",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 2,
-   "lastLive": "2026-12-02",
+   "failStreak": 0,
+   "lastLive": "2026-12-03",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
   {
@@ -3825,7 +3826,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-03",
-   "pageLocation": "Location: US, Nebraska, Omaha"
+   "pageLocation": "Location: US, Tennessee, Nashville"
   },
   {
    "id": "780a3e80f9",
@@ -5313,13 +5314,13 @@
    "added": "2026-10-26",
    "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-03",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-01",
    "pageTitle": "Head of Early Career Talent for Banking",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-03",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -6061,7 +6062,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-03",
-   "closedStreak": 176
+   "closedStreak": 177
   },
   {
    "id": "681b5a5acb",
@@ -7227,7 +7228,7 @@
    "closedStreak": 0,
    "compMax": 301000,
    "pageTitle": "Director, People Business Partner – AMER Field Sales",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-02"
   },
   {
@@ -8895,7 +8896,7 @@
    "closedStreak": 0,
    "compMax": 301000,
    "pageTitle": "Director, People Business Partner – AMER Field Sales",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-02"
   },
   {
@@ -9056,7 +9057,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-03",
-   "closedStreak": 109
+   "closedStreak": 110
   },
   {
    "id": "bad760ffba",
@@ -9617,7 +9618,7 @@
    "compMax": 374400,
    "pageTitle": "VP, Employee Success Business Partner - Applications &amp; Marketing",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-02",
    "pageLocation": "Washington - Seattle, United States of America"
   },
@@ -10048,18 +10049,19 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Employee-Success-M-A-PMO--Senior-Director_JR368187",
    "comp": "$181,700 - $304,700",
    "added": "2026-11-20",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-12-03",
    "compMax": 304700,
    "pageTitle": "Employee Success M&amp;A PMO, Senior Director",
    "closedStreak": 0,
-   "failStreak": 1,
-   "lastLive": "2026-12-01",
-   "pageLocation": "California - San Francisco, United States of America"
+   "failStreak": 0,
+   "lastLive": "2026-12-03",
+   "pageLocation": "California - San Francisco, United States of America",
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "83428d5a28",
@@ -11762,7 +11764,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-02",
    "pageLocation": "Alabang, Muntinlupa City, Philippines",
-   "notInFeed": "2026-12-02"
+   "notInFeed": "2026-12-03"
   },
   {
    "id": "0fde3f3a72",
@@ -12131,18 +12133,17 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Executive-Director--Internal-Communications---Employee-Engagement_R0056739-2",
    "comp": "",
    "added": "2026-12-01",
-   "status": "closed",
+   "status": "live",
    "lastChecked": "2026-12-03",
-   "reason": "no longer in the employer's job feed",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
-   "inFeed": "2026-12-02",
+   "inFeed": "2026-12-03",
    "pageTitle": "Executive Director, Internal Communications &amp; Employee Engagement",
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-03",
-   "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-03"
+   "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
    "id": "809c7b3585",
@@ -12460,53 +12461,6 @@
    "pageLocation": "New York , New York, USA"
   },
   {
-   "id": "4655fedd2b",
-   "kind": "review",
-   "company": "Micron",
-   "title": "Senior Manager, Talent Acquisition",
-   "location": "Hiroshima - Fab 15, Japan, Japan",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "live",
-   "lastChecked": "2026-12-03",
-   "reason": "in the employer's job feed today and the page shows the role",
-   "source": "feed",
-   "feed": "workday:micron:External",
-   "inFeed": "2026-12-03",
-   "pageTitle": "Senior Manager, Talent Acquisition",
-   "closedStreak": 0,
-   "failStreak": 0,
-   "lastLive": "2026-12-03",
-   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
-  },
-  {
-   "id": "0313fdc598",
-   "kind": "role",
-   "company": "Greenhouse",
-   "title": "VP, Talent",
-   "location": "Remote (US only ⚠️)",
-   "url": "https://job-boards.greenhouse.io/greenhouse/jobs/7875615",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "8eef1e642a",
-   "kind": "role",
-   "company": "Turnkey",
-   "title": "Head of People",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/turnkeycareers/jobs/4127917009",
-   "comp": "$175K–$275K + equity",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
    "id": "74bd5347e6",
    "kind": "role",
    "company": "Atlassian",
@@ -12515,9 +12469,9 @@
    "url": "https://careers-americas.icims.com/jobs/25348/director%2c-workforce-intelligence-architect/job",
    "comp": "",
    "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-03",
+   "reason": "HTTP 410"
   },
   {
    "id": "848e1c679a",
@@ -12528,152 +12482,31 @@
    "url": "https://jobs.ea.com/ro_RO/careers/JobDetail/Senior-Director-People-Experience-Technology-Systems/211291",
    "comp": "",
    "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-03",
+   "reason": "no Apply control found",
+   "closedStreak": 0
   },
   {
-   "id": "b92320fed5",
-   "kind": "role",
-   "company": "Marqeta",
-   "title": "Senior Director, Talent Acquisition",
-   "location": "Remote (US only ⚠️)",
-   "url": "https://www.marqeta.com/careers/1763227",
+   "id": "7840d74d4a",
+   "kind": "review",
+   "company": "UFORCE",
+   "title": "Lead Recruiter",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/uforce/72899be5-6d17-4bde-a3d8-8bc938237535",
    "comp": "",
    "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "bd95488012",
-   "kind": "role",
-   "company": "Cohere",
-   "title": "Director - People Operations",
-   "location": "",
-   "url": "https://jobs.lever.co/cohere/ea657534-8260-4797-bb1f-fa0e914381b8",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "6c15d98964",
-   "kind": "role",
-   "company": "Anduril",
-   "title": "Director, People Business Partners, Manufacturing",
-   "location": "Costa Mesa, CA",
-   "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/4791861007",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "faa1aa31b4",
-   "kind": "ic",
-   "company": "Stripe",
-   "title": "Senior Leadership Recruiter",
-   "location": "Seattle",
-   "url": "https://stripe.com/careers/listing/senior-leadership-recruiter/8167556",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "2fa4e08cf0",
-   "kind": "ic",
-   "company": "Babylist",
-   "title": "Principal Executive Recruiter",
-   "location": "US",
-   "url": "https://job-boards.greenhouse.io/babylist/jobs/5813133004",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e446099362",
-   "kind": "ic",
-   "company": "Turing",
-   "title": "Executive Recruiter",
-   "location": "On-site (San Francisco ⚠️)",
-   "url": "https://job-boards.greenhouse.io/turingportal/jobs/5692817004",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b616e529ae",
-   "kind": "ic",
-   "company": "Interface.ai",
-   "title": "Executive Recruiter (Leadership Hiring)",
-   "location": "Palo Alto, CA",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4647345006",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "bd4946bff5",
-   "kind": "ic",
-   "company": "Interface.ai",
-   "title": "Executive Recruiter (Contract)",
-   "location": "San Francisco Bay Area",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4585460006",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "3d0a9f6320",
-   "kind": "ic",
-   "company": "YipitData",
-   "title": "Senior Recruiter, Executive",
-   "location": "Remote (US only ⚠️)",
-   "url": "https://job-boards.greenhouse.io/yipitdata/jobs/7770557",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "1e556f4a4e",
-   "kind": "ic",
-   "company": "LHH (Adecco Group)",
-   "title": "Principal Executive Recruiter",
-   "location": "Hybrid (US ⚠️)",
-   "url": "https://careers.adeccogroup.com/en/job/usa/lhh-recruitment-solutions-principal-executive-recruiter-hybrid-us/37746/89702815696",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "90f151ed23",
-   "kind": "ic",
-   "company": "Adyen",
-   "title": "Leadership Recruiter - Tech and Product",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/7144468",
-   "comp": "",
-   "added": "2026-12-03",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-03",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:uforce",
+   "inFeed": "2026-12-03",
+   "pageTitle": "Lead Recruiter",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-03",
+   "pageLocation": "United States"
   }
  ]
 }
