@@ -120,11 +120,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-04",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "pageTitle": "VP Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
    "feed": "workday:adventhealth:AH_External_Career_Site",
    "inFeed": "2026-12-04"
@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-04",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-04"
@@ -1217,13 +1217,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-04",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
    "pageLocation": "Atlanta, GA, United States of America",
    "notInFeed": "2026-12-04"
@@ -1558,10 +1558,10 @@
    "added": "2026-10-09",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: no longer available); last confirmed 2026-12-04",
    "pageTitle": "VP, Head of People",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-04"
   },
   {
@@ -1648,16 +1648,17 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "ashby:turn-river",
    "inFeed": "2026-12-04",
    "pageTitle": "VP, Talent Partner",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
    "pageLocation": "San Francisco, California, United States",
-   "compMax": 355000
+   "compMax": 355000,
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "dd57d788ca",
@@ -2420,16 +2421,17 @@
    "added": "2026-10-09",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "ashby:gc-ai",
    "inFeed": "2026-12-04",
    "compMax": 365000,
    "pageTitle": "VP of People",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
-   "pageLocation": "California, United States"
+   "pageLocation": "California, United States",
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "6093e2a1ef",
@@ -3236,9 +3238,9 @@
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5226578007",
    "comp": "$175,000 - $250,000",
    "added": "2026-10-10",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "redirected to board with error=true",
    "source": "feed",
    "feed": "greenhouse:zscaler",
    "inFeed": "2026-12-04",
@@ -3247,7 +3249,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-04",
-   "pageLocation": "Santa Clara, California, USA"
+   "pageLocation": "Santa Clara, California, USA",
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "11e70ae7aa",
@@ -3304,7 +3307,7 @@
    "added": "2026-10-11",
    "status": "unverifiable",
    "lastChecked": "2026-12-04",
-   "reason": "HTTP 403",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -4392,16 +4395,17 @@
    "added": "2026-10-20",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "greenhouse:waymo",
    "inFeed": "2026-12-04",
    "compMax": 411000,
    "pageTitle": "Head of Learning & Development and Culture",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
-   "pageLocation": "Mountain View, California, US"
+   "pageLocation": "Mountain View, California, US",
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "c40cd3daf4",
@@ -4679,13 +4683,13 @@
    "added": "2026-10-21",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: job is no longer); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-10-21",
    "pageTitle": "Executive Director, HR Business Advisor - Consumer & Community Banking",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
    "pageLocation": "Locations"
   },
@@ -5543,16 +5547,17 @@
    "added": "2026-10-28",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "ashby:grow-therapy",
    "inFeed": "2026-12-04",
    "compMax": 215000,
    "pageTitle": "Total Rewards Senior Manager",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
-   "pageLocation": "New York, New York, United States"
+   "pageLocation": "New York, New York, United States",
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "f69846e4dc",
@@ -6073,7 +6078,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-04",
-   "closedStreak": 184
+   "closedStreak": 185
   },
   {
    "id": "681b5a5acb",
@@ -7810,11 +7815,11 @@
    "added": "2026-11-11",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-04",
    "compMax": 365000,
    "pageTitle": "VP of People",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
    "pageLocation": "California, United States"
   },
@@ -8862,7 +8867,7 @@
    "added": "2026-11-14",
    "status": "unverifiable",
    "lastChecked": "2026-12-04",
-   "reason": "HTTP 403",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -8876,7 +8881,7 @@
    "added": "2026-11-14",
    "status": "unverifiable",
    "lastChecked": "2026-12-04",
-   "reason": "HTTP 403",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -9069,7 +9074,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-04",
-   "closedStreak": 117
+   "closedStreak": 118
   },
   {
    "id": "bad760ffba",
@@ -9112,7 +9117,8 @@
    "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-01",
-   "pageLocation": "Toronto, Canada"
+   "pageLocation": "Toronto, Canada",
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "7dbaf70482",
@@ -9622,14 +9628,14 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-12-04",
    "compMax": 374400,
    "pageTitle": "VP, Employee Success Business Partner - Applications &amp; Marketing",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
    "pageLocation": "Washington - Seattle, United States of America"
   },
@@ -10606,10 +10612,10 @@
    "url": "https://careers.procore.com/jobs/5fc99cca-47fe-415d-923b-9c33affa0514",
    "comp": "",
    "added": "2026-11-22",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-04",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "0036b81186",
@@ -10923,7 +10929,7 @@
    "added": "2026-11-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-04",
-   "reason": "HTTP 403",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -11364,7 +11370,7 @@
    "added": "2026-11-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-04",
-   "reason": "HTTP 403",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -11776,13 +11782,13 @@
    "added": "2026-11-27",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "workday:capitalone:Capital_One",
    "inFeed": "2026-12-04",
    "pageTitle": "Sr. Manager, Recruiting",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
    "pageLocation": "Alabang, Muntinlupa City, Philippines"
   },
@@ -11842,7 +11848,8 @@
    "pageTitle": "Sorry, Internet Explorer 11 is no longer supported by SmartRecruiters",
    "closedStreak": 0,
    "failStreak": 0,
-   "lastLive": "2026-12-04"
+   "lastLive": "2026-12-04",
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "ec6fa3d2e7",
@@ -12089,16 +12096,17 @@
    "added": "2026-12-01",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "ashby:neko-health",
    "inFeed": "2026-12-04",
    "compMax": 313500,
    "pageTitle": "Leadership Talent Acquisition Lead",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
-   "pageLocation": "London, United Kingdom"
+   "pageLocation": "London, United Kingdom",
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "f7b5e59416",
@@ -12155,15 +12163,16 @@
    "added": "2026-12-01",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-04",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-04",
    "pageTitle": "Executive Director, Internal Communications &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-04",
-   "pageLocation": "US - CA - Foster City, United States of America"
+   "pageLocation": "US - CA - Foster City, United States of America",
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "809c7b3585",
@@ -12574,7 +12583,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-04",
-   "pageLocation": "San Francisco, CA, USA"
+   "pageLocation": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA"
   },
   {
    "id": "f136ce41ab",
@@ -12693,11 +12702,97 @@
    "added": "2026-12-04",
    "status": "unverifiable",
    "lastChecked": "2026-12-04",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:micron:External",
    "inFeed": "2026-12-04",
-   "closedStreak": 1
+   "closedStreak": 0,
+   "notInFeed": "2026-12-04"
+  },
+  {
+   "id": "2fc4b49f01",
+   "kind": "review",
+   "company": "Chime",
+   "title": "Senior Manager, People Technology",
+   "location": "San Francisco, CA, USA",
+   "url": "https://boards.greenhouse.io/chime/jobs/8967439002?gh_jid=8967439002",
+   "comp": "$173,000 - $240,000",
+   "added": "2026-12-04",
+   "status": "live",
+   "lastChecked": "2026-12-04",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:chime",
+   "inFeed": "2026-12-04",
+   "compMax": 240000,
+   "pageTitle": "Senior Manager, People Technology",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-04",
+   "pageLocation": "San Francisco, CA, USA"
+  },
+  {
+   "id": "391947f181",
+   "kind": "ic",
+   "company": "Okta, Inc.",
+   "title": "Lead Technical Recruiter, Federal ",
+   "location": "San Francisco, CA, United States",
+   "url": "https://www.okta.com/company/careers/opportunity/8447261?gh_jid=8447261",
+   "comp": "$148,000—$203,500",
+   "added": "2026-12-04",
+   "status": "live",
+   "lastChecked": "2026-12-04",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:okta",
+   "inFeed": "2026-12-04",
+   "compMax": 203500,
+   "pageTitle": "Lead Technical Recruiter, Federal",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-04"
+  },
+  {
+   "id": "d2dddb5a50",
+   "kind": "role",
+   "company": "VideoAmp",
+   "title": "Director, People & Talent Strategy",
+   "location": "New York",
+   "url": "http://videoamp.com/job?gh_jid=8932309002",
+   "comp": "$160,000 – $175,000",
+   "added": "2026-12-04",
+   "status": "live",
+   "lastChecked": "2026-12-04",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:videoamp",
+   "inFeed": "2026-12-04",
+   "compMax": 175000,
+   "pageTitle": "Director, People & Talent Strategy",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-04",
+   "pageLocation": "New York"
+  },
+  {
+   "id": "85c6f6aedb",
+   "kind": "role",
+   "company": "Rippling Recruiting",
+   "title": "VP,  Head of People ",
+   "location": "Hybrid (Miami, FL, US)",
+   "url": "https://ats.rippling.com/excel/jobs/0b75a807-77eb-4e6e-964a-5f93029339f0",
+   "comp": "",
+   "added": "2026-12-04",
+   "status": "live",
+   "lastChecked": "2026-12-04",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "rippling:excel",
+   "inFeed": "2026-12-04",
+   "pageTitle": "VP, Head of People",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-04"
   }
  ]
 }
