@@ -120,11 +120,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-04",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "ADVENTHEALTH HEADQUARTERS, United States of America",
    "pageTitle": "VP Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-04",
    "feed": "workday:adventhealth:AH_External_Career_Site",
    "inFeed": "2026-12-04"
@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-04",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-04"
@@ -1217,15 +1217,16 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-04",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-04",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-04",
-   "pageLocation": "Atlanta, GA, United States of America"
+   "pageLocation": "Atlanta, GA, United States of America",
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "857490b7a7",
@@ -3833,7 +3834,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-04",
-   "pageLocation": "Location: US, Mississippi, Jackson"
+   "pageLocation": "Location: US, Nebraska, Omaha"
   },
   {
    "id": "780a3e80f9",
@@ -4999,7 +5000,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-06",
    "pageLocation": "Minneapolis, MN, United States of America",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-04"
   },
   {
    "id": "b4f71f5dd5",
@@ -6072,7 +6073,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-04",
-   "closedStreak": 183
+   "closedStreak": 184
   },
   {
    "id": "681b5a5acb",
@@ -9068,7 +9069,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-04",
-   "closedStreak": 116
+   "closedStreak": 117
   },
   {
    "id": "bad760ffba",
@@ -9621,14 +9622,14 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-04",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-12-04",
    "compMax": 374400,
    "pageTitle": "VP, Employee Success Business Partner - Applications &amp; Marketing",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-04",
    "pageLocation": "Washington - Seattle, United States of America"
   },
@@ -10605,10 +10606,10 @@
    "url": "https://careers.procore.com/jobs/5fc99cca-47fe-415d-923b-9c33affa0514",
    "comp": "",
    "added": "2026-11-22",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-04",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "0036b81186",
@@ -11775,13 +11776,13 @@
    "added": "2026-11-27",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-04",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:capitalone:Capital_One",
    "inFeed": "2026-12-04",
    "pageTitle": "Sr. Manager, Recruiting",
-   "closedStreak": 1,
-   "failStreak": 1,
+   "closedStreak": 0,
+   "failStreak": 0,
    "lastLive": "2026-12-04",
    "pageLocation": "Alabang, Muntinlupa City, Philippines"
   },
@@ -12154,13 +12155,13 @@
    "added": "2026-12-01",
    "status": "live",
    "lastChecked": "2026-12-04",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-04",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-04",
    "pageTitle": "Executive Director, Internal Communications &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-04",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -12680,6 +12681,23 @@
    "lastChecked": "2026-12-04",
    "reason": "HTTP 403",
    "closedStreak": 0
+  },
+  {
+   "id": "4655fedd2b",
+   "kind": "review",
+   "company": "Micron",
+   "title": "Senior Manager, Talent Acquisition",
+   "location": "",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
+   "comp": "",
+   "added": "2026-12-04",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-04",
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "source": "feed",
+   "feed": "workday:micron:External",
+   "inFeed": "2026-12-04",
+   "closedStreak": 1
   }
  ]
 }
