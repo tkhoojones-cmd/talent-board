@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-05",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-05"
@@ -1218,13 +1218,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-05",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-05",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-05",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-05",
    "pageLocation": "Atlanta, GA, United States of America",
    "notInFeed": "2026-12-05"
@@ -1417,16 +1417,16 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Vice-President--Total-Rewards--Executive-Compensation_R-292621",
    "comp": "$221,000 - $353,000",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-05",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-05",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 4,
-   "lastLive": "2026-12-03",
+   "failStreak": 0,
+   "lastLive": "2026-12-05",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000
   },
@@ -1469,7 +1469,7 @@
    "inFeed": "2026-12-05",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-05",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
   },
@@ -3836,7 +3836,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-05",
-   "pageLocation": "Location: US, Pennsylvania, Carlisle"
+   "pageLocation": "Location: US, Nebraska, Omaha"
   },
   {
    "id": "780a3e80f9",
@@ -6077,7 +6077,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-05",
-   "closedStreak": 191
+   "closedStreak": 192
   },
   {
    "id": "681b5a5acb",
@@ -8906,10 +8906,10 @@
    "url": "https://www.okta.com/company/careers/opportunity/8406342",
    "comp": "$219,000—$301,000",
    "added": "2026-11-14",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-05",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1,
+   "reason": "HTTP 404",
+   "closedStreak": 2,
    "compMax": 301000,
    "pageTitle": "Director, People Business Partner – AMER Field Sales",
    "failStreak": 4,
@@ -9073,7 +9073,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-05",
-   "closedStreak": 124
+   "closedStreak": 125
   },
   {
    "id": "bad760ffba",
@@ -9105,17 +9105,17 @@
    "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Vancouver/VP--People-Business-Partners---Talent-Development_REQ-4593",
    "comp": "$272,300 to $505,700",
    "added": "2026-11-14",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-05",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:clio:ClioCareerSite",
    "inFeed": "2026-12-05",
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "closedStreak": 0,
-   "failStreak": 4,
-   "lastLive": "2026-12-01",
+   "failStreak": 0,
+   "lastLive": "2026-12-05",
    "pageLocation": "Toronto, Canada"
   },
   {
@@ -9744,13 +9744,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-05",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-05",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-05",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-05",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
