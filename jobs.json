@@ -1218,13 +1218,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-05",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-05",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-05",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 0,
    "lastLive": "2026-12-05",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1463,13 +1463,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-05",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-05",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-12-05",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-05",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
   },
@@ -3836,7 +3836,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-05",
-   "pageLocation": "Location: US, Nebraska, Omaha"
+   "pageLocation": "Location: US, Tennessee, Memphis"
   },
   {
    "id": "780a3e80f9",
@@ -6077,7 +6077,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-05",
-   "closedStreak": 189
+   "closedStreak": 190
   },
   {
    "id": "681b5a5acb",
@@ -9073,7 +9073,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-05",
-   "closedStreak": 122
+   "closedStreak": 123
   },
   {
    "id": "bad760ffba",
@@ -9753,8 +9753,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-05",
-   "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-05"
+   "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
    "id": "91ec92b6dd",
@@ -12795,6 +12794,27 @@
    "failStreak": 0,
    "lastLive": "2026-12-05",
    "pageLocation": "San Francisco, CA, United States"
+  },
+  {
+   "id": "4655fedd2b",
+   "kind": "review",
+   "company": "Micron",
+   "title": "Senior Manager, Talent Acquisition",
+   "location": "Hiroshima - Fab 15, Japan, Japan",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
+   "comp": "",
+   "added": "2026-12-05",
+   "status": "live",
+   "lastChecked": "2026-12-05",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "workday:micron:External",
+   "inFeed": "2026-12-05",
+   "pageTitle": "Senior Manager, Talent Acquisition",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-05",
+   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
   }
  ]
 }
