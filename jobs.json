@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-06",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-06",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 0,
    "lastLive": "2026-12-06",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-06"
@@ -1218,15 +1218,16 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-06",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-06",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-06",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-06",
-   "pageLocation": "Atlanta, GA, United States of America"
+   "pageLocation": "Atlanta, GA, United States of America",
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "857490b7a7",
@@ -2485,9 +2486,9 @@
    "url": "https://careers-jobyaviation.icims.com/jobs/4912/talent-acquisition-lead-(head-of-ta)/job",
    "comp": "",
    "added": "2026-10-09",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-06",
-   "reason": null,
+   "reason": "title mismatch: we have 'Talent Acquisition Lead (Head of TA)', page says 'Careers | Joby Aviation'",
    "feed": "icims:careers-jobyaviation",
    "inFeed": "2026-12-06",
    "closedStreak": 0
@@ -3783,7 +3784,7 @@
    "inFeed": "2026-12-06",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-06",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -6076,7 +6077,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-06",
-   "closedStreak": 196
+   "closedStreak": 197
   },
   {
    "id": "681b5a5acb",
@@ -9072,7 +9073,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-06",
-   "closedStreak": 129
+   "closedStreak": 130
   },
   {
    "id": "bad760ffba",
@@ -9115,7 +9116,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-05",
-   "pageLocation": "Toronto, Canada"
+   "pageLocation": "Toronto, Canada",
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "7dbaf70482",
@@ -9743,13 +9745,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-06",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-06",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-06",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-06",
    "pageLocation": "US - CA - Foster City, United States of America",
    "notInFeed": "2026-12-06"
