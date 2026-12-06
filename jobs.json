@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-06",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-06",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-06",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-06"
@@ -3778,13 +3778,13 @@
    "added": "2026-10-14",
    "status": "live",
    "lastChecked": "2026-12-06",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-06",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-06",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 0,
    "lastLive": "2026-12-06",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -3837,7 +3837,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-06",
-   "pageLocation": "Location: US, South Carolina, West Columbia"
+   "pageLocation": "Location: US, Tennessee, Memphis"
   },
   {
    "id": "780a3e80f9",
@@ -6077,7 +6077,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-06",
-   "closedStreak": 197
+   "closedStreak": 198
   },
   {
    "id": "681b5a5acb",
@@ -6783,9 +6783,9 @@
    "url": "https://job-boards.greenhouse.io/atoms/jobs/8892081002",
    "comp": "$182,000 - $225,000",
    "added": "2026-11-08",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-06",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "redirected to board with error=true",
    "source": "feed",
    "feed": "greenhouse:atoms",
    "inFeed": "2026-12-06",
@@ -6794,7 +6794,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-06",
-   "pageLocation": "San Francisco, CA"
+   "pageLocation": "San Francisco, CA",
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "ab23ab0dc9",
@@ -9073,7 +9074,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-06",
-   "closedStreak": 130
+   "closedStreak": 131
   },
   {
    "id": "bad760ffba",
