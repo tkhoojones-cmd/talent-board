@@ -10,9 +10,9 @@
    "url": "https://job-boards.greenhouse.io/pediatricsplus/jobs/4672897006",
    "comp": "",
    "added": "2026-09-10",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-06",
-   "reason": "opened normally with an Apply control",
+   "reason": "no longer in the employer's job feed",
    "pageLocation": "Conway, Arkansas, United States",
    "pageTitle": "VP of Talent Acquisition",
    "closedStreak": 0,
@@ -210,7 +210,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-26",
    "feed": "workday:manh:External",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "d8a44c471f",
@@ -242,17 +242,16 @@
    "url": "https://maxar.wd1.myworkdayjobs.com/Vantor/job/Westminster-CO/Head-of-Talent-Acquisition_R24300",
    "comp": "",
    "added": "2026-10-07",
-   "status": "closed",
+   "status": "live",
    "lastChecked": "2026-12-06",
-   "reason": "no longer in the employer's job feed",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 2,
-   "lastLive": "2026-12-05",
+   "failStreak": 0,
+   "lastLive": "2026-12-06",
    "feed": "workday:maxar:Vantor",
-   "inFeed": "2026-12-05",
-   "notInFeed": "2026-12-06"
+   "inFeed": "2026-12-06"
   },
   {
    "id": "80e0418b5e",
@@ -294,7 +293,7 @@
    "lastLive": "2026-10-25",
    "feed": "workday:synchronyfinancial:careers",
    "inFeed": "2026-10-25",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "a603a39037",
@@ -401,7 +400,7 @@
    "lastLive": "2026-12-03",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-03",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "38b9f2c497",
@@ -1218,17 +1217,16 @@
    "comp": "",
    "added": "2026-10-08",
    "status": "live",
-   "lastChecked": "2026-12-05",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-05",
+   "lastChecked": "2026-12-06",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
-   "inFeed": "2026-12-05",
+   "inFeed": "2026-12-06",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 2,
-   "lastLive": "2026-12-05",
-   "pageLocation": "Atlanta, GA, United States of America",
-   "notInFeed": "2026-12-05"
+   "failStreak": 0,
+   "lastLive": "2026-12-06",
+   "pageLocation": "Atlanta, GA, United States of America"
   },
   {
    "id": "857490b7a7",
@@ -1271,7 +1269,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-27",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "7654f99564",
@@ -1418,9 +1416,9 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Vice-President--Total-Rewards--Executive-Compensation_R-292621",
    "comp": "$221,000 - $353,000",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-05",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-05",
+   "status": "closed",
+   "lastChecked": "2026-12-06",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-05",
@@ -1429,7 +1427,8 @@
    "failStreak": 1,
    "lastLive": "2026-12-05",
    "pageLocation": "Purchase, New York, United States of America",
-   "compMax": 353000
+   "compMax": 353000,
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "316397a1e0",
@@ -1451,7 +1450,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-10",
    "pageLocation": "300 New Millennium Way, Durham NC, United States of America",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "b9f79cd6bb",
@@ -3180,10 +3179,10 @@
    "url": "https://jobs.smartrecruiters.com/ProcoreTechnologies/744000033755208",
    "comp": "",
    "added": "2026-10-10",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-06",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "56b55718f7",
@@ -3194,10 +3193,10 @@
    "url": "https://jobs.smartrecruiters.com/ProcoreTechnologies/744000037930993",
    "comp": "",
    "added": "2026-10-10",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-06",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "5a2e60ae7c",
@@ -3630,7 +3629,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-02",
    "pageLocation": "Sun Life Indonesia - HO, Indonesia",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "e05e642d7f",
@@ -3714,7 +3713,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-26",
    "pageLocation": "Two Destiny Way, Westlake TX, United States of America",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "f16d238d20",
@@ -3736,7 +3735,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-25",
    "pageLocation": "CT, Bloomfield, 900 Cottage Grove Rd Wilde Bldg, United States of America",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "bd6e3d254b",
@@ -3775,18 +3774,17 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Operations-and-Technology_261000677",
    "comp": "",
    "added": "2026-10-14",
-   "status": "closed",
-   "lastChecked": "2026-12-03",
-   "reason": "no longer in the employer's job feed",
+   "status": "live",
+   "lastChecked": "2026-12-06",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:citi:2",
-   "inFeed": "2026-12-01",
+   "inFeed": "2026-12-06",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
    "failStreak": 0,
-   "lastLive": "2026-12-03",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-03"
+   "lastLive": "2026-12-06",
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
   {
    "id": "cbb49c7758",
@@ -3837,7 +3835,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-06",
-   "pageLocation": "Location: US, Nebraska, Omaha"
+   "pageLocation": "Location: US, Tennessee, Memphis"
   },
   {
    "id": "780a3e80f9",
@@ -3955,7 +3953,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-04",
    "pageLocation": "Stamford Hub, United States of America",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "1ced805f29",
@@ -4670,7 +4668,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-29",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "639269755f",
@@ -5026,7 +5024,7 @@
    "failStreak": 4,
    "lastLive": "2026-12-02",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "cb4033cd48",
@@ -5173,10 +5171,10 @@
    "url": "https://smartrecruiters.com/ProcoreTechnologies/744000033755208",
    "comp": "",
    "added": "2026-10-25",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-06",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "689353a4cd",
@@ -5187,10 +5185,10 @@
    "url": "https://smartrecruiters.com/ProcoreTechnologies/744000037930993",
    "comp": "",
    "added": "2026-10-25",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-06",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "6b56a79ea9",
@@ -5325,18 +5323,17 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Banking_261002549",
    "comp": "",
    "added": "2026-10-26",
-   "status": "closed",
-   "lastChecked": "2026-12-03",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-06",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:citi:2",
-   "inFeed": "2026-12-01",
+   "inFeed": "2026-12-06",
    "pageTitle": "Head of Early Career Talent for Banking",
    "closedStreak": 0,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-03"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
   {
    "id": "bb485d4967",
@@ -6078,7 +6075,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-06",
-   "closedStreak": 193
+   "closedStreak": 194
   },
   {
    "id": "681b5a5acb",
@@ -6901,7 +6898,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-12",
    "pageLocation": "144039-NC-550 S Tryon, United States of America",
-   "notInFeed": "2026-12-05"
+   "notInFeed": "2026-12-06"
   },
   {
    "id": "c5ec59b861",
@@ -7510,10 +7507,10 @@
    "url": "https://jobs.smartrecruiters.com/ProcoreTechnologies/744000018699537-sr-director-hr-business-partner-g-a",
    "comp": "",
    "added": "2026-11-11",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-06",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "53d04cce36",
@@ -9074,7 +9071,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-06",
-   "closedStreak": 126
+   "closedStreak": 127
   },
   {
    "id": "bad760ffba",
@@ -9144,10 +9141,10 @@
    "url": "https://smartrecruiters.com/ProcoreTechnologies/744000035827221",
    "comp": "",
    "added": "2026-11-15",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-06",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "030b210df5",
@@ -9845,10 +9842,10 @@
    "url": "https://smartrecruiters.com/ProcoreTechnologies/744000018699539",
    "comp": "",
    "added": "2026-11-19",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-06",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "d367ca0aa9",
@@ -12797,97 +12794,6 @@
    "pageLocation": "San Francisco, CA, United States"
   },
   {
-   "id": "0313fdc598",
-   "kind": "role",
-   "company": "Greenhouse",
-   "title": "VP, Talent",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/greenhouse/jobs/7875615",
-   "comp": "$242,700–$281,670",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "011bc8881c",
-   "kind": "role",
-   "company": "Liberate",
-   "title": "Head of Talent",
-   "location": "SF Bay Area or Boston",
-   "url": "https://job-boards.greenhouse.io/liberate/jobs/5136107008",
-   "comp": "$180K–$220K total comp",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e7c621c590",
-   "kind": "role",
-   "company": "Evergreen Services Group",
-   "title": "VP Talent Acquisition",
-   "location": "San Francisco",
-   "url": "https://job-boards.greenhouse.io/evergreenservicesgroup/jobs/4535243005",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e0e00cd167",
-   "kind": "role",
-   "company": "Velir",
-   "title": "VP, People Experience",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/velir/jobs/5117671008",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b09f63a10a",
-   "kind": "role",
-   "company": "Backstory",
-   "title": "VP of People",
-   "location": "Remote",
-   "url": "https://jobs.lever.co/people-ai/145cfacf-3f14-4d32-8a63-8b04c7e83908",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b0f3bcdaf0",
-   "kind": "role",
-   "company": "Files.com",
-   "title": "VP of Recruiting",
-   "location": "Austin, TX",
-   "url": "https://job-boards.greenhouse.io/filescom/jobs/4607831005",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e25d26c69d",
-   "kind": "role",
-   "company": "McGovern",
-   "title": "Head of People Operations",
-   "location": "",
-   "url": "https://jobs.lever.co/mcgovern/60225ec8-6f0d-4d34-83bf-24c5bfb89f73",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
    "id": "89986da0c3",
    "kind": "role",
    "company": "SmartRecruiters",
@@ -12896,243 +12802,10 @@
    "url": "https://jobs.smartrecruiters.com/smartrecruiters/743999736504587-director-hiring-success-talent-acquisition-",
    "comp": "",
    "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "c113b7a31a",
-   "kind": "role",
-   "company": "Raydar",
-   "title": "Head of Talent",
-   "location": "",
-   "url": "https://apply.workable.com/raydar/jobs/view/7B2584AC2A",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "15e17d94ad",
-   "kind": "role",
-   "company": "Versa Networks",
-   "title": "VP of People & HR",
-   "location": "Santa Clara, CA",
-   "url": "https://apply.workable.com/versa-networks/jobs/view/86DCA3DCD1",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "667d48045e",
-   "kind": "role",
-   "company": "Snapsoft",
-   "title": "Vice President of People",
-   "location": "",
-   "url": "https://snapsoft.recruitee.com/o/vice-president-of-people",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "88b182061e",
-   "kind": "role",
-   "company": "Amilia",
-   "title": "VP Talent & Culture",
-   "location": "Montreal, QC",
-   "url": "https://amilia.recruitee.com/o/vp-talent-and-culture",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "a8cf423d2e",
-   "kind": "role",
-   "company": "Apt",
-   "title": "VP of Talent Acquisition",
-   "location": "",
-   "url": "https://www.tryapt.ai/careers/vp-of-talent-acquisition",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "fddc185de1",
-   "kind": "role",
-   "company": "Rippling",
-   "title": "Global Head of Biz Recruiting",
-   "location": "",
-   "url": "https://ats.rippling.com/rippling/jobs/953f16b6-d2f8-4f94-bdbf-6cf2fce2e839",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "795b77b48c",
-   "kind": "role",
-   "company": "Adobe",
-   "title": "Head of Executive Development and Organizational Effectiveness",
-   "location": "",
-   "url": "https://careers.adobe.com/us/en/job/R150009/Head-of-Executive-Development-and-Organizational-Effectiveness",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "2ccd38d276",
-   "kind": "role",
-   "company": "Adobe",
-   "title": "Director Strategy Business Operations, Business Partnering Talent",
-   "location": "San Jose, CA",
-   "url": "https://careers.adobe.com/us/en/job/R153217/Director-Strategy-Business-Operations-Business-Partnering-Talent",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "900bd37828",
-   "kind": "role",
-   "company": "ServiceNow",
-   "title": "Senior Director HR Operations Strategy Transformation Enablement",
-   "location": "",
-   "url": "https://careers.servicenow.com/jobs/744000135064189/senior-director-hr-operations-strategy-transformation-enablement/",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "1743e35ad3",
-   "kind": "role",
-   "company": "Okta",
-   "title": "Vice President of Global Talent Acquisition",
-   "location": "",
-   "url": "https://www.okta.com/company/careers/opportunity/7833024",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "86e45d0c4f",
-   "kind": "role",
-   "company": "Okta",
-   "title": "VP, Employee & Manager Experience",
-   "location": "",
-   "url": "https://www.okta.com/company/careers/opportunity/8065329",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "581b948669",
-   "kind": "role",
-   "company": "Okta",
-   "title": "VP, Employee & Manager Experience",
-   "location": "",
-   "url": "https://www.okta.com/company/careers/opportunity/8036343",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "911a955b2d",
-   "kind": "role",
-   "company": "Okta",
-   "title": "Senior Director, Global GTM Recruiting",
-   "location": "",
-   "url": "https://www.okta.com/company/careers/ga/senior-director-global-gtm-recruiting-8196226/",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "35f4af4f82",
-   "kind": "role",
-   "company": "Okta",
-   "title": "Director, Global Tech Recruiting",
-   "location": "SF Bay Area",
-   "url": "https://www.okta.com/company/careers/opportunity/8212083",
-   "comp": "$224K–$308K base",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "05639e203a",
-   "kind": "role",
-   "company": "Okta",
-   "title": "Director, People Operations",
-   "location": "",
-   "url": "https://www.okta.com/company/careers/ga/director-people-operations-8027504/",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0a0699a348",
-   "kind": "role",
-   "company": "Okta",
-   "title": "Director, People Business Partner – AMER Field Sales",
-   "location": "",
-   "url": "https://www.okta.com/company/careers/opportunity/8282692",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "013fe77a94",
-   "kind": "role",
-   "company": "Okta",
-   "title": "Director/Sr Director, Chief of Staff to the CPO",
-   "location": "",
-   "url": "https://www.okta.com/company/careers/opportunity/8068504",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "4aa2a17dc5",
-   "kind": "role",
-   "company": "Okta",
-   "title": "Director, Executive Recruiter",
-   "location": "",
-   "url": "https://www.okta.com/company/careers/ga/director-executive-recruiter-7271440",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-06",
+   "reason": "no Apply control found",
+   "closedStreak": 0
   },
   {
    "id": "85e1d4f988",
@@ -13143,74 +12816,31 @@
    "url": "https://okta.com/company/careers/director-of-people-technology",
    "comp": "",
    "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-06",
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
-   "id": "6149ec985e",
-   "kind": "role",
-   "company": "Cloudflare",
-   "title": "VP, Talent Acquisition & Strategy",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/cloudflare/jobs/8001502",
+   "id": "4655fedd2b",
+   "kind": "review",
+   "company": "Micron",
+   "title": "Senior Manager, Talent Acquisition",
+   "location": "Hiroshima - Fab 15, Japan, Japan",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
    "comp": "",
    "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "771547d8b3",
-   "kind": "role",
-   "company": "Datadog",
-   "title": "Head of Leadership Search, Business Recruiting",
-   "location": "",
-   "url": "https://careers.datadoghq.com/detail/7961311/",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e257a0a619",
-   "kind": "role",
-   "company": "HubSpot",
-   "title": "Director, People Business Partner – Product",
-   "location": "Remote (US)",
-   "url": "https://www.hubspot.com/careers/jobs/7130084",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "4e920cbb77",
-   "kind": "role",
-   "company": "Rollstack",
-   "title": "Head of Talent & People Ops",
-   "location": "Remote (North America or Europe)",
-   "url": "https://job-boards.greenhouse.io/rollstack/jobs/4758337008",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "a9b3ec9de8",
-   "kind": "role",
-   "company": "Kensington",
-   "title": "VP, Talent Management",
-   "location": "Toronto, ON",
-   "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5048332007",
-   "comp": "",
-   "added": "2026-12-06",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-06",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "workday:micron:External",
+   "inFeed": "2026-12-06",
+   "pageTitle": "Senior Manager, Talent Acquisition",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-06",
+   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
   }
  ]
 }
