@@ -1224,10 +1224,9 @@
    "inFeed": "2026-12-07",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-07",
-   "pageLocation": "Atlanta, GA, United States of America",
-   "notInFeed": "2026-12-07"
+   "pageLocation": "Atlanta, GA, United States of America"
   },
   {
    "id": "857490b7a7",
@@ -1425,11 +1424,10 @@
    "inFeed": "2026-12-07",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-07",
    "pageLocation": "Purchase, New York, United States of America",
-   "compMax": 353000,
-   "notInFeed": "2026-12-07"
+   "compMax": 353000
   },
   {
    "id": "316397a1e0",
@@ -1462,18 +1460,17 @@
    "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/VP--Wealth-Management-Recruiting---Prudential-Wealth-Advisors_R-125055-2",
    "comp": "",
    "added": "2026-10-08",
-   "status": "closed",
-   "lastChecked": "2026-12-06",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-07",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:pru:Careers",
-   "inFeed": "2026-12-05",
+   "inFeed": "2026-12-07",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-05",
-   "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America",
-   "notInFeed": "2026-12-06"
+   "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
   },
   {
    "id": "3a8f938c9a",
@@ -2779,14 +2776,14 @@
    "added": "2026-10-09",
    "status": "live",
    "lastChecked": "2026-12-07",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 503); last confirmed 2026-12-07",
    "source": "feed",
    "feed": "greenhouse:mongodb",
    "inFeed": "2026-12-07",
    "compMax": 220000,
    "pageTitle": "Senior Manager, Recruiting Operations Austin; Chicago; New York City; Palo Alto; San Francisco",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-07"
   },
   {
@@ -3091,9 +3088,9 @@
    "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/Manager--People-Business-Leader_R-124883-2",
    "comp": "",
    "added": "2026-10-09",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-07",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-10-15",
@@ -3102,7 +3099,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-15",
    "pageLocation": "Plaza, 751 Broad St., Newark, NJ, United States of America",
-   "notInFeed": "2026-12-06"
+   "notInFeed": "2026-12-07"
   },
   {
    "id": "10f1577d88",
@@ -3778,13 +3775,13 @@
    "added": "2026-10-14",
    "status": "live",
    "lastChecked": "2026-12-07",
-   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-07",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-07",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-06",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
-   "closedStreak": 1,
-   "failStreak": 1,
+   "closedStreak": 0,
+   "failStreak": 2,
    "lastLive": "2026-12-07",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -3837,7 +3834,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-07",
-   "pageLocation": "Location: US, Nebraska, Omaha"
+   "pageLocation": "Location: US, Tennessee, Memphis"
   },
   {
    "id": "780a3e80f9",
@@ -5039,12 +5036,12 @@
    "added": "2026-10-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-07",
-   "reason": "HTTP 429",
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
    "source": "feed",
    "feed": "workday:cisco:Cisco_Careers",
    "inFeed": "2026-10-27",
    "pageTitle": "Director, Finance - G&amp;A/HR/Government Affairs",
-   "closedStreak": 0,
+   "closedStreak": 1,
    "failStreak": 1,
    "lastLive": "2026-10-27",
    "pageLocation": "USA-SAN JOSE, United States of America",
@@ -6077,7 +6074,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-07",
-   "closedStreak": 202
+   "closedStreak": 203
   },
   {
    "id": "681b5a5acb",
@@ -7238,10 +7235,10 @@
    "url": "https://www.okta.com/company/careers/opportunity/8406342?gh_jid=8406342",
    "comp": "$219,000—$301,000",
    "added": "2026-11-11",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-07",
-   "reason": null,
-   "closedStreak": 0,
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1,
    "compMax": 301000,
    "pageTitle": "Director, People Business Partner – AMER Field Sales",
    "failStreak": 4,
@@ -9074,7 +9071,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-07",
-   "closedStreak": 135
+   "closedStreak": 136
   },
   {
    "id": "bad760ffba",
@@ -9211,16 +9208,16 @@
    "url": "https://job-boards.greenhouse.io/coinbase/jobs/8260302",
    "comp": "$166,345—$195,700",
    "added": "2026-11-15",
-   "status": "live",
+   "status": "unverifiable",
    "lastChecked": "2026-12-07",
-   "reason": "kept: last check failed (HTTP 403); last confirmed 2026-12-07",
+   "reason": "HTTP 403",
    "source": "feed",
    "feed": "greenhouse:coinbase",
    "inFeed": "2026-12-07",
    "compMax": 195700,
    "pageTitle": "Principal Recruiter",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-07"
   },
   {
@@ -9743,18 +9740,17 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Assoc-Director--Global-Learning-Enablement---Employee-Engagement_R0056151-2",
    "comp": "",
    "added": "2026-11-18",
-   "status": "closed",
+   "status": "live",
    "lastChecked": "2026-12-07",
-   "reason": "no longer in the employer's job feed",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
-   "inFeed": "2026-12-06",
+   "inFeed": "2026-12-07",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 1,
-   "lastLive": "2026-12-06",
-   "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-07"
+   "failStreak": 0,
+   "lastLive": "2026-12-07",
+   "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
    "id": "91ec92b6dd",
@@ -10811,10 +10807,10 @@
    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000143145528",
    "comp": "",
    "added": "2026-11-23",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-07",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: page says: This job has expired",
+   "closedStreak": 1
   },
   {
    "id": "72885e5a1b",
@@ -12160,9 +12156,9 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Executive-Director--Internal-Communications---Employee-Engagement_R0056739-2",
    "comp": "",
    "added": "2026-12-01",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-07",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-07",
@@ -12170,8 +12166,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-07",
-   "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-07"
+   "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
    "id": "809c7b3585",
@@ -12894,27 +12889,6 @@
    "reason": "HTTP 404"
   },
   {
-   "id": "4655fedd2b",
-   "kind": "review",
-   "company": "Micron",
-   "title": "Senior Manager, Talent Acquisition",
-   "location": "Hiroshima - Fab 15, Japan, Japan",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
-   "comp": "",
-   "added": "2026-12-07",
-   "status": "live",
-   "lastChecked": "2026-12-07",
-   "reason": "in the employer's job feed today and the page shows the role",
-   "source": "feed",
-   "feed": "workday:micron:External",
-   "inFeed": "2026-12-07",
-   "closedStreak": 0,
-   "pageTitle": "Senior Manager, Talent Acquisition",
-   "failStreak": 0,
-   "lastLive": "2026-12-07",
-   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
-  },
-  {
    "id": "6fbccf8314",
    "kind": "ic",
    "company": "Databricks",
@@ -12923,10 +12897,10 @@
    "url": "https://www.databricks.com/company/careers/recruiting/executive-search-technical-sourcer-7782404002",
    "comp": "",
    "added": "2026-12-07",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-07",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "5bc512bd59",
