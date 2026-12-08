@@ -63,7 +63,7 @@
    "lastLive": "2026-10-12",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-10-12",
-   "notInFeed": "2026-12-07"
+   "notInFeed": "2026-12-08"
   },
   {
    "id": "4b22290326",
@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-08",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-08"
@@ -714,7 +714,7 @@
    "pageLocation": "US - CA - Foster City, United States of America",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-10-12",
-   "notInFeed": "2026-12-07"
+   "notInFeed": "2026-12-08"
   },
   {
    "id": "36eaa7fe3a",
@@ -1224,7 +1224,7 @@
    "inFeed": "2026-12-08",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-08",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1424,7 +1424,7 @@
    "inFeed": "2026-12-07",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-08",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000
@@ -3782,7 +3782,7 @@
    "inFeed": "2026-12-06",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-08",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -5323,15 +5323,15 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Banking_261002549",
    "comp": "",
    "added": "2026-10-26",
-   "status": "live",
-   "lastChecked": "2026-12-07",
-   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-07",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-08",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-06",
    "pageTitle": "Head of Early Career Talent for Banking",
-   "closedStreak": 1,
-   "failStreak": 3,
+   "closedStreak": 0,
+   "failStreak": 4,
    "lastLive": "2026-12-07",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -6075,7 +6075,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-08",
-   "closedStreak": 207
+   "closedStreak": 208
   },
   {
    "id": "681b5a5acb",
@@ -9076,7 +9076,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-08",
-   "closedStreak": 140
+   "closedStreak": 141
   },
   {
    "id": "bad760ffba",
@@ -9108,9 +9108,9 @@
    "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Vancouver/VP--People-Business-Partners---Talent-Development_REQ-4593",
    "comp": "$272,300 to $505,700",
    "added": "2026-11-14",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-08",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:clio:ClioCareerSite",
    "inFeed": "2026-12-08",
@@ -9118,7 +9118,7 @@
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "closedStreak": 0,
    "failStreak": 0,
-   "lastLive": "2026-12-07",
+   "lastLive": "2026-12-08",
    "pageLocation": "Toronto, Canada"
   },
   {
@@ -9745,9 +9745,9 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Assoc-Director--Global-Learning-Enablement---Employee-Engagement_R0056151-2",
    "comp": "",
    "added": "2026-11-18",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-08",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-08",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-07",
@@ -9755,7 +9755,8 @@
    "closedStreak": 0,
    "failStreak": 1,
    "lastLive": "2026-12-08",
-   "pageLocation": "US - CA - Foster City, United States of America"
+   "pageLocation": "US - CA - Foster City, United States of America",
+   "notInFeed": "2026-12-08"
   },
   {
    "id": "91ec92b6dd",
@@ -12163,13 +12164,13 @@
    "added": "2026-12-01",
    "status": "live",
    "lastChecked": "2026-12-08",
-   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-08",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-08",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
-   "inFeed": "2026-12-07",
+   "inFeed": "2026-12-08",
    "pageTitle": "Executive Director, Internal Communications &amp; Employee Engagement",
-   "closedStreak": 1,
-   "failStreak": 1,
+   "closedStreak": 0,
+   "failStreak": 2,
    "lastLive": "2026-12-08",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -13015,8 +13016,8 @@
    "added": "2026-12-08",
    "status": "unverifiable",
    "lastChecked": "2026-12-08",
-   "reason": "HTTP 403",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "d8f4041367",
@@ -13040,175 +13041,6 @@
    "lastLive": "2026-12-08"
   },
   {
-   "id": "b09f63a10a",
-   "kind": "role",
-   "company": "Backstory (People.ai)",
-   "title": "VP of People",
-   "location": "",
-   "url": "https://jobs.lever.co/people-ai/145cfacf-3f14-4d32-8a63-8b04c7e83908",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "7d2d60ebb8",
-   "kind": "role",
-   "company": "Intuit",
-   "title": "Director, Executive Talent Acquisition Delivery",
-   "location": "Mountain View, CA",
-   "url": "https://jobs.intuit.com/job/mountain-view/director-executive-talent-acquisition-delivery/27595/93197310512",
-   "comp": "USD 271,500–367,500",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b92320fed5",
-   "kind": "role",
-   "company": "Marqeta",
-   "title": "Senior Director, Talent Acquisition",
-   "location": "Remote (US)",
-   "url": "https://www.marqeta.com/careers/1763227",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "bd95488012",
-   "kind": "role",
-   "company": "Cohere",
-   "title": "Director - People Operations",
-   "location": "",
-   "url": "https://jobs.lever.co/cohere/ea657534-8260-4797-bb1f-fa0e914381b8",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "6c15d98964",
-   "kind": "role",
-   "company": "Anduril",
-   "title": "Director, People Business Partners, Manufacturing",
-   "location": "Costa Mesa, CA",
-   "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/4791861007",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "7f63bc7c80",
-   "kind": "role",
-   "company": "Checkr",
-   "title": "VP, Total Rewards & People Operations",
-   "location": "San Francisco, CA (hybrid)",
-   "url": "https://job-boards.greenhouse.io/checkr/jobs/7804524",
-   "comp": "USD 364,000–403,000",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "788db653bf",
-   "kind": "ic",
-   "company": "Toast",
-   "title": "Principal TA Partner, Leadership Recruiting",
-   "location": "Remote (US)",
-   "url": "https://careers.toasttab.com/jobs/principal-ta-partner-leadership-recruiting-remote-united-states",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b616e529ae",
-   "kind": "ic",
-   "company": "Interface.ai",
-   "title": "Executive Recruiter (Leadership Hiring)",
-   "location": "Palo Alto, CA",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4647345006",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "bd4946bff5",
-   "kind": "ic",
-   "company": "Interface.ai",
-   "title": "Executive Recruiter (Contract)",
-   "location": "San Jose / SF Bay Area, CA",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4585460006",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e446099362",
-   "kind": "ic",
-   "company": "Turing",
-   "title": "Executive Recruiter",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/turingportal/jobs/5692817004",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "048fbc67c8",
-   "kind": "ic",
-   "company": "Babylist",
-   "title": "Principal Executive Recruiter",
-   "location": "US",
-   "url": "https://job-boards.greenhouse.io/babylist/jobs/6138049004",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "3d0a9f6320",
-   "kind": "ic",
-   "company": "YipitData",
-   "title": "Senior Recruiter, Executive",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/yipitdata/jobs/7770557",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e6aa3972be",
-   "kind": "ic",
-   "company": "LaunchDarkly",
-   "title": "Principal GTM Recruiter",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7628651003",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
    "id": "e609313327",
    "kind": "ic",
    "company": "Move",
@@ -13217,9 +13049,10 @@
    "url": "https://jobs.workable.com/jobs/b67857fa-2756-4765-b604-a853f6d2165d",
    "comp": "USD 150,000–180,000",
    "added": "2026-12-08",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-08",
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   }
  ]
 }
