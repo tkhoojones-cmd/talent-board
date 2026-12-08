@@ -244,14 +244,14 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-08",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-08",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-08",
    "feed": "workday:maxar:Vantor",
-   "inFeed": "2026-12-07"
+   "inFeed": "2026-12-08"
   },
   {
    "id": "80e0418b5e",
@@ -1218,13 +1218,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-08",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-08",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-08",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-08",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1418,13 +1418,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-08",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-08",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-07",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-08",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000
@@ -1460,9 +1460,9 @@
    "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/VP--Wealth-Management-Recruiting---Prudential-Wealth-Advisors_R-125055-2",
    "comp": "",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-07",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-07",
+   "status": "closed",
+   "lastChecked": "2026-12-08",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-12-07",
@@ -1471,7 +1471,7 @@
    "failStreak": 2,
    "lastLive": "2026-12-07",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America",
-   "notInFeed": "2026-12-07"
+   "notInFeed": "2026-12-08"
   },
   {
    "id": "3a8f938c9a",
@@ -3100,7 +3100,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-15",
    "pageLocation": "Plaza, 751 Broad St., Newark, NJ, United States of America",
-   "notInFeed": "2026-12-07"
+   "notInFeed": "2026-12-08"
   },
   {
    "id": "10f1577d88",
@@ -3776,13 +3776,13 @@
    "added": "2026-10-14",
    "status": "live",
    "lastChecked": "2026-12-08",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-08",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-06",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-08",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -3835,7 +3835,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-08",
-   "pageLocation": "Location: US, Mississippi, Jackson"
+   "pageLocation": "Location: US, Nebraska, Omaha"
   },
   {
    "id": "780a3e80f9",
@@ -5325,13 +5325,13 @@
    "added": "2026-10-26",
    "status": "live",
    "lastChecked": "2026-12-07",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-07",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-07",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-06",
    "pageTitle": "Head of Early Career Talent for Banking",
-   "closedStreak": 0,
-   "failStreak": 2,
+   "closedStreak": 1,
+   "failStreak": 3,
    "lastLive": "2026-12-07",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -6075,7 +6075,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-08",
-   "closedStreak": 206
+   "closedStreak": 207
   },
   {
    "id": "681b5a5acb",
@@ -7393,7 +7393,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-08",
-   "pageLocation": "Santa Clara, California, United States"
+   "pageLocation": "Santa Clara, California, United States",
+   "notInFeed": "2026-12-08"
   },
   {
    "id": "c8a91e2375",
@@ -9075,7 +9076,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-08",
-   "closedStreak": 139
+   "closedStreak": 140
   },
   {
    "id": "bad760ffba",
@@ -9746,13 +9747,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-08",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-08",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-07",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-08",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -12162,13 +12163,13 @@
    "added": "2026-12-01",
    "status": "live",
    "lastChecked": "2026-12-08",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-08",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-07",
    "pageTitle": "Executive Director, Internal Communications &amp; Employee Engagement",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-08",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -13014,8 +13015,8 @@
    "added": "2026-12-08",
    "status": "unverifiable",
    "lastChecked": "2026-12-08",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 403",
+   "closedStreak": 0
   },
   {
    "id": "d8f4041367",
