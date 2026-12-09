@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-09",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-09",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-09"
@@ -1227,7 +1227,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-09",
-   "pageLocation": "Atlanta, GA, United States of America"
+   "pageLocation": "Atlanta, GA, United States of America",
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "857490b7a7",
@@ -1406,7 +1407,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-12",
    "pageLocation": "TEX01 - Houston, Texas (TEX01), United States of America",
-   "notInFeed": "2026-12-07"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "f646f3ccf4",
@@ -2338,7 +2339,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-23",
    "pageLocation": "TEX01 - Houston, Texas (TEX01), United States of America",
-   "notInFeed": "2026-12-07"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "ca124f3fff",
@@ -3777,13 +3778,13 @@
    "added": "2026-10-14",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-09",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-09",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-09",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -5014,16 +5015,16 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Head-of-Talent-Planning_261003869",
    "comp": "",
    "added": "2026-10-23",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-09",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 4,
-   "lastLive": "2026-12-02",
+   "failStreak": 0,
+   "lastLive": "2026-12-09",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
   {
@@ -6077,7 +6078,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-09",
-   "closedStreak": 212
+   "closedStreak": 213
   },
   {
    "id": "681b5a5acb",
@@ -6902,7 +6903,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-12",
    "pageLocation": "144039-NC-550 S Tryon, United States of America",
-   "notInFeed": "2026-12-07"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "c5ec59b861",
@@ -9078,7 +9079,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-09",
-   "closedStreak": 145
+   "closedStreak": 146
   },
   {
    "id": "bad760ffba",
@@ -9750,13 +9751,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-09",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-09",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-09",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -12747,9 +12748,9 @@
    "url": "https://job-boards.greenhouse.io/videoamp/jobs/8932309002",
    "comp": "$160,000 – $175,000",
    "added": "2026-12-04",
-   "status": "new",
+   "status": "closed",
    "lastChecked": "2026-12-09",
-   "reason": null,
+   "reason": "HTTP 404",
    "source": "feed",
    "feed": "greenhouse:videoamp",
    "inFeed": "2026-12-04",
