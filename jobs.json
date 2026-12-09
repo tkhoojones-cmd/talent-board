@@ -1227,8 +1227,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-09",
-   "pageLocation": "Atlanta, GA, United States of America",
-   "notInFeed": "2026-12-09"
+   "pageLocation": "Atlanta, GA, United States of America"
   },
   {
    "id": "857490b7a7",
@@ -1423,7 +1422,7 @@
    "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
-   "inFeed": "2026-12-07",
+   "inFeed": "2026-12-09",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
    "failStreak": 4,
@@ -1473,7 +1472,7 @@
    "failStreak": 2,
    "lastLive": "2026-12-07",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "3a8f938c9a",
@@ -3102,7 +3101,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-15",
    "pageLocation": "Plaza, 751 Broad St., Newark, NJ, United States of America",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "10f1577d88",
@@ -3737,7 +3736,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-25",
    "pageLocation": "CT, Bloomfield, 900 Cottage Grove Rd Wilde Bldg, United States of America",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "bd6e3d254b",
@@ -3778,15 +3777,16 @@
    "added": "2026-10-14",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-09",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-09",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-09",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "cbb49c7758",
@@ -5017,15 +5017,16 @@
    "added": "2026-10-23",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-09",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-09",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-09",
-   "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
+   "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada",
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "cb4033cd48",
@@ -5334,7 +5335,8 @@
    "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-07",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "bb485d4967",
@@ -6078,7 +6080,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-09",
-   "closedStreak": 213
+   "closedStreak": 214
   },
   {
    "id": "681b5a5acb",
@@ -9079,7 +9081,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-09",
-   "closedStreak": 146
+   "closedStreak": 147
   },
   {
    "id": "bad760ffba",
@@ -9751,13 +9753,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-09",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-09",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
-   "closedStreak": 1,
-   "failStreak": 1,
+   "closedStreak": 0,
+   "failStreak": 0,
    "lastLive": "2026-12-09",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -13174,6 +13176,27 @@
    "failStreak": 0,
    "lastLive": "2026-12-09",
    "pageLocation": "New York, New York, United States / San Francisco, California, United States"
+  },
+  {
+   "id": "4655fedd2b",
+   "kind": "review",
+   "company": "Micron",
+   "title": "Senior Manager, Talent Acquisition",
+   "location": "Hiroshima - Fab 15, Japan, Japan",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
+   "comp": "",
+   "added": "2026-12-09",
+   "status": "live",
+   "lastChecked": "2026-12-09",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "workday:micron:External",
+   "inFeed": "2026-12-09",
+   "pageTitle": "Senior Manager, Talent Acquisition",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-09",
+   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
   }
  ]
 }
