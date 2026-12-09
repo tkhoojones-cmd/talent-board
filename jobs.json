@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-09",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-09",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-09"
@@ -357,7 +357,7 @@
    "lastLive": "2026-10-09",
    "feed": "workday:wwecorp:wwecorp",
    "inFeed": "2026-10-08",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "ff2cd61018",
@@ -573,13 +573,13 @@
    "url": "https://www.okta.com/company/careers/opportunity/8196226?gh_jid=8196226",
    "comp": "$264,000—$363,000",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-08",
-   "reason": "kept: last check failed (title mismatch: we have 'Senior Director, GTM Recruiting', page says 'Careers at Okta'); last confirmed 2026-12-08",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-09",
+   "reason": "title mismatch: we have 'Senior Director, GTM Recruiting', page says 'Careers at Okta'",
    "source": "feed",
    "closedStreak": 0,
    "pageTitle": "Senior Director, GTM Recruiting",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-08",
    "compMax": 363000
   },
@@ -1293,7 +1293,7 @@
    "lastLive": "2026-12-01",
    "pageLocation": "Remote",
    "compMax": 325000,
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "ed6aa9aa1e",
@@ -3294,7 +3294,7 @@
    "closedStreak": 9,
    "failStreak": 1,
    "lastLive": "2026-10-15",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "ad829564d3",
@@ -3775,18 +3775,17 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Operations-and-Technology_261000677",
    "comp": "",
    "added": "2026-10-14",
-   "status": "closed",
-   "lastChecked": "2026-12-08",
-   "reason": "no longer in the employer's job feed",
+   "status": "live",
+   "lastChecked": "2026-12-09",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:citi:2",
-   "inFeed": "2026-12-06",
+   "inFeed": "2026-12-09",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 2,
-   "lastLive": "2026-12-08",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-08"
+   "failStreak": 0,
+   "lastLive": "2026-12-09",
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
   {
    "id": "cbb49c7758",
@@ -4163,7 +4162,7 @@
    "closedStreak": 2,
    "failStreak": 0,
    "lastLive": "2026-10-27",
-   "notInFeed": "2026-12-03",
+   "notInFeed": "2026-12-09",
    "compMax": 336700
   },
   {
@@ -4670,7 +4669,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-29",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "639269755f",
@@ -4916,7 +4915,7 @@
    "lastChecked": "2026-12-03",
    "reason": "HTTP 404",
    "feed": "workable:weekday-1",
-   "notInFeed": "2026-12-08",
+   "notInFeed": "2026-12-09",
    "closedStreak": 6
   },
   {
@@ -5015,18 +5014,17 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Head-of-Talent-Planning_261003869",
    "comp": "",
    "added": "2026-10-23",
-   "status": "closed",
-   "lastChecked": "2026-12-03",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-09",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:citi:2",
-   "inFeed": "2026-12-01",
+   "inFeed": "2026-12-09",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-02",
-   "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada",
-   "notInFeed": "2026-12-08"
+   "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
   {
    "id": "cb4033cd48",
@@ -5076,7 +5074,7 @@
    "lastChecked": "2026-12-05",
    "reason": "no longer in the employer's job feed",
    "feed": "workable:anthro",
-   "notInFeed": "2026-12-08",
+   "notInFeed": "2026-12-09",
    "closedStreak": 0
   },
   {
@@ -5090,10 +5088,10 @@
    "added": "2026-10-24",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:anthro",
-   "inFeed": "2026-12-08",
+   "inFeed": "2026-12-09",
    "compMax": 200000,
    "pageTitle": "Head of People",
    "closedStreak": 0,
@@ -5325,18 +5323,17 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Banking_261002549",
    "comp": "",
    "added": "2026-10-26",
-   "status": "closed",
-   "lastChecked": "2026-12-08",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-09",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:citi:2",
-   "inFeed": "2026-12-06",
+   "inFeed": "2026-12-09",
    "pageTitle": "Head of Early Career Talent for Banking",
    "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-07",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-08"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
   {
    "id": "bb485d4967",
@@ -5425,7 +5422,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "969d65a110",
@@ -6080,7 +6077,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-09",
-   "closedStreak": 211
+   "closedStreak": 212
   },
   {
    "id": "681b5a5acb",
@@ -6381,7 +6378,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-11-05",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "512899fa1a",
@@ -6608,7 +6605,7 @@
    "closedStreak": 2,
    "failStreak": 0,
    "lastLive": "2026-11-12",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "88e0cbdbc4",
@@ -7356,7 +7353,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-07",
    "pageLocation": "Remote",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "a77cb43a8f",
@@ -7369,10 +7366,10 @@
    "added": "2026-11-11",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:hadley-designs",
-   "inFeed": "2026-12-08",
+   "inFeed": "2026-12-09",
    "pageTitle": "Director of Recruiting",
    "closedStreak": 0,
    "failStreak": 0,
@@ -7390,10 +7387,10 @@
    "added": "2026-11-11",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:versa-networks",
-   "inFeed": "2026-12-08",
+   "inFeed": "2026-12-09",
    "compMax": 280000,
    "pageTitle": "Director of HR",
    "closedStreak": 0,
@@ -7562,7 +7559,7 @@
    "lastChecked": "2026-12-08",
    "reason": "HTTP 404",
    "feed": "workable:versa-networks",
-   "notInFeed": "2026-12-08",
+   "notInFeed": "2026-12-09",
    "closedStreak": 4
   },
   {
@@ -7751,7 +7748,7 @@
    "reason": "HTTP 404",
    "closedStreak": 5,
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "b897d2b259",
@@ -7964,7 +7961,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workable:raydar",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "e5eb8ab4f7",
@@ -7980,7 +7977,7 @@
    "reason": "HTTP 404",
    "closedStreak": 5,
    "feed": "workable:freelance-latin-america",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "ac3c1b3744",
@@ -8032,7 +8029,7 @@
    "reason": "HTTP 404",
    "closedStreak": 4,
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "4d24729366",
@@ -8048,7 +8045,7 @@
    "reason": "HTTP 404",
    "closedStreak": 4,
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "4b5a5cbb26",
@@ -8176,10 +8173,10 @@
    "added": "2026-11-12",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:respiris",
-   "inFeed": "2026-12-08",
+   "inFeed": "2026-12-09",
    "pageTitle": "Founding Partner (Fractional Head of People)",
    "closedStreak": 0,
    "failStreak": 0,
@@ -8197,10 +8194,10 @@
    "added": "2026-11-12",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:boldr-1",
-   "inFeed": "2026-12-08",
+   "inFeed": "2026-12-09",
    "pageTitle": "Senior Director, People Operations",
    "closedStreak": 0,
    "failStreak": 0,
@@ -8557,7 +8554,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "667d48045e",
@@ -9081,7 +9078,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-09",
-   "closedStreak": 144
+   "closedStreak": 145
   },
   {
    "id": "bad760ffba",
@@ -9335,10 +9332,10 @@
    "added": "2026-11-16",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:flosum",
-   "inFeed": "2026-12-08",
+   "inFeed": "2026-12-09",
    "pageTitle": "Head of Talent & Performance (Fractional) - B2B SaaS, Sales & Marketing Focus",
    "closedStreak": 0,
    "failStreak": 0,
@@ -9841,7 +9838,7 @@
    "reason": "page says: job is no longer",
    "closedStreak": 2,
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "2e8f124983",
@@ -10001,7 +9998,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "d6199c88bf",
@@ -10114,7 +10111,7 @@
    "lastChecked": "2026-12-03",
    "reason": "HTTP 404",
    "feed": "workable:versa-networks",
-   "notInFeed": "2026-12-08",
+   "notInFeed": "2026-12-09",
    "closedStreak": 2
   },
   {
@@ -10436,7 +10433,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "d33163086c",
@@ -10457,7 +10454,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "51627a3abf",
@@ -10478,7 +10475,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "4eb7ed8a6f",
@@ -10499,7 +10496,7 @@
    "closedStreak": 2,
    "failStreak": 0,
    "lastLive": "2026-11-23",
-   "notInFeed": "2026-12-03",
+   "notInFeed": "2026-12-09",
    "compMax": 500000
   },
   {
@@ -10521,7 +10518,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "48b67b1e33",
@@ -10557,7 +10554,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "2b4462c805",
@@ -10636,7 +10633,7 @@
    "lastChecked": "2026-12-06",
    "reason": "HTTP 404",
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-08",
+   "notInFeed": "2026-12-09",
    "closedStreak": 2
   },
   {
@@ -10652,7 +10649,7 @@
    "lastChecked": "2026-12-06",
    "reason": "HTTP 404",
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-08",
+   "notInFeed": "2026-12-09",
    "closedStreak": 2
   },
   {
@@ -10842,7 +10839,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "a4c8801c8e",
@@ -10864,7 +10861,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "90d5ca4381",
@@ -10886,7 +10883,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "d4c5732708",
@@ -10908,7 +10905,7 @@
    "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-03",
-   "notInFeed": "2026-12-03"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "c1eb1a9def",
@@ -11434,7 +11431,7 @@
    "lastChecked": "2026-12-08",
    "reason": "no longer in the employer's job feed",
    "feed": "workable:raydar",
-   "notInFeed": "2026-12-08",
+   "notInFeed": "2026-12-09",
    "closedStreak": 0
   },
   {
@@ -11625,7 +11622,7 @@
    "lastChecked": "2026-12-08",
    "reason": "HTTP 404",
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-08",
+   "notInFeed": "2026-12-09",
    "closedStreak": 2
   },
   {
@@ -11813,7 +11810,7 @@
    "reason": "HTTP 404",
    "closedStreak": 3,
    "feed": "workable:studioxag",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "b4aef1f347",
@@ -12126,10 +12123,10 @@
    "added": "2026-12-01",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:raydar",
-   "inFeed": "2026-12-08",
+   "inFeed": "2026-12-09",
    "compMax": 230000,
    "pageTitle": "Head of People",
    "closedStreak": 0,
@@ -12146,9 +12143,9 @@
    "url": "https://apply.workable.com/raydar/j/3C5F6B3B4C/",
    "comp": "$150K to $200K",
    "added": "2026-12-01",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:raydar",
    "inFeed": "2026-12-08",
@@ -12158,7 +12155,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-09",
    "pageLocation": "San Leandro, California, United States",
-   "notInFeed": "2026-12-08"
+   "notInFeed": "2026-12-09"
   },
   {
    "id": "2e0a8930e1",
@@ -12624,10 +12621,10 @@
    "added": "2026-12-03",
    "status": "live",
    "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:raydar",
-   "inFeed": "2026-12-08",
+   "inFeed": "2026-12-09",
    "pageTitle": "Lead Technical Recruiter",
    "closedStreak": 0,
    "failStreak": 0,
@@ -12729,16 +12726,16 @@
    "url": "https://www.okta.com/company/careers/opportunity/8447261?gh_jid=8447261",
    "comp": "$148,000—$203,500",
    "added": "2026-12-04",
-   "status": "live",
-   "lastChecked": "2026-12-08",
-   "reason": "kept: last check failed (title mismatch: we have 'Lead Technical Recruiter, Federal ', page says 'Careers at Okta'); last confirmed 2026-12-08",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-09",
+   "reason": "title mismatch: we have 'Lead Technical Recruiter, Federal ', page says 'Careers at Okta'",
    "source": "feed",
    "feed": "greenhouse:okta",
    "inFeed": "2026-12-09",
    "compMax": 203500,
    "pageTitle": "Lead Technical Recruiter, Federal",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-08"
   },
   {
@@ -13036,16 +13033,16 @@
    "url": "https://jobs.ashbyhq.com/whop/c1981843-a081-470c-b2c7-d03a8bdd6eee",
    "comp": "$125,000- $170,000",
    "added": "2026-12-08",
-   "status": "live",
-   "lastChecked": "2026-12-08",
-   "reason": "kept: last check failed (title mismatch: we have 'Whop · Palo Alto, CA · Full-time, in person About Whop Our mission is to deliver everyone a sustainable income. Whop is the API powering business creation, distribution, and money. People access Whop via a gamified GUI or directly with agents. Steven and Cameron met at 13 in a Facebook group. Together they built sneaker bots, crypto arbitrage bots, drop shipping SaaS, and app development agencies. There wasn't a centralized hub on the internet to do business, so in 2021 they started building Whop. Whop will power a billion people earning. The role You're the technical member of Whop's creative team, working closely with the Head of Creative Production and our designers to build, experiment, and operationalize new ways of working. You turn ideas and rough prototypes into finished work and push our output into new technical and experiential territory. This role is in person in Palo Alto. What you'll do Find the high-impact areas where AI can accelerate ideation, asset creation, iteration, and delivery, and build the processes to capture them Build and maintain scalable creative systems, templates, and workflows for Whop's creative team Rapidly prototype concepts to bring ideas to life and pressure-test feasibility Explore emerging technologies, formats, and workflows Act as the technical creative partner who shapes what's possible for the team Who you are Experience in creative technology, design and development, creative production, or a comparable hybrid role. Agency, design studio, production company, or similarly fast-paced experience preferred A strong portfolio spanning web, video/photo, or technical creative work, with evidence of curiosity, experimentation, and innovation You've implemented AI tools in a creative or production context: generative image/video, LLM-based workflows, custom agents, or automation Fluent in Figma and Adobe Suite Excellent written and verbal communication Bonus: creative coding (p5.js, Three.js, WebGL), real-time or generative tools (TouchDesigner, Unreal), VFX, and motion design How we work Our team is made up of internet entrepreneurs and ex-founders building economic infrastructure for the 21st century. These are the standards we hold each other to every day: Be technical. What you're writing, building, and doing should be technically correct, true or based in fact, even if it contradicts common sense or knowledge Force function. Every surface you touch should improve by an order of magnitude. Do not address the symptom, address the root Disagree; then commit. Fight tooth and nail when decisions are being made, but commit hard once a consensus is reached What Whop offers Best in class cash compensation and meaningful equity Real ownership and direct access to company leaders Meals, wellness support, and office benefits built for an in-person team Equinox membership and lunch and dinner Monday through Friday Rent stipend if you live within 0.5 mile of the office Unlimited PTO plus health, vision, and dental Compensation: 170K plus equity Location: Onsite in Palo Alto, 5 to 6 days a week Equal opportunity Whop is an equal opportunity employer. We consider qualified applicants without regard to race, color, religion, sex, national origin, age, disability, veteran status, sexual orientation, gender identity, or any other status protected by law. If you need a reasonable accommodation during the hiring process, let us know.', page says 'Creative Technologist'); last confirmed 2026-12-08",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-09",
+   "reason": "title mismatch: we have 'Whop · Palo Alto, CA · Full-time, in person About Whop Our mission is to deliver everyone a sustainable income. Whop is the API powering business creation, distribution, and money. People access Whop via a gamified GUI or directly with agents. Steven and Cameron met at 13 in a Facebook group. Together they built sneaker bots, crypto arbitrage bots, drop shipping SaaS, and app development agencies. There wasn't a centralized hub on the internet to do business, so in 2021 they started building Whop. Whop will power a billion people earning. The role You're the technical member of Whop's creative team, working closely with the Head of Creative Production and our designers to build, experiment, and operationalize new ways of working. You turn ideas and rough prototypes into finished work and push our output into new technical and experiential territory. This role is in person in Palo Alto. What you'll do Find the high-impact areas where AI can accelerate ideation, asset creation, iteration, and delivery, and build the processes to capture them Build and maintain scalable creative systems, templates, and workflows for Whop's creative team Rapidly prototype concepts to bring ideas to life and pressure-test feasibility Explore emerging technologies, formats, and workflows Act as the technical creative partner who shapes what's possible for the team Who you are Experience in creative technology, design and development, creative production, or a comparable hybrid role. Agency, design studio, production company, or similarly fast-paced experience preferred A strong portfolio spanning web, video/photo, or technical creative work, with evidence of curiosity, experimentation, and innovation You've implemented AI tools in a creative or production context: generative image/video, LLM-based workflows, custom agents, or automation Fluent in Figma and Adobe Suite Excellent written and verbal communication Bonus: creative coding (p5.js, Three.js, WebGL), real-time or generative tools (TouchDesigner, Unreal), VFX, and motion design How we work Our team is made up of internet entrepreneurs and ex-founders building economic infrastructure for the 21st century. These are the standards we hold each other to every day: Be technical. What you're writing, building, and doing should be technically correct, true or based in fact, even if it contradicts common sense or knowledge Force function. Every surface you touch should improve by an order of magnitude. Do not address the symptom, address the root Disagree; then commit. Fight tooth and nail when decisions are being made, but commit hard once a consensus is reached What Whop offers Best in class cash compensation and meaningful equity Real ownership and direct access to company leaders Meals, wellness support, and office benefits built for an in-person team Equinox membership and lunch and dinner Monday through Friday Rent stipend if you live within 0.5 mile of the office Unlimited PTO plus health, vision, and dental Compensation: 170K plus equity Location: Onsite in Palo Alto, 5 to 6 days a week Equal opportunity Whop is an equal opportunity employer. We consider qualified applicants without regard to race, color, religion, sex, national origin, age, disability, veteran status, sexual orientation, gender identity, or any other status protected by law. If you need a reasonable accommodation during the hiring process, let us know.', page says 'Creative Technologist'",
    "source": "feed",
    "feed": "ashby:whop",
    "inFeed": "2026-12-09",
    "compMax": 170000,
    "pageTitle": "Whop · Palo Alto, CA · Full-time, in person About Whop Our mission is to deliver everyone a sustainable income. Whop is the API powering business creation, distribution, and money. People access Whop via a gamified GUI or directly with agents. Steven and Cameron met at 13 in a Facebook group. Together they built sneaker bots, crypto arbitrage bots, drop shipping SaaS, and app development agencies. There wasn't a centralized hub on the internet to do business, so in 2021 they started building Whop. Whop will power a billion people earning. The role You're the technical member of Whop's creative team, working closely with the Head of Creative Production and our designers to build, experiment, and operationalize new ways of working. You turn ideas and rough prototypes into finished work and push our output into new technical and experiential territory. This role is in person in Palo Alto. What you'll do Find the high-impact areas where AI can accelerate ideation, asset creation, iteration, and delivery, and build the processes to capture them Build and maintain scalable creative systems, templates, and workflows for Whop's creative team Rapidly prototype concepts to bring ideas to life and pressure-test feasibility Explore emerging technologies, formats, and workflows Act as the technical creative partner who shapes what's possible for the team Who you are Experience in creative technology, design and development, creative production, or a comparable hybrid role. Agency, design studio, production company, or similarly fast-paced experience preferred A strong portfolio spanning web, video/photo, or technical creative work, with evidence of curiosity, experimentation, and innovation You've implemented AI tools in a creative or production context: generative image/video, LLM-based workflows, custom agents, or automation Fluent in Figma and Adobe Suite Excellent written and verbal communication Bonus: creative coding (p5.js, Three.js, WebGL), real-time or generative tools (TouchDesigner, Unreal), VFX, and motion design How we work Our team is made up of internet entrepreneurs and ex-founders building economic infrastructure for the 21st century. These are the standards we hold each other to every day: Be technical. What you're writing, building, and doing should be technically correct, true or based in fact, even if it contradicts common sense or knowledge Force function. Every surface you touch should improve by an order of magnitude. Do not address the symptom, address the root Disagree; then commit. Fight tooth and nail when decisions are being made, but commit hard once a consensus is reached What Whop offers Best in class cash compensation and meaningful equity Real ownership and direct access to company leaders Meals, wellness support, and office benefits built for an in-person team Equinox membership and lunch and dinner Monday through Friday Rent stipend if you live within 0.5 mile of the office Unlimited PTO plus health, vision, and dental Compensation: 170K plus equity Location: Onsite in Palo Alto, 5 to 6 days a week Equal opportunity Whop is an equal opportunity employer. We consider qualified applicants without regard to race, color, religion, sex, national origin, age, disability, veteran status, sexual orientation, gender identity, or any other status protected by law. If you need a reasonable accommodation during the hiring process, let us know.",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-08"
   },
   {
@@ -13061,27 +13058,6 @@
    "lastChecked": "2026-12-08",
    "reason": "HTTP 404",
    "closedStreak": 2
-  },
-  {
-   "id": "4655fedd2b",
-   "kind": "review",
-   "company": "Micron",
-   "title": "Senior Manager, Talent Acquisition",
-   "location": "Hiroshima - Fab 15, Japan, Japan",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
-   "comp": "",
-   "added": "2026-12-08",
-   "status": "live",
-   "lastChecked": "2026-12-09",
-   "reason": "opened normally with an Apply control",
-   "source": "feed",
-   "feed": "workday:micron:External",
-   "inFeed": "2026-12-08",
-   "closedStreak": 0,
-   "pageTitle": "Senior Manager, Talent Acquisition",
-   "failStreak": 0,
-   "lastLive": "2026-12-09",
-   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
   },
   {
    "id": "ec9921acde",
@@ -13162,123 +13138,6 @@
    "pageLocation": "Santa Clara, CA, US / Santa Clara, CA, US"
   },
   {
-   "id": "7d2d60ebb8",
-   "kind": "role",
-   "company": "Intuit",
-   "title": "Director, Executive Talent Acquisition Delivery",
-   "location": "Mountain View, CA",
-   "url": "https://jobs.intuit.com/job/mountain-view/director-executive-talent-acquisition-delivery/27595/93197310512",
-   "comp": "$271,500-$367,500",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b92320fed5",
-   "kind": "role",
-   "company": "Marqeta",
-   "title": "Senior Director, Talent Acquisition",
-   "location": "Remote (USA)",
-   "url": "https://www.marqeta.com/careers/1763227",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "9d04230496",
-   "kind": "role",
-   "company": "Cresta",
-   "title": "Head of Global Talent Acquisition",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/cresta/jobs/5106247008",
-   "comp": "$220,000-$300,000 + equity",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "bd95488012",
-   "kind": "role",
-   "company": "Cohere",
-   "title": "Director, People Operations",
-   "location": "",
-   "url": "https://jobs.lever.co/cohere/ea657534-8260-4797-bb1f-fa0e914381b8",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "6c15d98964",
-   "kind": "role",
-   "company": "Anduril",
-   "title": "Director, People Business Partners, Manufacturing",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/4791861007",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "8771da6d20",
-   "kind": "role",
-   "company": "Merlin Labs",
-   "title": "Chief People Officer",
-   "location": "On-site",
-   "url": "https://jobs.lever.co/merlinlabs/dea45b64-4cf9-4cd7-8e76-9adbd168b495",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "a0b5727b0c",
-   "kind": "role",
-   "company": "Tiberius",
-   "title": "VP of Human Resources",
-   "location": "",
-   "url": "https://jobs.lever.co/tiberius/8ea51f65-e62d-4f7d-8620-593c5e4cb2ce",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b09f63a10a",
-   "kind": "role",
-   "company": "People.ai",
-   "title": "VP of People",
-   "location": "",
-   "url": "https://jobs.lever.co/people-ai/145cfacf-3f14-4d32-8a63-8b04c7e83908",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0313fdc598",
-   "kind": "role",
-   "company": "Greenhouse",
-   "title": "VP, Talent",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/greenhouse/jobs/7875615",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
    "id": "c0b1338af1",
    "kind": "role",
    "company": "Sidetrade",
@@ -13287,139 +13146,33 @@
    "url": "https://apply.workable.com/sidetrade/jobs/view/334EBC01DC",
    "comp": "",
    "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-09",
+   "reason": "no longer in the employer's job feed",
+   "feed": "workable:sidetrade",
+   "notInFeed": "2026-12-09"
   },
   {
-   "id": "1591b0782b",
-   "kind": "role",
-   "company": "Seamless.AI",
-   "title": "VP of People",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/seamlessai/jobs/5345055004",
-   "comp": "",
+   "id": "e44af0f0b9",
+   "kind": "review",
+   "company": "Valon Tech",
+   "title": "Deployment Strategy Lead (People Manager)",
+   "location": "New York / San Francisco",
+   "url": "https://jobs.ashbyhq.com/Valon/75e5d519-9784-475a-bb48-0406ee21a597",
+   "comp": "$175K – $225K",
    "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "771547d8b3",
-   "kind": "ic",
-   "company": "Datadog",
-   "title": "Head of Leadership Search, Business Recruiting",
-   "location": "",
-   "url": "https://careers.datadoghq.com/detail/7961311/",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b616e529ae",
-   "kind": "ic",
-   "company": "Interface.ai",
-   "title": "Executive Recruiter",
-   "location": "Palo Alto, CA",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4647345006",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "bd4946bff5",
-   "kind": "ic",
-   "company": "Interface.ai",
-   "title": "Executive Recruiter (Contract)",
-   "location": "San Jose/San Francisco Bay Area",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4585460006",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e446099362",
-   "kind": "ic",
-   "company": "Turing",
-   "title": "Executive Recruiter",
-   "location": "San Francisco, CA (on-site 3-4 days)",
-   "url": "https://job-boards.greenhouse.io/turingportal/jobs/5692817004",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "89fdbb39a5",
-   "kind": "ic",
-   "company": "TRM Labs",
-   "title": "Principal Technical Recruiter",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5654756004",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "2fa4e08cf0",
-   "kind": "ic",
-   "company": "Babylist",
-   "title": "Principal Executive Recruiter",
-   "location": "US",
-   "url": "https://job-boards.greenhouse.io/babylist/jobs/5813133004",
-   "comp": "$181,770-$262,750",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "048fbc67c8",
-   "kind": "ic",
-   "company": "Babylist",
-   "title": "Principal Technical Recruiter",
-   "location": "Canada",
-   "url": "https://job-boards.greenhouse.io/babylist/jobs/6138049004",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e6aa3972be",
-   "kind": "ic",
-   "company": "LaunchDarkly",
-   "title": "Principal GTM Recruiter",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7628651003",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "3d0a9f6320",
-   "kind": "ic",
-   "company": "YipitData",
-   "title": "Senior Recruiter, Executive",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/yipitdata/jobs/7770557",
-   "comp": "",
-   "added": "2026-12-09",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-09",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:valon",
+   "inFeed": "2026-12-09",
+   "compMax": 225000,
+   "pageTitle": "Deployment Strategy Lead (People Manager)",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-09",
+   "pageLocation": "New York, New York, United States / San Francisco, California, United States"
   }
  ]
 }
