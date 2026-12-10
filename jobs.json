@@ -1419,13 +1419,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-10",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-10",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-10",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000,
@@ -5023,7 +5023,7 @@
    "inFeed": "2026-12-10",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-09",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
@@ -6078,7 +6078,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-10",
-   "closedStreak": 217
+   "closedStreak": 218
   },
   {
    "id": "681b5a5acb",
@@ -7198,10 +7198,12 @@
    "url": "https://job-boards.greenhouse.io/okta/jobs/8196226",
    "comp": "",
    "added": "2026-11-11",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-10",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "title mismatch: we have 'Senior Director, Global GTM Recruiting', page says 'Careers at Okta'",
+   "closedStreak": 0,
+   "feed": "greenhouse:okta",
+   "inFeed": "2026-12-10"
   },
   {
    "id": "35f4af4f82",
@@ -7226,10 +7228,12 @@
    "url": "https://job-boards.greenhouse.io/okta/jobs/8027504",
    "comp": "USD 210k–289k + equity",
    "added": "2026-11-11",
-   "status": "new",
+   "status": "closed",
    "lastChecked": "2026-12-10",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 0,
+   "feed": "greenhouse:okta",
+   "notInFeed": "2026-12-10"
   },
   {
    "id": "4a897f8c26",
@@ -8594,10 +8598,12 @@
    "url": "https://job-boards.greenhouse.io/okta/jobs/7540281",
    "comp": "",
    "added": "2026-11-13",
-   "status": "new",
+   "status": "closed",
    "lastChecked": "2026-12-10",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 0,
+   "feed": "greenhouse:okta",
+   "notInFeed": "2026-12-10"
   },
   {
    "id": "581b948669",
@@ -9079,7 +9085,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-10",
-   "closedStreak": 150
+   "closedStreak": 151
   },
   {
    "id": "bad760ffba",
@@ -9757,7 +9763,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-10",
-   "pageLocation": "US - CA - Foster City, United States of America"
+   "pageLocation": "US - CA - Foster City, United States of America",
+   "notInFeed": "2026-12-10"
   },
   {
    "id": "91ec92b6dd",
@@ -10164,10 +10171,12 @@
    "url": "https://job-boards.greenhouse.io/okta/jobs/7271440",
    "comp": "",
    "added": "2026-11-20",
-   "status": "new",
+   "status": "closed",
    "lastChecked": "2026-12-10",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 0,
+   "feed": "greenhouse:okta",
+   "notInFeed": "2026-12-10"
   },
   {
    "id": "7b83ea8c76",
@@ -13188,7 +13197,7 @@
    "source": "feed",
    "feed": "greenhouse:asana",
    "inFeed": "2026-12-10",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "12d8fcb355",
@@ -13309,14 +13318,14 @@
    "added": "2026-12-10",
    "status": "live",
    "lastChecked": "2026-12-10",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-10",
    "closedStreak": 0,
    "notInFeed": "2026-12-10",
    "pageTitle": "Director Strategic Operations &amp; Chief of Staff - HR Technology",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-10",
    "pageLocation": "Scottsdale-9501 East Shea Blvd, United States of America"
   },
@@ -13346,11 +13355,11 @@
    "added": "2026-12-10",
    "status": "unverifiable",
    "lastChecked": "2026-12-10",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:micron:External",
    "inFeed": "2026-12-10",
-   "closedStreak": 1
+   "closedStreak": 0
   }
  ]
 }
