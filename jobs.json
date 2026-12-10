@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-10",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-10",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-10"
@@ -1219,13 +1219,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-10",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-10",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-10",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1425,7 +1425,7 @@
    "inFeed": "2026-12-10",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-10",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000,
@@ -3778,13 +3778,13 @@
    "added": "2026-10-14",
    "status": "live",
    "lastChecked": "2026-12-10",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-10",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-10",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -5015,15 +5015,15 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Head-of-Talent-Planning_261003869",
    "comp": "",
    "added": "2026-10-23",
-   "status": "live",
-   "lastChecked": "2026-12-09",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-09",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-10",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-10",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-09",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
@@ -5326,13 +5326,13 @@
    "added": "2026-10-26",
    "status": "live",
    "lastChecked": "2026-12-10",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-10",
    "pageTitle": "Head of Early Career Talent for Banking",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-10",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -6078,7 +6078,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-10",
-   "closedStreak": 218
+   "closedStreak": 219
   },
   {
    "id": "681b5a5acb",
@@ -9085,7 +9085,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-10",
-   "closedStreak": 151
+   "closedStreak": 152
   },
   {
    "id": "bad760ffba",
@@ -9117,18 +9117,19 @@
    "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Vancouver/VP--People-Business-Partners---Talent-Development_REQ-4593",
    "comp": "$272,300 to $505,700",
    "added": "2026-11-14",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-10",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:clio:ClioCareerSite",
    "inFeed": "2026-12-10",
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "closedStreak": 0,
-   "failStreak": 1,
-   "lastLive": "2026-12-08",
-   "pageLocation": "Toronto, Canada"
+   "failStreak": 0,
+   "lastLive": "2026-12-10",
+   "pageLocation": "Toronto, Canada",
+   "notInFeed": "2026-12-10"
   },
   {
    "id": "7dbaf70482",
@@ -9755,13 +9756,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-10",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-10",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-10",
    "pageLocation": "US - CA - Foster City, United States of America",
    "notInFeed": "2026-12-10"
@@ -10200,9 +10201,9 @@
    "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8335507",
    "comp": "",
    "added": "2026-11-20",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-10",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "redirected to board with error=true",
    "source": "feed",
    "feed": "greenhouse:talkdesk2",
    "inFeed": "2026-12-10",
@@ -10210,7 +10211,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-10",
-   "pageLocation": "Remote - United States"
+   "pageLocation": "Remote - United States",
+   "notInFeed": "2026-12-10"
   },
   {
    "id": "98eb5c38e5",
@@ -13122,7 +13124,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-10",
-   "pageLocation": "Los Angeles, California, United States"
+   "pageLocation": "Los Angeles, California, United States; San Francisco, CA, United States"
   },
   {
    "id": "092000820c",
@@ -13197,7 +13199,7 @@
    "source": "feed",
    "feed": "greenhouse:asana",
    "inFeed": "2026-12-10",
-   "closedStreak": 4
+   "closedStreak": 5
   },
   {
    "id": "12d8fcb355",
@@ -13325,7 +13327,7 @@
    "closedStreak": 0,
    "notInFeed": "2026-12-10",
    "pageTitle": "Director Strategic Operations &amp; Chief of Staff - HR Technology",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-10",
    "pageLocation": "Scottsdale-9501 East Shea Blvd, United States of America"
   },
