@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-11",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-11"
@@ -1219,13 +1219,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-11",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-11",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-11",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-11",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -3631,7 +3631,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-02",
    "pageLocation": "Sun Life Indonesia - HO, Indonesia",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "e05e642d7f",
@@ -3728,12 +3728,12 @@
    "added": "2026-10-13",
    "status": "unverifiable",
    "lastChecked": "2026-12-11",
-   "reason": "HTTP 429",
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
    "source": "feed",
    "feed": "workday:cigna:cignacareers",
    "inFeed": "2026-11-25",
    "pageTitle": "Talent &amp; Performance Strategy Principal - Hybrid",
-   "closedStreak": 0,
+   "closedStreak": 1,
    "failStreak": 1,
    "lastLive": "2026-11-25",
    "pageLocation": "CT, Bloomfield, 900 Cottage Grove Rd Wilde Bldg, United States of America",
@@ -6083,7 +6083,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-11",
-   "closedStreak": 222
+   "closedStreak": 223
   },
   {
    "id": "681b5a5acb",
@@ -9090,7 +9090,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-11",
-   "closedStreak": 155
+   "closedStreak": 156
   },
   {
    "id": "bad760ffba",
@@ -9123,16 +9123,16 @@
    "comp": "$272,300 to $505,700",
    "added": "2026-11-14",
    "status": "live",
-   "lastChecked": "2026-12-10",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
+   "lastChecked": "2026-12-11",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:clio:ClioCareerSite",
    "inFeed": "2026-12-10",
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "closedStreak": 0,
-   "failStreak": 3,
-   "lastLive": "2026-12-10",
+   "failStreak": 0,
+   "lastLive": "2026-12-11",
    "pageLocation": "Toronto, Canada",
    "notInFeed": "2026-12-10"
   },
@@ -13355,27 +13355,6 @@
    "notInFeed": "2026-12-11"
   },
   {
-   "id": "4655fedd2b",
-   "kind": "review",
-   "company": "Micron",
-   "title": "Senior Manager, Talent Acquisition",
-   "location": "Hiroshima - Fab 15, Japan, Japan",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
-   "comp": "",
-   "added": "2026-12-10",
-   "status": "live",
-   "lastChecked": "2026-12-11",
-   "reason": "in the employer's job feed today and the page shows the role",
-   "source": "feed",
-   "feed": "workday:micron:External",
-   "inFeed": "2026-12-11",
-   "closedStreak": 0,
-   "pageTitle": "Senior Manager, Talent Acquisition",
-   "failStreak": 0,
-   "lastLive": "2026-12-11",
-   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
-  },
-  {
    "id": "e8aadd5ed3",
    "kind": "role",
    "company": "Snorkel AI",
@@ -13487,30 +13466,22 @@
    "closedStreak": 0
   },
   {
-   "id": "0f1b741e30",
-   "kind": "role",
-   "company": "Jobgether",
-   "title": "Head of People",
-   "location": "Remote (Canada)",
-   "url": "https://jobs.lever.co/jobgether/73b06474-db66-47db-8fe0-569e9d1ae648",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
    "id": "8bd5c138b8",
    "kind": "role",
    "company": "Paylocity",
    "title": "Senior Director, HR Data, Analytics, and Automation",
    "location": "Remote (US Central/Eastern time zones)",
    "url": "https://www.paylocity.com/company/careers/all-listings.job.49613/",
-   "comp": "",
+   "comp": "$180,000 - $250,000",
    "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-11",
+   "reason": "opened normally with an Apply control",
+   "compMax": 250000,
+   "pageTitle": "Senior Director, HR Data, Analytics, and Automation",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-11"
   },
   {
    "id": "faf1624ec4",
@@ -13521,9 +13492,11 @@
    "url": "https://job-boards.greenhouse.io/lucidmotors/jobs/4603264007",
    "comp": "",
    "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-11",
+   "reason": "no longer in the employer's job feed",
+   "feed": "greenhouse:lucidmotors",
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "0b7444d79a",
@@ -13534,35 +13507,9 @@
    "url": "https://job-boards.greenhouse.io/radixark/jobs/4236344009",
    "comp": "",
    "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "05289b9c82",
-   "kind": "ic",
-   "company": "Jobgether",
-   "title": "Principal Executive Recruiter, R&D",
-   "location": "Remote (New York)",
-   "url": "https://jobs.lever.co/jobgether/2ee3b91e-9065-4763-816a-946b0b7ddb70",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "4eaf0fbbb1",
-   "kind": "ic",
-   "company": "Jobgether",
-   "title": "Executive Recruiter",
-   "location": "Remote (Americas)",
-   "url": "https://jobs.lever.co/jobgether/8c2c2b11-10d0-41b1-ae56-64e495aa0101",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-11",
+   "reason": "HTTP 404"
   }
  ]
 }
