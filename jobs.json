@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-11",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-11"
@@ -1225,7 +1225,7 @@
    "inFeed": "2026-12-11",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-11",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1406,7 +1406,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-12",
    "pageLocation": "TEX01 - Houston, Texas (TEX01), United States of America",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "f646f3ccf4",
@@ -1417,19 +1417,18 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Vice-President--Total-Rewards--Executive-Compensation_R-292621",
    "comp": "$221,000 - $353,000",
    "added": "2026-10-08",
-   "status": "closed",
+   "status": "live",
    "lastChecked": "2026-12-11",
-   "reason": "no longer in the employer's job feed",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
-   "inFeed": "2026-12-10",
+   "inFeed": "2026-12-11",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 4,
-   "lastLive": "2026-12-10",
+   "failStreak": 0,
+   "lastLive": "2026-12-11",
    "pageLocation": "Purchase, New York, United States of America",
-   "compMax": 353000,
-   "notInFeed": "2026-12-11"
+   "compMax": 353000
   },
   {
    "id": "316397a1e0",
@@ -1451,7 +1450,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-10",
    "pageLocation": "300 New Millennium Way, Durham NC, United States of America",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "b9f79cd6bb",
@@ -2339,7 +2338,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-23",
    "pageLocation": "TEX01 - Houston, Texas (TEX01), United States of America",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "ca124f3fff",
@@ -3715,7 +3714,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-26",
    "pageLocation": "Two Destiny Way, Westlake TX, United States of America",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "f16d238d20",
@@ -3726,14 +3725,14 @@
    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Talent---Performance-Strategy-Principal---Hybrid_26012575",
    "comp": "",
    "added": "2026-10-13",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-11",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "page says: page you are looking for doesn't exist",
    "source": "feed",
    "feed": "workday:cigna:cignacareers",
    "inFeed": "2026-11-25",
    "pageTitle": "Talent &amp; Performance Strategy Principal - Hybrid",
-   "closedStreak": 1,
+   "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-11-25",
    "pageLocation": "CT, Bloomfield, 900 Cottage Grove Rd Wilde Bldg, United States of America",
@@ -6083,7 +6082,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-11",
-   "closedStreak": 223
+   "closedStreak": 224
   },
   {
    "id": "681b5a5acb",
@@ -7205,8 +7204,8 @@
    "added": "2026-11-11",
    "status": "unverifiable",
    "lastChecked": "2026-12-11",
-   "reason": "title mismatch: we have 'Senior Director, Global GTM Recruiting', page says 'Careers at Okta'",
-   "closedStreak": 0,
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1,
    "feed": "greenhouse:okta",
    "inFeed": "2026-12-11"
   },
@@ -9090,7 +9089,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-11",
-   "closedStreak": 156
+   "closedStreak": 157
   },
   {
    "id": "bad760ffba",
@@ -9759,18 +9758,17 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Assoc-Director--Global-Learning-Enablement---Employee-Engagement_R0056151-2",
    "comp": "",
    "added": "2026-11-18",
-   "status": "closed",
+   "status": "unverifiable",
    "lastChecked": "2026-12-11",
-   "reason": "no longer in the employer's job feed",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
-   "inFeed": "2026-12-10",
+   "inFeed": "2026-12-11",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
    "failStreak": 3,
    "lastLive": "2026-12-10",
-   "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-11"
+   "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
    "id": "91ec92b6dd",
@@ -11472,9 +11470,9 @@
    "url": "https://job-boards.greenhouse.io/air/jobs/4278398009",
    "comp": "",
    "added": "2026-11-24",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-11",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "redirected to board with error=true",
    "source": "feed",
    "feed": "greenhouse:air",
    "inFeed": "2026-12-11",
@@ -11482,7 +11480,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-11",
-   "pageLocation": "Arlington, Virginia, United States"
+   "pageLocation": "Arlington, Virginia, United States",
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "c7fb48bd68",
@@ -13457,13 +13456,17 @@
    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Executive-Director--Executive-Talent-Practice-Leader_R1125255",
    "comp": "",
    "added": "2026-12-11",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-11",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-11",
-   "closedStreak": 0
+   "closedStreak": 0,
+   "pageTitle": "Executive Director, Executive Talent Practice Leader",
+   "failStreak": 0,
+   "lastLive": "2026-12-11",
+   "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
   {
    "id": "8bd5c138b8",
