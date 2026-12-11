@@ -63,7 +63,7 @@
    "lastLive": "2026-10-12",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-10-12",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "4b22290326",
@@ -107,7 +107,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "aba406458f",
@@ -190,7 +190,7 @@
    "lastLive": "2026-10-21",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "5a4e8ab135",
@@ -210,7 +210,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-09",
    "feed": "workday:manh:External",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "d8a44c471f",
@@ -244,14 +244,14 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-11",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-11",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-11",
    "feed": "workday:maxar:Vantor",
-   "inFeed": "2026-12-10"
+   "inFeed": "2026-12-11"
   },
   {
    "id": "80e0418b5e",
@@ -293,7 +293,7 @@
    "lastLive": "2026-10-25",
    "feed": "workday:synchronyfinancial:careers",
    "inFeed": "2026-10-25",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "a603a39037",
@@ -357,7 +357,7 @@
    "lastLive": "2026-10-09",
    "feed": "workday:wwecorp:wwecorp",
    "inFeed": "2026-10-08",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "ff2cd61018",
@@ -390,9 +390,9 @@
    "url": "https://nvent.wd5.myworkdayjobs.com/nVent/job/St-Louis-Park-MN-US/Vice-President--Human-Resources_R21295",
    "comp": "",
    "added": "2026-10-07",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-11",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "no longer in the employer's job feed",
    "pageLocation": "St Louis Park, MN, US, United States of America",
    "pageTitle": "Vice President, Human Resources",
    "closedStreak": 1,
@@ -400,7 +400,7 @@
    "lastLive": "2026-12-03",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-03",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "38b9f2c497",
@@ -648,7 +648,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "a863d6b8a3",
@@ -670,7 +670,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "da087f01eb",
@@ -692,7 +692,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "aa800c87a5",
@@ -714,7 +714,7 @@
    "pageLocation": "US - CA - Foster City, United States of America",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-10-12",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "36eaa7fe3a",
@@ -1219,10 +1219,10 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-11",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
-   "inFeed": "2026-12-10",
+   "inFeed": "2026-12-11",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
    "failStreak": 0,
@@ -1259,9 +1259,9 @@
    "url": "https://nvent.wd5.myworkdayjobs.com/nVent/job/St-Louis-Park-MN-US/Senior-Human-Resources-Director_R22794",
    "comp": "",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-11",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-10-08",
@@ -1270,7 +1270,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-27",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "7654f99564",
@@ -1417,9 +1417,9 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Vice-President--Total-Rewards--Executive-Compensation_R-292621",
    "comp": "$221,000 - $353,000",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-11",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-10",
@@ -1429,7 +1429,7 @@
    "lastLive": "2026-12-10",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000,
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "316397a1e0",
@@ -1473,7 +1473,7 @@
    "failStreak": 2,
    "lastLive": "2026-12-07",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America",
-   "notInFeed": "2026-12-09"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "3a8f938c9a",
@@ -3102,7 +3102,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-15",
    "pageLocation": "Plaza, 751 Broad St., Newark, NJ, United States of America",
-   "notInFeed": "2026-12-09"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "10f1577d88",
@@ -3728,7 +3728,7 @@
    "added": "2026-10-13",
    "status": "unverifiable",
    "lastChecked": "2026-12-11",
-   "reason": "page had almost no text (blocked or not rendered)",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:cigna:cignacareers",
    "inFeed": "2026-11-25",
@@ -3776,9 +3776,9 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Operations-and-Technology_261000677",
    "comp": "",
    "added": "2026-10-14",
-   "status": "live",
-   "lastChecked": "2026-12-10",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-10",
+   "status": "closed",
+   "lastChecked": "2026-12-11",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-10",
@@ -3786,7 +3786,8 @@
    "closedStreak": 0,
    "failStreak": 3,
    "lastLive": "2026-12-10",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "cbb49c7758",
@@ -3955,7 +3956,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-04",
    "pageLocation": "Stamford Hub, United States of America",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "1ced805f29",
@@ -4671,7 +4672,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-29",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "639269755f",
@@ -5016,9 +5017,9 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Head-of-Talent-Planning_261003869",
    "comp": "",
    "added": "2026-10-23",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-11",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-10",
@@ -5026,7 +5027,8 @@
    "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-09",
-   "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
+   "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada",
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "cb4033cd48",
@@ -5325,9 +5327,9 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Banking_261002549",
    "comp": "",
    "added": "2026-10-26",
-   "status": "live",
-   "lastChecked": "2026-12-10",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
+   "status": "closed",
+   "lastChecked": "2026-12-11",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-10",
@@ -5335,7 +5337,8 @@
    "closedStreak": 0,
    "failStreak": 3,
    "lastLive": "2026-12-10",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "bb485d4967",
@@ -6080,7 +6083,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-11",
-   "closedStreak": 221
+   "closedStreak": 222
   },
   {
    "id": "681b5a5acb",
@@ -9087,7 +9090,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-11",
-   "closedStreak": 154
+   "closedStreak": 155
   },
   {
    "id": "bad760ffba",
@@ -9128,7 +9131,7 @@
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-10",
    "pageLocation": "Toronto, Canada",
    "notInFeed": "2026-12-10"
@@ -9756,9 +9759,9 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Assoc-Director--Global-Learning-Enablement---Employee-Engagement_R0056151-2",
    "comp": "",
    "added": "2026-11-18",
-   "status": "live",
-   "lastChecked": "2026-12-10",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-10",
+   "status": "closed",
+   "lastChecked": "2026-12-11",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-10",
@@ -9767,7 +9770,7 @@
    "failStreak": 3,
    "lastLive": "2026-12-10",
    "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "91ec92b6dd",
@@ -12188,7 +12191,7 @@
    "failStreak": 4,
    "lastLive": "2026-12-08",
    "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-10"
+   "notInFeed": "2026-12-11"
   },
   {
    "id": "809c7b3585",
@@ -13323,14 +13326,14 @@
    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Scottsdale/Director-Strategic-Operations---Chief-of-Staff---HR-Technology_R1117907",
    "comp": "",
    "added": "2026-12-10",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-11",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-10",
    "closedStreak": 1,
-   "notInFeed": "2026-12-10",
+   "notInFeed": "2026-12-11",
    "pageTitle": "Director Strategic Operations &amp; Chief of Staff - HR Technology",
    "failStreak": 4,
    "lastLive": "2026-12-10",
@@ -13356,17 +13359,21 @@
    "kind": "review",
    "company": "Micron",
    "title": "Senior Manager, Talent Acquisition",
-   "location": "",
+   "location": "Hiroshima - Fab 15, Japan, Japan",
    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
    "comp": "",
    "added": "2026-12-10",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-11",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:micron:External",
-   "inFeed": "2026-12-10",
-   "closedStreak": 1
+   "inFeed": "2026-12-11",
+   "closedStreak": 0,
+   "pageTitle": "Senior Manager, Talent Acquisition",
+   "failStreak": 0,
+   "lastLive": "2026-12-11",
+   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
   },
   {
    "id": "e8aadd5ed3",
@@ -13443,10 +13450,10 @@
    "url": "https://careers.servicenow.com/jobs/jbr0004265/senior-director-enterprise-talent-transformation/",
    "comp": "",
    "added": "2026-12-11",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-11",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "05639e203a",
@@ -13463,290 +13470,21 @@
    "closedStreak": 0
   },
   {
-   "id": "531a97dadb",
+   "id": "adfa739c81",
    "kind": "role",
-   "company": "Wellist",
-   "title": "Chief People Officer",
-   "location": "Hybrid (Boston, MA)",
-   "url": "https://job-boards.greenhouse.io/wellist/jobs/8431772002",
+   "company": "CVS Health",
+   "title": "Executive Director, Executive Talent Practice Leader",
+   "location": "CT - Hartford",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Executive-Director--Executive-Talent-Practice-Leader_R1125255",
    "comp": "",
    "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "29bbdea91b",
-   "kind": "role",
-   "company": "Conductor",
-   "title": "Head of Human Resources",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/conductor/jobs/7078709",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "318ae62486",
-   "kind": "role",
-   "company": "Gametime",
-   "title": "Chief People Officer",
-   "location": "Remote",
-   "url": "https://jobs.lever.co/gametime/6710eb48-3de8-4f37-b272-7a321d76e1c9",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0a0747f1d1",
-   "kind": "role",
-   "company": "Art Gallery of Ontario",
-   "title": "Chief, People",
-   "location": "Toronto, ON",
-   "url": "https://jobs.jobvite.com/ago/job/od8oAfw3",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "fb4a3692b2",
-   "kind": "role",
-   "company": "PPL Dynamics",
-   "title": "Chief People Officer / Head of HR",
-   "location": "",
-   "url": "https://www.careers-page.com/ppl-dynamics/job/L5639843",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0843ed5588",
-   "kind": "role",
-   "company": "GitLab",
-   "title": "Senior Director, People Business Partner",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8074689002",
-   "comp": "$184,800-$380,400",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "91430c9eb0",
-   "kind": "role",
-   "company": "GitLab",
-   "title": "Senior Director, People Business Partner",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8592710002",
-   "comp": "$184,800-$380,400",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "13f9e79e35",
-   "kind": "role",
-   "company": "Smartsheet",
-   "title": "Senior Director, Talent Experience",
-   "location": "Bellevue, WA",
-   "url": "https://www.smartsheet.com/careers/position/8191572/senior-director-talent-experience",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "5f535bbdfd",
-   "kind": "role",
-   "company": "Procore Technologies",
-   "title": "Director, Talent Operations & Analytics",
-   "location": "Austin, TX",
-   "url": "https://careers.procore.com/jobs/director-talent-operations-analytics-austin-tx-united-states",
-   "comp": "$172,000-$237,000",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "7ec1e0fbbf",
-   "kind": "role",
-   "company": "Procore Technologies",
-   "title": "Senior Director, People Partner",
-   "location": "Austin, TX",
-   "url": "https://careers.procore.com/jobs/senior-director-people-partner-austin-texas-united-states",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "689353a4cd",
-   "kind": "role",
-   "company": "Procore Technologies",
-   "title": "Director, People Analytics",
-   "location": "",
-   "url": "https://smartrecruiters.com/ProcoreTechnologies/744000037930993",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "ed6e4b967d",
-   "kind": "role",
-   "company": "Procore Technologies",
-   "title": "Director, HR Portfolio",
-   "location": "",
-   "url": "https://smartrecruiters.com/ProcoreTechnologies/744000033755208",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "53d04cce36",
-   "kind": "role",
-   "company": "Asana",
-   "title": "Head of People Partners, R&D",
-   "location": "San Francisco, CA",
-   "url": "https://asana.com/jobs/apply/8072574",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "36d6241989",
-   "kind": "role",
-   "company": "Asana",
-   "title": "Head of Technical Recruiting",
-   "location": "",
-   "url": "https://asana.com/jobs/apply/8049872",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "d128ec4110",
-   "kind": "role",
-   "company": "Versa Networks",
-   "title": "VP of People & HR",
-   "location": "Santa Clara, CA",
-   "url": "https://apply.workable.com/versa-networks/jobs/view/86DCA3DCD1.md",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "5f223785b5",
-   "kind": "role",
-   "company": "DomainTools",
-   "title": "VP, People",
-   "location": "Remote (US)",
-   "url": "https://apply.workable.com/domain-tools/jobs/view/625C094638.md",
-   "comp": "$175,000-$275,000",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b09f63a10a",
-   "kind": "role",
-   "company": "People.ai",
-   "title": "VP of People",
-   "location": "",
-   "url": "https://jobs.lever.co/people-ai/145cfacf-3f14-4d32-8a63-8b04c7e83908",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0313fdc598",
-   "kind": "role",
-   "company": "Greenhouse",
-   "title": "VP, Talent",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/greenhouse/jobs/7875615",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "95e4c395a3",
-   "kind": "role",
-   "company": "Etsy",
-   "title": "Director, People Systems and Technology",
-   "location": "Hybrid (New York, NY)",
-   "url": "https://careers.etsy.com/jobs/director-people-systems-and-technology-new-york-united-states",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "6f188bf006",
-   "kind": "role",
-   "company": "Expedia Group",
-   "title": "Talent Strategy Partner, Senior Director",
-   "location": "Seattle, WA",
-   "url": "https://careers.expediagroup.com/job/talent-strategy-partner-senior-director/seattle-wa/R-105725/",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "8cb8945dbc",
-   "kind": "role",
-   "company": "Expedia Group",
-   "title": "Director, HR Business Partner (Product & Tech)",
-   "location": "Seattle, WA",
-   "url": "https://careers.expediagroup.com/job/director-hr-business-partner-product-amp-tech/seattle-WA/R-98794",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "81dad81b16",
-   "kind": "role",
-   "company": "Expedia Group",
-   "title": "Director, Global Compensation",
-   "location": "Seattle, WA",
-   "url": "https://careers.expediagroup.com/job/director-global-compensation/seattle-wa/R-107344/",
-   "comp": "",
-   "added": "2026-12-11",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-11",
+   "reason": "HTTP 429",
+   "source": "feed",
+   "feed": "workday:cvshealth:CVS_Health_Careers",
+   "inFeed": "2026-12-11",
+   "closedStreak": 0
   }
  ]
 }
