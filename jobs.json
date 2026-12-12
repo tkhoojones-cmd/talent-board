@@ -107,7 +107,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "aba406458f",
@@ -190,7 +190,7 @@
    "lastLive": "2026-10-21",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "5a4e8ab135",
@@ -210,7 +210,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-09",
    "feed": "workday:manh:External",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "d8a44c471f",
@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-12",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-12",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-12",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-12"
@@ -294,7 +294,7 @@
    "lastLive": "2026-10-25",
    "feed": "workday:synchronyfinancial:careers",
    "inFeed": "2026-10-25",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "a603a39037",
@@ -401,7 +401,7 @@
    "lastLive": "2026-12-03",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-03",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "38b9f2c497",
@@ -649,7 +649,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "a863d6b8a3",
@@ -671,7 +671,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "da087f01eb",
@@ -693,7 +693,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "aa800c87a5",
@@ -1220,16 +1220,15 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-12",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-12",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
-   "inFeed": "2026-12-11",
+   "inFeed": "2026-12-12",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-12",
-   "pageLocation": "Atlanta, GA, United States of America",
-   "notInFeed": "2026-12-11"
+   "pageLocation": "Atlanta, GA, United States of America"
   },
   {
    "id": "857490b7a7",
@@ -1272,7 +1271,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-27",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "7654f99564",
@@ -1427,7 +1426,7 @@
    "inFeed": "2026-12-11",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-12",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000
@@ -3957,7 +3956,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-04",
    "pageLocation": "Stamford Hub, United States of America",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "1ced805f29",
@@ -6084,7 +6083,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-12",
-   "closedStreak": 228
+   "closedStreak": 229
   },
   {
    "id": "681b5a5acb",
@@ -9091,7 +9090,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-12",
-   "closedStreak": 161
+   "closedStreak": 162
   },
   {
    "id": "bad760ffba",
@@ -9134,7 +9133,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-11",
-   "pageLocation": "Toronto, Canada"
+   "pageLocation": "Toronto, Canada",
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "7dbaf70482",
@@ -13334,7 +13334,7 @@
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-10",
    "closedStreak": 1,
-   "notInFeed": "2026-12-11",
+   "notInFeed": "2026-12-12",
    "pageTitle": "Director Strategic Operations &amp; Chief of Staff - HR Technology",
    "failStreak": 4,
    "lastLive": "2026-12-10",
@@ -13458,9 +13458,9 @@
    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Executive-Director--Executive-Talent-Practice-Leader_R1125255",
    "comp": "",
    "added": "2026-12-11",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-12",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-12",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-11",
@@ -13468,7 +13468,8 @@
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
    "failStreak": 1,
    "lastLive": "2026-12-12",
-   "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
+   "pageLocation": "Hartford-Farmington Ave Rogers, United States of America",
+   "notInFeed": "2026-12-12"
   },
   {
    "id": "8bd5c138b8",
