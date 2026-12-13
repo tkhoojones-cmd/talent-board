@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-13",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-13"
@@ -1218,18 +1218,17 @@
    "url": "https://manh.wd5.myworkdayjobs.com/External/job/Atlanta-GA/Senior-Director-Talent-Management_16995",
    "comp": "",
    "added": "2026-10-08",
-   "status": "closed",
+   "status": "live",
    "lastChecked": "2026-12-13",
-   "reason": "no longer in the employer's job feed",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
-   "inFeed": "2026-12-12",
+   "inFeed": "2026-12-13",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
    "failStreak": 0,
-   "lastLive": "2026-12-12",
-   "pageLocation": "Atlanta, GA, United States of America",
-   "notInFeed": "2026-12-13"
+   "lastLive": "2026-12-13",
+   "pageLocation": "Atlanta, GA, United States of America"
   },
   {
    "id": "857490b7a7",
@@ -1430,7 +1429,8 @@
    "failStreak": 4,
    "lastLive": "2026-12-12",
    "pageLocation": "Purchase, New York, United States of America",
-   "compMax": 353000
+   "compMax": 353000,
+   "notInFeed": "2026-12-13"
   },
   {
    "id": "316397a1e0",
@@ -1577,7 +1577,7 @@
    "added": "2026-10-09",
    "status": "unverifiable",
    "lastChecked": "2026-12-13",
-   "reason": "redirected to a different page: https://measure.segmentstream.com/",
+   "reason": "redirected to a different page: https://segmentstream.com/about",
    "closedStreak": 0
   },
   {
@@ -3126,7 +3126,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-18",
    "pageLocation": "Austin, TX, United States of America",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-13"
   },
   {
    "id": "17c9428719",
@@ -6084,7 +6084,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-13",
-   "closedStreak": 232
+   "closedStreak": 233
   },
   {
    "id": "681b5a5acb",
@@ -9091,7 +9091,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-13",
-   "closedStreak": 165
+   "closedStreak": 166
   },
   {
    "id": "bad760ffba",
@@ -9762,13 +9762,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-13",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-13",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-13",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-13",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
