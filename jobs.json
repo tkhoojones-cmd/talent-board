@@ -63,7 +63,7 @@
    "lastLive": "2026-10-12",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-10-12",
-   "notInFeed": "2026-12-13"
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "4b22290326",
@@ -244,14 +244,14 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-14",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-14",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-14",
    "feed": "workday:maxar:Vantor",
-   "inFeed": "2026-12-13"
+   "inFeed": "2026-12-14"
   },
   {
    "id": "80e0418b5e",
@@ -286,10 +286,10 @@
    "added": "2026-09-01",
    "status": "unverifiable",
    "lastChecked": "2026-12-14",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "pageLocation": "Charlotte Engagement Hub NC, United States of America",
    "pageTitle": "VP, HR - Operations",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-10-25",
    "feed": "workday:synchronyfinancial:careers",
@@ -350,10 +350,10 @@
    "added": "2026-08-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-14",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "pageLocation": "Stamford, CT- WWE Headquarters, United States of America",
    "pageTitle": "VP, Recruiting",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "failStreak": 1,
    "lastLive": "2026-10-09",
    "feed": "workday:wwecorp:wwecorp",
@@ -715,7 +715,7 @@
    "pageLocation": "US - CA - Foster City, United States of America",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-10-12",
-   "notInFeed": "2026-12-13"
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "36eaa7fe3a",
@@ -1226,7 +1226,7 @@
    "inFeed": "2026-12-14",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-13",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1426,7 +1426,7 @@
    "inFeed": "2026-12-13",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-13",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000,
@@ -3738,7 +3738,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-25",
    "pageLocation": "CT, Bloomfield, 900 Cottage Grove Rd Wilde Bldg, United States of America",
-   "notInFeed": "2026-12-11"
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "bd6e3d254b",
@@ -6084,7 +6084,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-14",
-   "closedStreak": 236
+   "closedStreak": 237
   },
   {
    "id": "681b5a5acb",
@@ -8137,7 +8137,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:clio:ClioCareerSite",
-   "notInFeed": "2026-12-13",
+   "notInFeed": "2026-12-14",
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "failStreak": 0,
@@ -9091,7 +9091,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-14",
-   "closedStreak": 169
+   "closedStreak": 170
   },
   {
    "id": "bad760ffba",
@@ -9135,7 +9135,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-11",
    "pageLocation": "Toronto, Canada",
-   "notInFeed": "2026-12-13"
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "7dbaf70482",
@@ -9238,7 +9238,7 @@
    "compMax": 195700,
    "pageTitle": "Principal Recruiter",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-13"
   },
   {
@@ -9760,9 +9760,9 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Assoc-Director--Global-Learning-Enablement---Employee-Engagement_R0056151-2",
    "comp": "",
    "added": "2026-11-18",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-14",
-   "reason": "opened normally with an Apply control",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-13",
@@ -9770,7 +9770,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-14",
-   "pageLocation": "US - CA - Foster City, United States of America"
+   "pageLocation": "US - CA - Foster City, United States of America",
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "91ec92b6dd",
@@ -11388,8 +11389,8 @@
    "added": "2026-11-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-14",
-   "reason": "HTTP 403",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "a4e1e9422f",
@@ -12192,7 +12193,7 @@
    "failStreak": 4,
    "lastLive": "2026-12-08",
    "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-13"
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "809c7b3585",
@@ -13610,222 +13611,6 @@
    "lastChecked": "2026-12-14",
    "reason": "redirected to a different page: https://www.okta.com/company/careers/job-listing/?gh_jid=8196226",
    "closedStreak": 0
-  },
-  {
-   "id": "4655fedd2b",
-   "kind": "review",
-   "company": "Micron",
-   "title": "Senior Manager, Talent Acquisition",
-   "location": "Hiroshima - Fab 15, Japan, Japan",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hiroshima---Fab-15-Japan/Recruiter_JR106318-24",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "live",
-   "lastChecked": "2026-12-14",
-   "reason": "in the employer's job feed today and the page shows the role",
-   "source": "feed",
-   "feed": "workday:micron:External",
-   "inFeed": "2026-12-14",
-   "pageTitle": "Senior Manager, Talent Acquisition",
-   "closedStreak": 0,
-   "failStreak": 0,
-   "lastLive": "2026-12-14",
-   "pageLocation": "Hiroshima - Fab 15, Japan, Japan"
-  },
-  {
-   "id": "3a8f938c9a",
-   "kind": "role",
-   "company": "Practice Better",
-   "title": "Head of People",
-   "location": "Remote, Canada",
-   "url": "https://job-boards.greenhouse.io/practicebetter/jobs/4800964008",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "7d2d60ebb8",
-   "kind": "role",
-   "company": "Intuit",
-   "title": "Director, Executive Talent Acquisition Delivery",
-   "location": "Mountain View, CA",
-   "url": "https://jobs.intuit.com/job/mountain-view/director-executive-talent-acquisition-delivery/27595/93197310512",
-   "comp": "USD 271,500–367,500",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b92320fed5",
-   "kind": "role",
-   "company": "Marqeta",
-   "title": "Senior Director, Talent Acquisition",
-   "location": "Remote, US",
-   "url": "https://www.marqeta.com/careers/1763227",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "bd95488012",
-   "kind": "role",
-   "company": "Cohere",
-   "title": "Director - People Operations",
-   "location": "Hybrid (Toronto)",
-   "url": "https://jobs.lever.co/cohere/ea657534-8260-4797-bb1f-fa0e914381b8",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b09f63a10a",
-   "kind": "role",
-   "company": "Backstory",
-   "title": "VP of People",
-   "location": "Remote",
-   "url": "https://jobs.lever.co/people-ai/145cfacf-3f14-4d32-8a63-8b04c7e83908",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "6c15d98964",
-   "kind": "role",
-   "company": "Anduril",
-   "title": "Director, People Business Partners, Manufacturing",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/4791861007",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0313fdc598",
-   "kind": "role",
-   "company": "Greenhouse",
-   "title": "VP, Talent",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/greenhouse/jobs/7875615",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "1591b0782b",
-   "kind": "role",
-   "company": "Seamless.AI",
-   "title": "Vice President of People - Remote US",
-   "location": "Remote, US",
-   "url": "https://job-boards.greenhouse.io/seamlessai/jobs/5345055004",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "52ebd5fee5",
-   "kind": "role",
-   "company": "Raydar",
-   "title": "Head of Talent",
-   "location": "Palo Alto, CA",
-   "url": "https://apply.workable.com/raydar/jobs/view/7B2584AC2A.md",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "788db653bf",
-   "kind": "ic",
-   "company": "Toast",
-   "title": "Principal TA Partner, Leadership Recruiting",
-   "location": "Remote, US",
-   "url": "https://careers.toasttab.com/jobs/principal-ta-partner-leadership-recruiting-remote-united-states",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b616e529ae",
-   "kind": "ic",
-   "company": "interface.ai",
-   "title": "Executive Recruiter",
-   "location": "Palo Alto, CA",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4647345006",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "bd4946bff5",
-   "kind": "ic",
-   "company": "interface.ai",
-   "title": "Executive Recruiter (Contract)",
-   "location": "San Jose / SF Bay Area",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4585460006",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e446099362",
-   "kind": "ic",
-   "company": "Turing",
-   "title": "Executive Recruiter",
-   "location": "On-site (San Francisco)",
-   "url": "https://job-boards.greenhouse.io/turingportal/jobs/5692817004",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "2fa4e08cf0",
-   "kind": "ic",
-   "company": "Babylist",
-   "title": "Principal Executive Recruiter",
-   "location": "US",
-   "url": "https://job-boards.greenhouse.io/babylist/jobs/5813133004",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "7e1fe2564b",
-   "kind": "ic",
-   "company": "Joby Aviation",
-   "title": "Senior/Staff G&A & Business Recruiter",
-   "location": "",
-   "url": "https://careers-jobyaviation.icims.com/jobs/5321/senior-staff-g&a-&-business-recruiter/job",
-   "comp": "",
-   "added": "2026-12-14",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
   }
  ]
 }
