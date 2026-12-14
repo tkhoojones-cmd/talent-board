@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-14",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-14",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-14",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-14"
@@ -286,10 +286,10 @@
    "added": "2026-09-01",
    "status": "unverifiable",
    "lastChecked": "2026-12-14",
-   "reason": "HTTP 429",
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
    "pageLocation": "Charlotte Engagement Hub NC, United States of America",
    "pageTitle": "VP, HR - Operations",
-   "closedStreak": 0,
+   "closedStreak": 1,
    "failStreak": 0,
    "lastLive": "2026-10-25",
    "feed": "workday:synchronyfinancial:careers",
@@ -350,10 +350,10 @@
    "added": "2026-08-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-14",
-   "reason": "HTTP 429",
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
    "pageLocation": "Stamford, CT- WWE Headquarters, United States of America",
    "pageTitle": "VP, Recruiting",
-   "closedStreak": 0,
+   "closedStreak": 1,
    "failStreak": 1,
    "lastLive": "2026-10-09",
    "feed": "workday:wwecorp:wwecorp",
@@ -1218,15 +1218,15 @@
    "url": "https://manh.wd5.myworkdayjobs.com/External/job/Atlanta-GA/Senior-Director-Talent-Management_16995",
    "comp": "",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-13",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-13",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-14",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-14",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-13",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1418,9 +1418,9 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Vice-President--Total-Rewards--Executive-Compensation_R-292621",
    "comp": "$221,000 - $353,000",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-13",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-13",
+   "status": "closed",
+   "lastChecked": "2026-12-14",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-13",
@@ -1430,7 +1430,7 @@
    "lastLive": "2026-12-13",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000,
-   "notInFeed": "2026-12-13"
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "316397a1e0",
@@ -5007,7 +5007,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-06",
    "pageLocation": "Minneapolis, MN, United States of America",
-   "notInFeed": "2026-12-13"
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "b4f71f5dd5",
@@ -6084,7 +6084,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-14",
-   "closedStreak": 237
+   "closedStreak": 238
   },
   {
    "id": "681b5a5acb",
@@ -8205,15 +8205,16 @@
    "added": "2026-11-12",
    "status": "live",
    "lastChecked": "2026-12-14",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: job is no longer); last confirmed 2026-12-14",
    "source": "feed",
    "feed": "workable:boldr-1",
    "inFeed": "2026-12-14",
    "pageTitle": "Senior Director, People Operations",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-14",
-   "pageLocation": "Toronto, Ontario, Canada"
+   "pageLocation": "Toronto, Ontario, Canada",
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "7ff9264965",
@@ -9091,7 +9092,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-14",
-   "closedStreak": 170
+   "closedStreak": 171
   },
   {
    "id": "bad760ffba",
@@ -9229,16 +9230,16 @@
    "url": "https://job-boards.greenhouse.io/coinbase/jobs/8260302",
    "comp": "$166,345—$195,700",
    "added": "2026-11-15",
-   "status": "live",
-   "lastChecked": "2026-12-13",
-   "reason": "kept: last check failed (HTTP 403); last confirmed 2026-12-13",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-14",
+   "reason": "HTTP 403",
    "source": "feed",
    "feed": "greenhouse:coinbase",
    "inFeed": "2026-12-14",
    "compMax": 195700,
    "pageTitle": "Principal Recruiter",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-13"
   },
   {
@@ -11389,8 +11390,8 @@
    "added": "2026-11-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-14",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 403",
+   "closedStreak": 0
   },
   {
    "id": "a4e1e9422f",
@@ -13335,7 +13336,7 @@
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-10",
    "closedStreak": 1,
-   "notInFeed": "2026-12-13",
+   "notInFeed": "2026-12-14",
    "pageTitle": "Director Strategic Operations &amp; Chief of Staff - HR Technology",
    "failStreak": 4,
    "lastLive": "2026-12-10",
@@ -13367,14 +13368,14 @@
    "added": "2026-12-10",
    "status": "live",
    "lastChecked": "2026-12-14",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (no Apply control found); last confirmed 2026-12-14",
    "source": "feed",
    "feed": "greenhouse:snorkelai",
    "inFeed": "2026-12-14",
    "compMax": 300000,
    "pageTitle": "Director of Technical Recruiting - Research",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-14",
    "pageLocation": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)"
   },
@@ -13470,7 +13471,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-12",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America",
-   "notInFeed": "2026-12-13"
+   "notInFeed": "2026-12-14"
   },
   {
    "id": "8bd5c138b8",
@@ -13611,6 +13612,27 @@
    "lastChecked": "2026-12-14",
    "reason": "redirected to a different page: https://www.okta.com/company/careers/job-listing/?gh_jid=8196226",
    "closedStreak": 0
+  },
+  {
+   "id": "9d61b8efd0",
+   "kind": "role",
+   "company": "JPMorgan Chase",
+   "title": "Vice President, Talent Strategy & Insights - Promotion Strategy",
+   "location": "Jersey City, NJ, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812138",
+   "comp": "",
+   "added": "2026-12-14",
+   "status": "live",
+   "lastChecked": "2026-12-14",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
+   "inFeed": "2026-12-14",
+   "pageTitle": "Vice President, Talent Strategy & Insights - Promotion Strategy",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-14",
+   "pageLocation": "Jersey City, NJ, United States"
   }
  ]
 }
