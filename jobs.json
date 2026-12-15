@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-15",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-15"
@@ -349,9 +349,9 @@
    "url": "https://wwecorp.wd5.myworkdayjobs.com/wwecorp/job/Stamford-CT--WWE-Headquarters/VP--Recruiting_R0008465-4",
    "comp": "",
    "added": "2026-08-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-15",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "no longer in the employer's job feed",
    "pageLocation": "Stamford, CT- WWE Headquarters, United States of America",
    "pageTitle": "VP, Recruiting",
    "closedStreak": 1,
@@ -359,7 +359,7 @@
    "lastLive": "2026-10-09",
    "feed": "workday:wwecorp:wwecorp",
    "inFeed": "2026-10-08",
-   "notInFeed": "2026-12-13"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "ff2cd61018",
@@ -1221,12 +1221,12 @@
    "added": "2026-10-08",
    "status": "unverifiable",
    "lastChecked": "2026-12-15",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-15",
    "pageTitle": "Senior Director Talent Management",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-13",
    "pageLocation": "Atlanta, GA, United States of America"
@@ -6086,7 +6086,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-15",
-   "closedStreak": 240
+   "closedStreak": 241
   },
   {
    "id": "681b5a5acb",
@@ -8207,15 +8207,15 @@
    "url": "https://apply.workable.com/boldr-1/j/B9C00A47C2/",
    "comp": "",
    "added": "2026-11-12",
-   "status": "live",
-   "lastChecked": "2026-12-14",
-   "reason": "kept: last check failed (redirected to a different page: https://apply.workable.com/boldr-1/?not_found=true); last confirmed 2026-12-14",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-15",
+   "reason": "redirected to a different page: https://apply.workable.com/boldr-1/?not_found=true",
    "source": "feed",
    "feed": "workable:boldr-1",
    "inFeed": "2026-12-14",
    "pageTitle": "Senior Director, People Operations",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-14",
    "pageLocation": "Toronto, Ontario, Canada",
    "notInFeed": "2026-12-14"
@@ -9101,7 +9101,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-15",
-   "closedStreak": 173
+   "closedStreak": 174
   },
   {
    "id": "bad760ffba",
@@ -9772,13 +9772,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-15",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-15",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-15",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -12157,7 +12157,7 @@
    "compMax": 230000,
    "pageTitle": "Head of People",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-14",
    "pageLocation": "San Francisco, California, United States"
   },
@@ -13738,10 +13738,10 @@
    "url": "https://apply.workable.com/hadley-designs/jobs/view/2C15E56237",
    "comp": "",
    "added": "2026-12-15",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-15",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "afca67e492",
@@ -13752,10 +13752,10 @@
    "url": "https://apply.workable.com/curewiki-1/jobs/view/C5F76A6ED6",
    "comp": "",
    "added": "2026-12-15",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-15",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "9690396440",
@@ -13768,13 +13768,13 @@
    "added": "2026-12-15",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-15",
    "source": "feed",
    "feed": "workday:fmr:FidelityCareers",
    "inFeed": "2026-12-15",
    "pageTitle": "Head of University and Early Career Talent",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-15",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   }
