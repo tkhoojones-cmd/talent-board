@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-15",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-15"
@@ -1283,9 +1283,9 @@
    "url": "https://apply.workable.com/montera/j/49CB1A370E/",
    "comp": "$275,000 – $325,000",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-15",
-   "reason": "redirected to a different page: https://apply.workable.com/montera/?not_found=true",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:montera",
    "inFeed": "2026-12-01",
@@ -1295,7 +1295,7 @@
    "lastLive": "2026-12-01",
    "pageLocation": "Remote",
    "compMax": 325000,
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "ed6aa9aa1e",
@@ -3127,7 +3127,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-18",
    "pageLocation": "Austin, TX, United States of America",
-   "notInFeed": "2026-12-13"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "17c9428719",
@@ -4921,7 +4921,7 @@
    "lastChecked": "2026-12-09",
    "reason": "HTTP 404",
    "feed": "workable:weekday-1",
-   "notInFeed": "2026-12-14",
+   "notInFeed": "2026-12-15",
    "closedStreak": 7
   },
   {
@@ -5081,7 +5081,7 @@
    "lastChecked": "2026-12-12",
    "reason": "no longer in the employer's job feed",
    "feed": "workable:anthro",
-   "notInFeed": "2026-12-14",
+   "notInFeed": "2026-12-15",
    "closedStreak": 0
   },
   {
@@ -5095,10 +5095,10 @@
    "added": "2026-10-24",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:anthro",
-   "inFeed": "2026-12-14",
+   "inFeed": "2026-12-15",
    "compMax": 200000,
    "pageTitle": "Head of People",
    "closedStreak": 0,
@@ -6086,7 +6086,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-15",
-   "closedStreak": 241
+   "closedStreak": 242
   },
   {
    "id": "681b5a5acb",
@@ -7357,9 +7357,9 @@
    "url": "https://apply.workable.com/hadley-designs/j/744DF3AAE8/",
    "comp": "",
    "added": "2026-11-11",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-15",
-   "reason": "redirected to a different page: https://apply.workable.com/hadley-designs/?not_found=true",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:hadley-designs",
    "inFeed": "2026-12-07",
@@ -7368,7 +7368,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-07",
    "pageLocation": "Remote",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "a77cb43a8f",
@@ -7381,10 +7381,10 @@
    "added": "2026-11-11",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:hadley-designs",
-   "inFeed": "2026-12-14",
+   "inFeed": "2026-12-15",
    "pageTitle": "Director of Recruiting",
    "closedStreak": 0,
    "failStreak": 0,
@@ -7402,10 +7402,10 @@
    "added": "2026-11-11",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:versa-networks",
-   "inFeed": "2026-12-14",
+   "inFeed": "2026-12-15",
    "compMax": 280000,
    "pageTitle": "Director of HR",
    "closedStreak": 0,
@@ -7574,7 +7574,7 @@
    "lastChecked": "2026-12-15",
    "reason": "HTTP 404",
    "feed": "workable:versa-networks",
-   "notInFeed": "2026-12-14",
+   "notInFeed": "2026-12-15",
    "closedStreak": 5
   },
   {
@@ -7763,7 +7763,7 @@
    "reason": "HTTP 404",
    "closedStreak": 6,
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "b897d2b259",
@@ -7976,7 +7976,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workable:raydar",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "e5eb8ab4f7",
@@ -7992,7 +7992,7 @@
    "reason": "HTTP 404",
    "closedStreak": 6,
    "feed": "workable:freelance-latin-america",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "ac3c1b3744",
@@ -8044,7 +8044,7 @@
    "reason": "HTTP 404",
    "closedStreak": 5,
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "4d24729366",
@@ -8060,7 +8060,7 @@
    "reason": "HTTP 404",
    "closedStreak": 5,
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "4b5a5cbb26",
@@ -8188,10 +8188,10 @@
    "added": "2026-11-12",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:respiris",
-   "inFeed": "2026-12-14",
+   "inFeed": "2026-12-15",
    "pageTitle": "Founding Partner (Fractional Head of People)",
    "closedStreak": 0,
    "failStreak": 0,
@@ -8207,9 +8207,9 @@
    "url": "https://apply.workable.com/boldr-1/j/B9C00A47C2/",
    "comp": "",
    "added": "2026-11-12",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-15",
-   "reason": "redirected to a different page: https://apply.workable.com/boldr-1/?not_found=true",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:boldr-1",
    "inFeed": "2026-12-14",
@@ -8218,7 +8218,7 @@
    "failStreak": 4,
    "lastLive": "2026-12-14",
    "pageLocation": "Toronto, Ontario, Canada",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "7ff9264965",
@@ -9101,7 +9101,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-15",
-   "closedStreak": 174
+   "closedStreak": 175
   },
   {
    "id": "bad760ffba",
@@ -9355,10 +9355,10 @@
    "added": "2026-11-16",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:flosum",
-   "inFeed": "2026-12-14",
+   "inFeed": "2026-12-15",
    "pageTitle": "Head of Talent & Performance (Fractional) - B2B SaaS, Sales & Marketing Focus",
    "closedStreak": 0,
    "failStreak": 0,
@@ -9772,13 +9772,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-15",
+   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-15",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-15",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-15",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -9860,7 +9860,7 @@
    "reason": "page says: job is no longer",
    "closedStreak": 3,
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "2e8f124983",
@@ -10133,7 +10133,7 @@
    "lastChecked": "2026-12-09",
    "reason": "HTTP 404",
    "feed": "workable:versa-networks",
-   "notInFeed": "2026-12-14",
+   "notInFeed": "2026-12-15",
    "closedStreak": 3
   },
   {
@@ -10658,7 +10658,7 @@
    "lastChecked": "2026-12-12",
    "reason": "HTTP 404",
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-14",
+   "notInFeed": "2026-12-15",
    "closedStreak": 3
   },
   {
@@ -10674,7 +10674,7 @@
    "lastChecked": "2026-12-12",
    "reason": "HTTP 404",
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-14",
+   "notInFeed": "2026-12-15",
    "closedStreak": 3
   },
   {
@@ -11398,8 +11398,8 @@
    "added": "2026-11-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-15",
-   "reason": "HTTP 403",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "a4e1e9422f",
@@ -11452,11 +11452,11 @@
    "url": "https://apply.workable.com/raydar/jobs/view/7B2584AC2A.md",
    "comp": "$185K-$225K",
    "added": "2026-11-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-15",
-   "reason": "no Apply control found",
+   "reason": "no longer in the employer's job feed",
    "feed": "workable:raydar",
-   "notInFeed": "2026-12-14",
+   "notInFeed": "2026-12-15",
    "closedStreak": 0
   },
   {
@@ -11648,7 +11648,7 @@
    "lastChecked": "2026-12-15",
    "reason": "HTTP 404",
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-14",
+   "notInFeed": "2026-12-15",
    "closedStreak": 3
   },
   {
@@ -11836,7 +11836,7 @@
    "reason": "HTTP 404",
    "closedStreak": 4,
    "feed": "workable:studioxag",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "b4aef1f347",
@@ -12148,9 +12148,9 @@
    "url": "https://apply.workable.com/raydar/j/B676BA509A/",
    "comp": "$180K to $230K",
    "added": "2026-12-01",
-   "status": "live",
-   "lastChecked": "2026-12-14",
-   "reason": "kept: last check failed (redirected to a different page: https://apply.workable.com/raydar/?not_found=true); last confirmed 2026-12-14",
+   "status": "closed",
+   "lastChecked": "2026-12-15",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:raydar",
    "inFeed": "2026-12-14",
@@ -12159,7 +12159,8 @@
    "closedStreak": 0,
    "failStreak": 3,
    "lastLive": "2026-12-14",
-   "pageLocation": "San Francisco, California, United States"
+   "pageLocation": "San Francisco, California, United States",
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "4716310bce",
@@ -12172,10 +12173,10 @@
    "added": "2026-12-01",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:raydar",
-   "inFeed": "2026-12-14",
+   "inFeed": "2026-12-15",
    "compMax": 200000,
    "pageTitle": "Lead Technical Recruiter",
    "closedStreak": 0,
@@ -12647,10 +12648,10 @@
    "added": "2026-12-03",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:raydar",
-   "inFeed": "2026-12-14",
+   "inFeed": "2026-12-15",
    "pageTitle": "Lead Technical Recruiter",
    "closedStreak": 0,
    "failStreak": 0,
@@ -13176,7 +13177,7 @@
    "lastChecked": "2026-12-09",
    "reason": "no longer in the employer's job feed",
    "feed": "workable:sidetrade",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "e44af0f0b9",
@@ -13365,7 +13366,7 @@
    "lastChecked": "2026-12-10",
    "reason": "no longer in the employer's job feed",
    "feed": "workable:flosum",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "e8aadd5ed3",
@@ -13741,7 +13742,9 @@
    "status": "closed",
    "lastChecked": "2026-12-15",
    "reason": "HTTP 404",
-   "closedStreak": 2
+   "closedStreak": 2,
+   "feed": "workable:hadley-designs",
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "afca67e492",
@@ -13755,7 +13758,9 @@
    "status": "closed",
    "lastChecked": "2026-12-15",
    "reason": "HTTP 404",
-   "closedStreak": 2
+   "closedStreak": 2,
+   "feed": "workable:curewiki-1",
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "9690396440",
@@ -13774,269 +13779,31 @@
    "inFeed": "2026-12-15",
    "pageTitle": "Head of University and Early Career Talent",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-15",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   },
   {
-   "id": "bd4946bff5",
-   "kind": "ic",
-   "company": "Interface.ai",
-   "title": "Executive Recruiter (Contract)",
-   "location": "San Jose / SF Bay Area",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4585460006",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b616e529ae",
-   "kind": "ic",
-   "company": "Interface.ai",
-   "title": "Executive Recruiter",
-   "location": "Palo Alto, CA (in office)",
-   "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4647345006",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "2fa4e08cf0",
-   "kind": "ic",
-   "company": "Babylist",
-   "title": "Principal Executive Recruiter",
-   "location": "US",
-   "url": "https://job-boards.greenhouse.io/babylist/jobs/5813133004",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "048fbc67c8",
-   "kind": "ic",
-   "company": "Babylist",
-   "title": "Principal Executive Recruiter",
-   "location": "US",
-   "url": "https://job-boards.greenhouse.io/babylist/jobs/6138049004",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "89fdbb39a5",
-   "kind": "ic",
-   "company": "TRM Labs",
-   "title": "Principal Technical Recruiter (Engineering Leadership)",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5654756004",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e446099362",
-   "kind": "ic",
-   "company": "Turing",
-   "title": "Executive Recruiter",
-   "location": "San Francisco, CA (3-4 days onsite)",
-   "url": "https://job-boards.greenhouse.io/turingportal/jobs/5692817004",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "3d0a9f6320",
-   "kind": "ic",
-   "company": "YipitData",
-   "title": "Senior Recruiter, Executive",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/yipitdata/jobs/7770557",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "e6aa3972be",
-   "kind": "ic",
-   "company": "LaunchDarkly",
-   "title": "Principal GTM Recruiter",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7628651003",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "6fbccf8314",
-   "kind": "ic",
-   "company": "Databricks",
-   "title": "Executive Search, Technical Sourcer",
-   "location": "",
-   "url": "https://www.databricks.com/company/careers/recruiting/executive-search-technical-sourcer-7782404002",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "788db653bf",
-   "kind": "ic",
-   "company": "Toast",
-   "title": "Principal TA Partner, Leadership Recruiting",
-   "location": "Remote (US)",
-   "url": "https://careers.toasttab.com/jobs/principal-ta-partner-leadership-recruiting-remote-united-states",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b09f63a10a",
+   "id": "643f934bc3",
    "kind": "role",
-   "company": "People.ai",
-   "title": "VP of People",
-   "location": "Remote",
-   "url": "https://jobs.lever.co/people-ai/145cfacf-3f14-4d32-8a63-8b04c7e83908",
-   "comp": "",
+   "company": "Kamino",
+   "title": "Head of People",
+   "location": "New York",
+   "url": "https://jobs.ashbyhq.com/kamino/ae4fcd28-4bb3-4e63-81d3-80c50196e22d",
+   "comp": "$200,000–$250,000",
    "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "7d2d60ebb8",
-   "kind": "role",
-   "company": "Intuit",
-   "title": "Director, Executive Talent Acquisition Delivery",
-   "location": "Mountain View, CA",
-   "url": "https://jobs.intuit.com/job/mountain-view/director-executive-talent-acquisition-delivery/27595/93197310512",
-   "comp": "$271.5K–$367.5K",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b92320fed5",
-   "kind": "role",
-   "company": "Marqeta",
-   "title": "Senior Director, Talent Acquisition",
-   "location": "Remote (US)",
-   "url": "https://www.marqeta.com/careers/1763227",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "bd95488012",
-   "kind": "role",
-   "company": "Cohere",
-   "title": "Director - People Operations",
-   "location": "Hybrid (Toronto)",
-   "url": "https://jobs.lever.co/cohere/ea657534-8260-4797-bb1f-fa0e914381b8",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "6c15d98964",
-   "kind": "role",
-   "company": "Anduril",
-   "title": "Director, People Business Partners, Manufacturing",
-   "location": "Costa Mesa, CA",
-   "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/4791861007",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "1591b0782b",
-   "kind": "role",
-   "company": "Seamless.AI",
-   "title": "Vice President of People - Remote US",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/seamlessai/jobs/5345055004",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "7f63bc7c80",
-   "kind": "role",
-   "company": "Checkr",
-   "title": "VP, Total Rewards & People Operations",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/checkr/jobs/7804524",
-   "comp": "$364K–$403K",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0313fdc598",
-   "kind": "role",
-   "company": "Greenhouse",
-   "title": "VP, Talent",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/greenhouse/jobs/7875615",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0b7444d79a",
-   "kind": "role",
-   "company": "RadixArk",
-   "title": "Head of People & Talent",
-   "location": "Palo Alto, CA",
-   "url": "https://job-boards.greenhouse.io/radixark/jobs/4236344009",
-   "comp": "",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "c113b7a31a",
-   "kind": "role",
-   "company": "Raydar",
-   "title": "Head of Talent",
-   "location": "Palo Alto, CA",
-   "url": "https://apply.workable.com/raydar/jobs/view/7B2584AC2A",
-   "comp": "$185K–$225K",
-   "added": "2026-12-15",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-15",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:kamino",
+   "inFeed": "2026-12-15",
+   "compMax": 250000,
+   "pageTitle": "Head of People",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-15",
+   "pageLocation": "New York City, New York, United States"
   }
  ]
 }
