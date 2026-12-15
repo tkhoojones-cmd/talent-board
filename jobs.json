@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-15",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 0,
    "lastLive": "2026-12-15",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-15"
@@ -6086,7 +6086,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-15",
-   "closedStreak": 242
+   "closedStreak": 243
   },
   {
    "id": "681b5a5acb",
@@ -8141,7 +8141,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:clio:ClioCareerSite",
-   "notInFeed": "2026-12-14",
+   "notInFeed": "2026-12-15",
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "failStreak": 0,
@@ -9101,7 +9101,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-15",
-   "closedStreak": 175
+   "closedStreak": 176
   },
   {
    "id": "bad760ffba",
@@ -9145,7 +9145,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-11",
    "pageLocation": "Toronto, Canada",
-   "notInFeed": "2026-12-14"
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "7dbaf70482",
@@ -9772,13 +9772,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-15",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-15",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 0,
    "lastLive": "2026-12-15",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -11396,10 +11396,10 @@
    "url": "https://jobs.adp.com/en/jobs/278800/sr-director-field-learning-business-partner/",
    "comp": "",
    "added": "2026-11-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-15",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "a4e1e9422f",
@@ -12182,7 +12182,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-15",
-   "pageLocation": "San Leandro, California, United States"
+   "pageLocation": "San Leandro, California, United States",
+   "notInFeed": "2026-12-15"
   },
   {
    "id": "2e0a8930e1",
@@ -13473,13 +13474,13 @@
    "added": "2026-12-11",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-15",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-15",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-15",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13773,13 +13774,13 @@
    "added": "2026-12-15",
    "status": "live",
    "lastChecked": "2026-12-15",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-15",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:fmr:FidelityCareers",
    "inFeed": "2026-12-15",
    "pageTitle": "Head of University and Early Career Talent",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 0,
    "lastLive": "2026-12-15",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   },
@@ -13804,6 +13805,48 @@
    "failStreak": 0,
    "lastLive": "2026-12-15",
    "pageLocation": "New York City, New York, United States"
+  },
+  {
+   "id": "0afb88326e",
+   "kind": "ic",
+   "company": "VulcanForms",
+   "title": "Staff Recruiter, Mission Systems",
+   "location": "Devens, MA",
+   "url": "https://ats.rippling.com/vulcanforms/jobs/17026475-90e6-4f13-8d9d-56633cf23b02",
+   "comp": "$112,000 to 153,000",
+   "added": "2026-12-15",
+   "status": "live",
+   "lastChecked": "2026-12-15",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "rippling:vulcanforms",
+   "inFeed": "2026-12-15",
+   "compMax": 153000,
+   "pageTitle": "Staff Recruiter, Mission Systems",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-15"
+  },
+  {
+   "id": "6f1f2cffe7",
+   "kind": "ic",
+   "company": "Amazon.com Services LLC",
+   "title": "Principal Executive Recruiter",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10629355/principal-executive-recruiter",
+   "comp": "",
+   "added": "2026-12-15",
+   "status": "live",
+   "lastChecked": "2026-12-15",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": null,
+   "inFeed": "2026-12-15",
+   "pageTitle": "Principal Executive Recruiter",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-15",
+   "pageLocation": "Santa Clara, CA, US / Nashville, TN, US / Seattle, WA, US / Arlington, VA, US / New York, NY, US"
   }
  ]
 }
