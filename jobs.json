@@ -1227,7 +1227,7 @@
    "inFeed": "2026-12-18",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-18",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -5334,13 +5334,13 @@
    "added": "2026-10-26",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-18",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-18",
    "pageTitle": "Head of Early Career Talent for Banking",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-18",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -6088,7 +6088,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-18",
-   "closedStreak": 258
+   "closedStreak": 259
   },
   {
    "id": "681b5a5acb",
@@ -8145,7 +8145,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:clio:ClioCareerSite",
-   "notInFeed": "2026-12-16",
+   "notInFeed": "2026-12-18",
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "failStreak": 0,
@@ -8924,9 +8924,9 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8212083",
    "comp": "$224K–$308K",
    "added": "2026-11-14",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": null,
+   "reason": "no Apply control found",
    "closedStreak": 0
   },
   {
@@ -9106,7 +9106,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-18",
-   "closedStreak": 191
+   "closedStreak": 192
   },
   {
    "id": "bad760ffba",
@@ -9138,9 +9138,9 @@
    "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Vancouver/VP--People-Business-Partners---Talent-Development_REQ-4593",
    "comp": "$272,300 to $505,700",
    "added": "2026-11-14",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-18",
-   "reason": "opened normally with an Apply control",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:clio:ClioCareerSite",
    "inFeed": "2026-12-16",
@@ -9150,7 +9150,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-18",
    "pageLocation": "Toronto, Canada",
-   "notInFeed": "2026-12-16"
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "7dbaf70482",
@@ -9739,10 +9739,10 @@
    "url": "https://www.disneycareers.com/en/job/burbank/vp-transformation-management-office-tmo/391/97236079920",
    "comp": "",
    "added": "2026-11-18",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "2b5a659205",
@@ -9777,13 +9777,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-18",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-18",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-18",
    "pageLocation": "US - CA - Foster City, United States of America",
    "notInFeed": "2026-12-18"
@@ -12763,9 +12763,9 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8447261",
    "comp": "$148,000—$203,500",
    "added": "2026-12-04",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": null,
+   "reason": "title mismatch: we have 'Lead Technical Recruiter, Federal ', page says 'Careers at Okta'",
    "source": "feed",
    "feed": "greenhouse:okta",
    "inFeed": "2026-12-18",
@@ -13126,9 +13126,9 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8196226",
    "comp": "",
    "added": "2026-12-09",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": null,
+   "reason": "title mismatch: we have 'Senior Director, Global GTM Recruiting', page says 'Careers at Okta'",
    "closedStreak": 0
   },
   {
@@ -13470,9 +13470,9 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8027504",
    "comp": "",
    "added": "2026-12-11",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": null,
+   "reason": "no Apply control found",
    "closedStreak": 0
   },
   {
@@ -13492,7 +13492,7 @@
    "inFeed": "2026-12-18",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-18",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13596,9 +13596,9 @@
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7271440",
    "comp": "",
    "added": "2026-12-12",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": null,
+   "reason": "no Apply control found",
    "closedStreak": 0
   },
   {
@@ -13915,11 +13915,12 @@
    "added": "2026-12-16",
    "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:micron:External",
    "inFeed": "2026-12-18",
-   "closedStreak": 1
+   "closedStreak": 0,
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "82b82ad255",
@@ -14046,7 +14047,7 @@
    "inFeed": "2026-12-18",
    "pageTitle": "HR Compensation Advisor - VP",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-18",
    "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America"
   },
