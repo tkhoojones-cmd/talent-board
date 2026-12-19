@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-18",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-18",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-18"
@@ -306,11 +306,11 @@
    "comp": "$235,000 - $317,000",
    "added": "2026-09-16",
    "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "no longer in the employer's job feed",
+   "lastChecked": "2026-12-18",
+   "reason": "redirected away from the job: https://www.figma.com/careers/",
    "pageLocation": "San Francisco, CA; San Francisco, CA • United States",
    "pageTitle": "Director, People Partners - Product, Design & Engineering",
-   "closedStreak": 1,
+   "closedStreak": 2,
    "failStreak": 0,
    "lastLive": "2026-12-04",
    "feed": "greenhouse:figma",
@@ -577,7 +577,7 @@
    "added": "2026-10-08",
    "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": "title mismatch: we have 'Senior Director, GTM Recruiting', page says 'Careers at Okta'",
+   "reason": "no Apply control found",
    "source": "feed",
    "closedStreak": 0,
    "pageTitle": "Senior Director, GTM Recruiting",
@@ -815,9 +815,9 @@
    "url": "https://sofi.com/careers/job/7930079003?gh_jid=7930079003",
    "comp": "",
    "added": "2026-10-08",
-   "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-18",
+   "reason": "no Apply control found",
    "source": "feed",
    "feed": "greenhouse:sofi",
    "inFeed": "2026-10-16",
@@ -1221,15 +1221,16 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-18",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-18",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-18",
-   "pageLocation": "Atlanta, GA, United States of America"
+   "pageLocation": "Atlanta, GA, United States of America",
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "857490b7a7",
@@ -1464,16 +1465,16 @@
    "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/VP--Wealth-Management-Recruiting---Prudential-Wealth-Advisors_R-125055-2",
    "comp": "",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-12-18",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
    "closedStreak": 0,
-   "failStreak": 2,
-   "lastLive": "2026-12-07",
+   "failStreak": 0,
+   "lastLive": "2026-12-18",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
   },
   {
@@ -2082,9 +2083,9 @@
    "url": "https://boards.greenhouse.io/chime/jobs/8643775002?gh_jid=8643775002",
    "comp": "$130,000 - $180,000",
    "added": "2026-10-08",
-   "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-18",
+   "reason": "HTTP 403",
    "source": "feed",
    "feed": "greenhouse:chime",
    "inFeed": "2026-10-09",
@@ -2162,7 +2163,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-18",
-   "pageLocation": "New York, New York, USA"
+   "pageLocation": "New York, New York, USA",
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "80eb274dcc",
@@ -2184,7 +2186,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-18",
-   "pageLocation": "San Francisco, California, USA"
+   "pageLocation": "San Francisco, California, USA",
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "b07c958035",
@@ -3185,9 +3188,9 @@
    "comp": "",
    "added": "2026-10-10",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "56b55718f7",
@@ -3199,9 +3202,9 @@
    "comp": "",
    "added": "2026-10-10",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "5a2e60ae7c",
@@ -4590,7 +4593,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-18",
-   "pageLocation": "Menlo Park, California, United States / Dublin, California, United States"
+   "pageLocation": "Dublin, California, United States / Dublin, California, United States"
   },
   {
    "id": "1e2d0732a4",
@@ -5079,9 +5082,9 @@
    "url": "https://apply.workable.com/anthro/jobs/view/0BD26E09AC",
    "comp": "",
    "added": "2026-10-24",
-   "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-18",
+   "reason": "no Apply control found",
    "feed": "workable:anthro",
    "notInFeed": "2026-12-18",
    "closedStreak": 0
@@ -5181,9 +5184,9 @@
    "comp": "",
    "added": "2026-10-25",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "689353a4cd",
@@ -5195,9 +5198,9 @@
    "comp": "",
    "added": "2026-10-25",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "6b56a79ea9",
@@ -5334,13 +5337,13 @@
    "added": "2026-10-26",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-18",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-18",
    "pageTitle": "Head of Early Career Talent for Banking",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-18",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -6088,7 +6091,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-18",
-   "closedStreak": 260
+   "closedStreak": 261
   },
   {
    "id": "681b5a5acb",
@@ -6797,7 +6800,7 @@
    "comp": "$182,000 - $225,000",
    "added": "2026-11-08",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "redirected to board with error=true",
    "source": "feed",
    "feed": "greenhouse:atoms",
@@ -7213,10 +7216,11 @@
    "added": "2026-11-11",
    "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": "title mismatch: we have 'Senior Director, Global GTM Recruiting', page says 'Careers at Okta'",
-   "closedStreak": 0,
+   "reason": "looked closed once, rechecking: redirected away from the job: https://www.okta.com/company/careers/job-listing/",
+   "closedStreak": 1,
    "feed": "greenhouse:okta",
-   "inFeed": "2026-12-18"
+   "inFeed": "2026-12-18",
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "35f4af4f82",
@@ -7384,15 +7388,16 @@
    "added": "2026-11-11",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "kept: last check failed (redirected to a different page: https://apply.workable.com/hadley-designs/?not_found=true); last confirmed 2026-12-18",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: job is no longer); last confirmed 2026-12-18",
    "source": "feed",
    "feed": "workable:hadley-designs",
    "inFeed": "2026-12-18",
    "pageTitle": "Director of Recruiting",
-   "closedStreak": 0,
-   "failStreak": 1,
+   "closedStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-18",
-   "pageLocation": "Remote"
+   "pageLocation": "Remote",
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "b5d077dfa8",
@@ -7533,9 +7538,9 @@
    "comp": "",
    "added": "2026-11-11",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "53d04cce36",
@@ -8140,9 +8145,9 @@
    "url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/VP--People-Business-Partners---Talent-Development_REQ-4593",
    "comp": "$272,300 to $505,700",
    "added": "2026-11-12",
-   "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-18",
+   "reason": "HTTP 429",
    "closedStreak": 0,
    "feed": "workday:clio:ClioCareerSite",
    "notInFeed": "2026-12-18",
@@ -8604,9 +8609,9 @@
    "comp": "",
    "added": "2026-11-13",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "page says: This job has expired",
-   "closedStreak": 5
+   "closedStreak": 6
   },
   {
    "id": "206357253c",
@@ -9106,7 +9111,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-18",
-   "closedStreak": 193
+   "closedStreak": 194
   },
   {
    "id": "bad760ffba",
@@ -9162,7 +9167,7 @@
    "comp": "",
    "added": "2026-11-15",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
    "feed": "greenhouse:apolloio",
    "notInFeed": "2026-12-03"
@@ -9177,9 +9182,9 @@
    "comp": "",
    "added": "2026-11-15",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "030b210df5",
@@ -9658,14 +9663,14 @@
    "comp": "$212,700 - $374,400",
    "added": "2026-11-18",
    "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "no longer in the employer's job feed",
+   "lastChecked": "2026-12-18",
+   "reason": "page says: page you are looking for doesn't exist",
    "source": "feed",
    "feed": "workday:salesforce:External_Career_Site",
    "inFeed": "2026-12-04",
    "compMax": 374400,
    "pageTitle": "VP, Employee Success Business Partner - Applications &amp; Marketing",
-   "closedStreak": 1,
+   "closedStreak": 2,
    "failStreak": 1,
    "lastLive": "2026-12-04",
    "pageLocation": "Washington - Seattle, United States of America",
@@ -9777,13 +9782,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-18",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-18",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 0,
    "lastLive": "2026-12-18",
    "pageLocation": "US - CA - Foster City, United States of America",
    "notInFeed": "2026-12-18"
@@ -9797,14 +9802,14 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809398",
    "comp": "",
    "added": "2026-11-18",
-   "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "page says: job is no longer",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-18",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-11-18",
    "pageTitle": "Vice President, Talent and Performance Management",
-   "closedStreak": 2,
+   "closedStreak": 0,
    "failStreak": 1,
    "lastLive": "2026-12-11",
    "pageLocation": "New York, NY, United States"
@@ -9878,9 +9883,9 @@
    "comp": "",
    "added": "2026-11-19",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "d367ca0aa9",
@@ -10596,15 +10601,15 @@
    "url": "https://jobs.lever.co/airslate/1a14cfc2-6c80-442e-acf5-ccbe56aaa0b0/apply",
    "comp": "",
    "added": "2026-11-21",
-   "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "no longer in the employer's job feed",
+   "status": "live",
+   "lastChecked": "2026-12-18",
+   "reason": "opened normally with an Apply control",
    "feed": "lever:airslate",
    "notInFeed": "2026-12-18",
    "pageTitle": "airSlate - Chief People Officer",
    "closedStreak": 0,
    "failStreak": 0,
-   "lastLive": "2026-12-11",
+   "lastLive": "2026-12-18",
    "pageLocation": "Warsaw / Timisuara / Hungary / Czech Republic"
   },
   {
@@ -10661,11 +10666,11 @@
    "comp": "$175k–275k",
    "added": "2026-11-22",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
    "feed": "workable:domain-tools",
    "notInFeed": "2026-12-18",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "5f223785b5",
@@ -10677,11 +10682,11 @@
    "comp": "$175k–275k",
    "added": "2026-11-22",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
    "feed": "workable:domain-tools",
    "notInFeed": "2026-12-18",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "65ae56964c",
@@ -10710,9 +10715,9 @@
    "comp": "",
    "added": "2026-11-22",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 5
+   "closedStreak": 6
   },
   {
    "id": "8771da6d20",
@@ -10724,7 +10729,7 @@
    "comp": "",
    "added": "2026-11-22",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
    "feed": "lever:merlinlabs",
    "notInFeed": "2026-12-08"
@@ -10739,7 +10744,7 @@
    "comp": "",
    "added": "2026-11-22",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
    "feed": "lever:tiberius",
    "notInFeed": "2026-12-18"
@@ -10753,10 +10758,10 @@
    "url": "https://ats.rippling.com/lyte/jobs/cb2a1615-be44-4412-8307-a5bf49ed908b",
    "comp": "$250K–$300K",
    "added": "2026-11-22",
-   "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "page says: no longer available",
-   "closedStreak": 5
+   "status": "unverifiable",
+   "lastChecked": "2026-12-18",
+   "reason": "HTTP 403",
+   "closedStreak": 0
   },
   {
    "id": "fa83727547",
@@ -11170,7 +11175,7 @@
    "title": "SVP, People",
    "location": "San Francisco, CA",
    "url": "https://jobs.ashbyhq.com/turn-river/1e5fe9ca-58dd-487c-a8fc-90b2d0ee8acf",
-   "comp": "",
+   "comp": "$460,000 - 470,000",
    "added": "2026-11-23",
    "status": "live",
    "lastChecked": "2026-12-18",
@@ -11182,7 +11187,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-18",
-   "pageLocation": "San Francisco, California, United States"
+   "pageLocation": "San Francisco, California, United States",
+   "compMax": 470000
   },
   {
    "id": "5522ee6e95",
@@ -11876,9 +11882,9 @@
    "url": "https://jobs.smartrecruiters.com/securitas/744000164053320",
    "comp": "",
    "added": "2026-11-27",
-   "status": "closed",
-   "lastChecked": "2026-12-12",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-18",
+   "reason": "no Apply control found",
    "source": "feed",
    "feed": "smartrecruiters:securitas",
    "inFeed": "2026-12-04",
@@ -11933,9 +11939,9 @@
    "url": "https://jobs.lever.co/angellist/7db555f5-5222-4047-97a6-95cf75976f80",
    "comp": "",
    "added": "2026-11-28",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-18",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "HTTP 404",
    "source": "feed",
    "feed": "lever:angellist",
    "inFeed": "2026-12-18",
@@ -11943,7 +11949,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-18",
-   "pageLocation": "New York City, NY / San Francisco, CA"
+   "pageLocation": "New York City, NY / San Francisco, CA",
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "8b6ee42535",
@@ -11991,9 +11998,9 @@
    "comp": "",
    "added": "2026-11-29",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 4
+   "closedStreak": 5
   },
   {
    "id": "28536b03c5",
@@ -12005,7 +12012,7 @@
    "comp": "",
    "added": "2026-11-29",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
    "feed": "lever:utilityglobal",
    "notInFeed": "2026-12-18"
@@ -12828,16 +12835,17 @@
    "added": "2026-12-05",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-18",
    "source": "feed",
    "feed": "ashby:lancedb",
    "inFeed": "2026-12-18",
    "compMax": 228000,
    "pageTitle": "Head of People",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-18",
-   "pageLocation": "San Francisco, CA, United States"
+   "pageLocation": "San Francisco, CA, United States",
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "89986da0c3",
@@ -12863,9 +12871,9 @@
    "comp": "",
    "added": "2026-12-06",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
-   "closedStreak": 3
+   "closedStreak": 4
   },
   {
    "id": "cf7c482895",
@@ -12877,7 +12885,7 @@
    "comp": "",
    "added": "2026-12-06",
    "status": "closed",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-18",
    "reason": "HTTP 410"
   },
   {
@@ -13128,7 +13136,7 @@
    "added": "2026-12-09",
    "status": "unverifiable",
    "lastChecked": "2026-12-18",
-   "reason": "title mismatch: we have 'Senior Director, Global GTM Recruiting', page says 'Careers at Okta'",
+   "reason": "no Apply control found",
    "closedStreak": 0
   },
   {
@@ -13332,16 +13340,17 @@
    "added": "2026-12-10",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-18",
    "source": "feed",
    "feed": "ashby:openai",
    "inFeed": "2026-12-18",
    "compMax": 260000,
    "pageTitle": "Talent Operations Automation Lead",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-18",
-   "pageLocation": "San Francisco, California, United States"
+   "pageLocation": "San Francisco, California, United States",
+   "notInFeed": "2026-12-18"
   },
   {
    "id": "60b169dbcb",
@@ -13900,7 +13909,7 @@
    "inFeed": "2026-12-18",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-18",
    "pageLocation": "US - CA - Santa Monica, United States of America"
   },
@@ -14041,13 +14050,13 @@
    "added": "2026-12-18",
    "status": "live",
    "lastChecked": "2026-12-18",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-18",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-18",
    "pageTitle": "HR Compensation Advisor - VP",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-18",
    "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America"
   },
@@ -14107,6 +14116,116 @@
    "lastChecked": "2026-12-18",
    "reason": "redirected to a different page: https://www.pinecone.io/careers/",
    "closedStreak": 0
+  },
+  {
+   "id": "0efa10aa91",
+   "kind": "role",
+   "company": "Anduril Industries",
+   "title": "Director of Talent Acquisition, Production Site Operations",
+   "location": "Remote",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331743007?gh_jid=5331743007",
+   "comp": "$190,000 - $252,000",
+   "added": "2026-12-18",
+   "status": "live",
+   "lastChecked": "2026-12-18",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:andurilindustries",
+   "inFeed": "2026-12-18",
+   "compMax": 252000,
+   "pageTitle": "Director of Talent Acquisition, Production Site Operations",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-18",
+   "pageLocation": "Remote"
+  },
+  {
+   "id": "0600d6d806",
+   "kind": "role",
+   "company": "Anduril Industries",
+   "title": "Director of Talent Acquisition, Production Site Operations",
+   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331703007?gh_jid=5331703007",
+   "comp": "$220,000 - $292,000",
+   "added": "2026-12-18",
+   "status": "live",
+   "lastChecked": "2026-12-18",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:andurilindustries",
+   "inFeed": "2026-12-18",
+   "compMax": 292000,
+   "pageTitle": "Director of Talent Acquisition, Production Site Operations",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-18",
+   "pageLocation": "Costa Mesa, California, United States"
+  },
+  {
+   "id": "e905f02ced",
+   "kind": "role",
+   "company": "Anduril Industries",
+   "title": "Director of Talent Acquisition, Production Site Operations",
+   "location": "Ashville, Ohio, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331739007?gh_jid=5331739007",
+   "comp": "$190,000 - $252,000",
+   "added": "2026-12-18",
+   "status": "live",
+   "lastChecked": "2026-12-18",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:andurilindustries",
+   "inFeed": "2026-12-18",
+   "compMax": 252000,
+   "pageTitle": "Director of Talent Acquisition, Production Site Operations",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-18",
+   "pageLocation": "Ashville, Ohio, United States"
+  },
+  {
+   "id": "0ddb049900",
+   "kind": "ic",
+   "company": "OpenAI",
+   "title": "Executive Recruiter, AMER",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee",
+   "comp": "$216K – $295K",
+   "added": "2026-12-18",
+   "status": "live",
+   "lastChecked": "2026-12-18",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:openai",
+   "inFeed": "2026-12-18",
+   "compMax": 295000,
+   "pageTitle": "Executive Recruiter, AMER",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-18",
+   "pageLocation": "San Francisco, California, United States"
+  },
+  {
+   "id": "a598950d5e",
+   "kind": "role",
+   "company": "Ashby",
+   "title": "Director of Recruiting Operations Consulting",
+   "location": "Remote - US / Remote - Canada",
+   "url": "https://jobs.ashbyhq.com/Ashby/2a405d8b-11e8-4337-878a-d11e8ef002c7",
+   "comp": "$201,250 – $235,750",
+   "added": "2026-12-18",
+   "status": "live",
+   "lastChecked": "2026-12-18",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:ashby",
+   "inFeed": "2026-12-18",
+   "compMax": 235750,
+   "pageTitle": "Director of Recruiting Operations Consulting",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-18",
+   "pageLocation": "United States"
   }
  ]
 }
