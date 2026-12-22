@@ -294,7 +294,29 @@
   "doppel",
   "greatminds",
   "amca",
-  "stratolaunch"
+  "stratolaunch",
+  "eucalyptus",
+  "wpp",
+  "aipn",
+  "newsbreak",
+  "perryellisinternational",
+  "mochihealth",
+  "dorsia",
+  "serhant",
+  "loyal36",
+  "pirateship",
+  "inversionspace",
+  "60decibelsinc",
+  "engine",
+  "thefarmersdog",
+  "invisibletech",
+  "surepay",
+  "iconcareers",
+  "impiricus",
+  "lolablankets",
+  "vts",
+  "remotecorp",
+  "ziprecruiter"
  ],
  "lever": [
   "zoox",
@@ -353,7 +375,11 @@
   "trivenibio",
   "atomcomputing",
   "versapay",
-  "knownwell"
+  "knownwell",
+  "quantinuum",
+  "flowlife",
+  "epoch-ai",
+  "sonarsource"
  ],
  "ashby": [
   "pylon-labs",
@@ -569,7 +595,26 @@
   "outset",
   "crux",
   "edgecom",
-  "beaconsoftware"
+  "beaconsoftware",
+  "phylo",
+  "Profound",
+  "foundry-robotics",
+  "axion",
+  "arch.co",
+  "teton",
+  "perryweather",
+  "mazedesign",
+  "axelera",
+  "rhoda-ai",
+  "nest-health",
+  "veho-tech-inc",
+  "resorcer.com",
+  "TerraFirma-Inc",
+  "adelphi-ai",
+  "higgsfieldai",
+  "voleon",
+  "Cape",
+  "k1"
  ],
  "workday": [
   {
@@ -835,10 +880,177 @@
    "wd": "wd3",
    "site": "ClioCareerSite",
    "company": "Clio"
+  },
+  {
+   "tenant": "insulet",
+   "wd": "wd5",
+   "site": "insuletcareers",
+   "company": "Insulet"
+  },
+  {
+   "tenant": "taskus",
+   "wd": "wd1",
+   "site": "Careers",
+   "company": "TaskUs"
+  },
+  {
+   "tenant": "bsigroup",
+   "wd": "wd3",
+   "site": "bsi_careers",
+   "company": "BSI"
+  },
+  {
+   "tenant": "ameriprise",
+   "wd": "wd5",
+   "site": "ameriprise",
+   "company": "Ameriprise"
+  },
+  {
+   "tenant": "athene",
+   "wd": "wd5",
+   "site": "apollononpubliccareersite",
+   "company": "Apollo/Athene"
+  },
+  {
+   "tenant": "empower",
+   "wd": "wd5",
+   "site": "empower",
+   "company": "Empower"
+  },
+  {
+   "tenant": "cpalliance",
+   "wd": "wd3",
+   "site": "CerebralPalsyAlliance",
+   "company": "Cerebral Palsy Alliance"
+  },
+  {
+   "tenant": "uobgroup",
+   "wd": "wd3",
+   "site": "UOBExternal",
+   "company": "UOB"
+  },
+  {
+   "tenant": "horizonmedia",
+   "wd": "wd1",
+   "site": "CareerOpportunities",
+   "company": "Horizon Media"
+  },
+  {
+   "tenant": "blackstone",
+   "wd": "wd1",
+   "site": "Blackstone_Careers",
+   "company": "Blackstone"
+  },
+  {
+   "tenant": "abglobal",
+   "wd": "wd1",
+   "site": "alliancebernsteincareers",
+   "company": "AllianceBernstein"
+  },
+  {
+   "tenant": "highmarkhealth",
+   "wd": "wd1",
+   "site": "highmark",
+   "company": "Highmark Health"
+  },
+  {
+   "tenant": "blackstone",
+   "wd": "wd1",
+   "site": "BX_External_Site",
+   "company": "Blackstone"
+  },
+  {
+   "tenant": "montage",
+   "wd": "wd1",
+   "site": "Montage_International",
+   "company": "Montage International"
+  },
+  {
+   "tenant": "sec",
+   "wd": "wd3",
+   "site": "Samsung_Careers",
+   "company": "Samsung"
+  },
+  {
+   "tenant": "aritzia",
+   "wd": "wd3",
+   "site": "External",
+   "company": "Aritzia"
+  },
+  {
+   "tenant": "pernodricard",
+   "wd": "wd3",
+   "site": "pernod-ricard",
+   "company": "Pernod Ricard"
+  },
+  {
+   "tenant": "mcgill",
+   "wd": "wd3",
+   "site": "mcgill_careers",
+   "company": "McGill University"
+  },
+  {
+   "tenant": "breakthru",
+   "wd": "wd5",
+   "site": "BBG-US",
+   "company": "Breakthru Beverage"
+  },
+  {
+   "tenant": "alation",
+   "wd": "wd5",
+   "site": "ExternalSite",
+   "company": "Alation"
+  },
+  {
+   "tenant": "aamc",
+   "wd": "wd5",
+   "site": "AAMC",
+   "company": "AAMC"
+  },
+  {
+   "tenant": "tysonfoods",
+   "wd": "wd5",
+   "site": "TSN",
+   "company": "Tyson Foods"
   }
  ],
  "candidates": [
-  "cohere"
+  "cohere",
+  "Joss Search",
+  "The Miles Group",
+  "AArete",
+  "Payscale",
+  "Noodle Partners",
+  "Ziff Media Group",
+  "Citco",
+  "Norrsken Launcher",
+  "Alternative Heat",
+  "Brickeye",
+  "American Structurepoint",
+  "Concora Credit",
+  "The Bancorp Bank",
+  "Catholic Charities Fort Worth",
+  "Substack",
+  "Lucid Computing",
+  "Fresh",
+  "Kiniksa Pharmaceuticals",
+  "Plato",
+  "Finance of America Companies",
+  "GetViktor",
+  "Casa Bonita Denver",
+  "Van Cleef & Arpels",
+  "Back Market",
+  "Accurx",
+  "Ferovinum",
+  "Prophix Software Inc.",
+  "Thomson Reuters",
+  "Wikimedia Foundation",
+  "Quark Expeditions",
+  "Verve Senior Living",
+  "Dream Office Management Corp",
+  "Clevertech",
+  "BrandBastion",
+  "Prime Therapeutics"
  ],
  "tried": {
   "UniUni": 1,
@@ -2030,7 +2242,12 @@
   "studioxag",
   "ellison-institute-of-technology",
   "caddi",
-  "curewiki-1"
+  "curewiki-1",
+  "axelar",
+  "fleetio",
+  "panorama-education",
+  "first-focus",
+  "mention-me-ltd"
  ],
  "rippling": [
   "smartsuite",
@@ -2079,7 +2296,14 @@
   "livenationentertainment",
   "govini",
   "invisibletechnologies",
-  "priviahealth"
+  "priviahealth",
+  "WingsCreditUnion",
+  "Tipico",
+  "IQEQ",
+  "Hiflylabs",
+  "TechTree",
+  "Intuitive",
+  "VoyagePriv"
  ],
  "recruitee": [
   "riderlevettbucknall",
@@ -2093,7 +2317,8 @@
   "snapsoft",
   "bamboohr",
   "tether",
-  "aikidosecurity"
+  "aikidosecurity",
+  "vectornator"
  ],
  "misses": {
   "greenhouse:figma": 0,
