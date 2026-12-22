@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-22",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-22",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-22",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-22"
@@ -1221,13 +1221,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-22",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-22",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-22",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-22",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1421,13 +1421,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-22",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-22",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-21",
    "pageTitle": "Vice President, Total Rewards, Executive Compensation",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-22",
    "pageLocation": "Purchase, New York, United States of America",
    "compMax": 353000
@@ -1465,13 +1465,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-22",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-22",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-12-18",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-22",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
   },
@@ -3792,7 +3792,7 @@
    "inFeed": "2026-12-21",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-21",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -5029,13 +5029,13 @@
    "added": "2026-10-23",
    "status": "live",
    "lastChecked": "2026-12-22",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-22",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-21",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-22",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
@@ -6092,7 +6092,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-22",
-   "closedStreak": 279
+   "closedStreak": 280
   },
   {
    "id": "681b5a5acb",
@@ -9115,7 +9115,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-22",
-   "closedStreak": 212
+   "closedStreak": 213
   },
   {
    "id": "bad760ffba",
@@ -9785,13 +9785,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-22",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-22",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-22",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-22",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -13505,7 +13505,7 @@
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-22",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13809,7 +13809,7 @@
    "inFeed": "2026-12-22",
    "pageTitle": "Head of University and Early Career Talent",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-21",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   },
@@ -13909,11 +13909,11 @@
    "added": "2026-12-16",
    "status": "unverifiable",
    "lastChecked": "2026-12-22",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-22",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
    "failStreak": 4,
    "lastLive": "2026-12-20",
@@ -14072,7 +14072,7 @@
    "inFeed": "2026-12-21",
    "pageTitle": "HR Compensation Advisor - VP",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-21",
    "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America"
   },
@@ -15326,10 +15326,14 @@
    "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts-Acton---Office/Director--Talent-Practices--Hybrid---Acton--MA-_REQ-2026-18819",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-22",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "opened normally with an Apply control",
+   "closedStreak": 0,
+   "pageTitle": "Director, Talent Practices (Hybrid - Acton, MA)",
+   "failStreak": 0,
+   "lastLive": "2026-12-22",
+   "pageLocation": "US - Massachusetts (Acton - Office), United States of America"
   },
   {
    "id": "cccebc1693",
@@ -15358,8 +15362,8 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-22",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "5bccd608a4",
@@ -15526,7 +15530,7 @@
    "compMax": 230000,
    "pageTitle": "Senior Director, Talent Management &amp; People Analytics",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-22",
    "pageLocation": "New York NY USA, United States of America"
   },
@@ -16089,15 +16093,20 @@
    "title": "Human Resources - U.S. Talent Sourcing Lead, VP",
    "location": "Miami",
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/Miami/Human-Resources---US-Talent-Sourcing-Lead--VP_46406",
-   "comp": "",
+   "comp": "$160,000 - $200,000",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-22",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:blackstone:Blackstone_Careers",
    "inFeed": "2026-12-22",
-   "closedStreak": 0
+   "closedStreak": 0,
+   "compMax": 200000,
+   "pageTitle": "Human Resources - U.S. Talent Sourcing Lead, VP",
+   "failStreak": 0,
+   "lastLive": "2026-12-22",
+   "pageLocation": "Miami, United States of America"
   },
   {
    "id": "f79a62dd8d",
@@ -16159,13 +16168,17 @@
    "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Team-Lead-HR-Advisory_R0491962-2",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-22",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:tysonfoods:TSN",
    "inFeed": "2026-12-22",
-   "closedStreak": 0
+   "closedStreak": 0,
+   "pageTitle": "Team Lead HR Advisory",
+   "failStreak": 0,
+   "lastLive": "2026-12-22",
+   "pageLocation": "Tyson on Thompson - Springdale, Arkansas, United States of America"
   },
   {
    "id": "81e74a4c2a",
@@ -16184,7 +16197,7 @@
    "inFeed": "2026-12-22",
    "pageTitle": "Director, Human Resources",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-22",
    "pageLocation": "Corporate - Springdale, Arkansas, United States of America"
   },
@@ -16332,8 +16345,8 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-22",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "HTTP 429",
+   "closedStreak": 0
   },
   {
    "id": "2963d74dc7",
@@ -16448,9 +16461,9 @@
    "url": "https://job-boards.greenhouse.io/radiant/jobs/4649284005",
    "comp": "",
    "added": "2026-12-22",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-22",
+   "reason": "HTTP 404"
   },
   {
    "id": "9a9722752d",
@@ -16461,9 +16474,10 @@
    "url": "https://secure.collage.co/jobs/optable/58588",
    "comp": "",
    "added": "2026-12-22",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-22",
+   "reason": "redirected to a different page: https://secure.collage.co/jobs/optable/closed",
+   "closedStreak": 0
   }
  ]
 }
