@@ -107,7 +107,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "aba406458f",
@@ -190,7 +190,7 @@
    "lastLive": "2026-10-21",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "5a4e8ab135",
@@ -210,7 +210,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-16",
    "feed": "workday:manh:External",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "d8a44c471f",
@@ -244,14 +244,14 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "feed": "workday:maxar:Vantor",
-   "inFeed": "2026-12-22"
+   "inFeed": "2026-12-23"
   },
   {
    "id": "80e0418b5e",
@@ -650,7 +650,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "a863d6b8a3",
@@ -672,7 +672,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "da087f01eb",
@@ -694,7 +694,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "aa800c87a5",
@@ -1221,13 +1221,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:manh:External",
-   "inFeed": "2026-12-22",
+   "inFeed": "2026-12-23",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1463,15 +1463,15 @@
    "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/VP--Wealth-Management-Recruiting---Prudential-Wealth-Advisors_R-125055-2",
    "comp": "",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-22",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-22",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-23",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-12-18",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-22",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America"
   },
@@ -3785,15 +3785,15 @@
    "comp": "",
    "added": "2026-10-14",
    "status": "live",
-   "lastChecked": "2026-12-22",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-22",
+   "lastChecked": "2026-12-23",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-21",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 2,
-   "lastLive": "2026-12-22",
+   "failStreak": 0,
+   "lastLive": "2026-12-23",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
   {
@@ -5031,13 +5031,13 @@
    "added": "2026-10-23",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-21",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
@@ -6094,7 +6094,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-23",
-   "closedStreak": 285
+   "closedStreak": 286
   },
   {
    "id": "681b5a5acb",
@@ -9117,7 +9117,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-23",
-   "closedStreak": 218
+   "closedStreak": 219
   },
   {
    "id": "bad760ffba",
@@ -9788,13 +9788,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-22",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "US - CA - Foster City, United States of America",
    "notInFeed": "2026-12-22"
@@ -13503,13 +13503,13 @@
    "added": "2026-12-11",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13814,7 +13814,7 @@
    "inFeed": "2026-12-22",
    "pageTitle": "Head of University and Early Career Talent",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-22",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   },
@@ -13920,7 +13920,7 @@
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-22",
    "pageLocation": "US - CA - Santa Monica, United States of America"
   },
@@ -15340,7 +15340,7 @@
    "lastLive": "2026-12-22",
    "pageLocation": "US - Massachusetts (Acton - Office), United States of America",
    "feed": "workday:insulet:insuletcareers",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "cccebc1693",
@@ -15356,7 +15356,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:ameriprise:ameriprise",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "10fa15bebe",
@@ -15383,7 +15383,7 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-23",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -15507,7 +15507,7 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-23",
-   "reason": "HTTP 429",
+   "reason": "page had almost no text (blocked or not rendered)",
    "closedStreak": 0
   },
   {
@@ -15537,11 +15537,11 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-23",
    "compMax": 230000,
    "pageTitle": "Senior Director, Talent Management &amp; People Analytics",
-   "closedStreak": 0,
-   "failStreak": 1,
+   "closedStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-23",
    "pageLocation": "New York NY USA, United States of America"
   },
@@ -16108,14 +16108,14 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:blackstone:Blackstone_Careers",
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "compMax": 200000,
    "pageTitle": "Human Resources - U.S. Talent Sourcing Lead, VP",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "Miami, United States of America"
   },
@@ -16128,9 +16128,9 @@
    "url": "https://montage.wd1.myworkdayjobs.com/Montage_International/job/USA---FL---Fort-Lauderdale/Corporate-Director--Executive-Talent-Acquisition_R45180",
    "comp": "",
    "added": "2026-12-22",
-   "status": "live",
-   "lastChecked": "2026-12-22",
-   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-22",
+   "status": "closed",
+   "lastChecked": "2026-12-23",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:montage:Montage_International",
    "inFeed": "2026-12-22",
@@ -16138,7 +16138,8 @@
    "pageTitle": "Corporate Director, Executive Talent Acquisition",
    "failStreak": 2,
    "lastLive": "2026-12-22",
-   "pageLocation": "USA - FL - Fort Lauderdale, United States of America"
+   "pageLocation": "USA - FL - Fort Lauderdale, United States of America",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "b11f2c7c49",
@@ -16149,9 +16150,9 @@
    "url": "https://montage.wd1.myworkdayjobs.com/Montage_International/job/BRB---St-Peter-Barbados/Director-of-People---EC_R45254",
    "comp": "",
    "added": "2026-12-22",
-   "status": "live",
-   "lastChecked": "2026-12-22",
-   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-22",
+   "status": "closed",
+   "lastChecked": "2026-12-23",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:montage:Montage_International",
    "inFeed": "2026-12-22",
@@ -16159,7 +16160,8 @@
    "pageTitle": "Director of People - EC",
    "failStreak": 2,
    "lastLive": "2026-12-22",
-   "pageLocation": "BRB - St. Peter, Barbados, Barbados"
+   "pageLocation": "BRB - St. Peter, Barbados, Barbados",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "a8b47631e3",
@@ -16170,9 +16172,9 @@
    "url": "https://montage.wd1.myworkdayjobs.com/Montage_International/job/USA---FL---Tampa/Director-of-People---EC_R45112",
    "comp": "",
    "added": "2026-12-22",
-   "status": "live",
-   "lastChecked": "2026-12-22",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-22",
+   "status": "closed",
+   "lastChecked": "2026-12-23",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:montage:Montage_International",
    "inFeed": "2026-12-22",
@@ -16180,7 +16182,8 @@
    "pageTitle": "Director, People - EC",
    "failStreak": 2,
    "lastLive": "2026-12-22",
-   "pageLocation": "USA - FL - Tampa, United States of America"
+   "pageLocation": "USA - FL - Tampa, United States of America",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "346441f8f6",
@@ -16193,13 +16196,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:tysonfoods:TSN",
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "Team Lead HR Advisory",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "Tyson on Thompson - Springdale, Arkansas, United States of America"
   },
@@ -16214,12 +16217,12 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-23",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:tysonfoods:TSN",
    "inFeed": "2026-12-22",
    "pageTitle": "Director, Human Resources",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-22",
    "pageLocation": "Corporate - Springdale, Arkansas, United States of America"
@@ -16372,8 +16375,8 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-23",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "closedStreak": 1
   },
   {
    "id": "2963d74dc7",
@@ -16471,18 +16474,17 @@
    "url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Team-Lead--Talent-Acquisition_R0017721",
    "comp": "",
    "added": "2026-12-22",
-   "status": "closed",
+   "status": "unverifiable",
    "lastChecked": "2026-12-23",
-   "reason": "no longer in the employer's job feed",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:horizonmedia:CareerOpportunities",
-   "inFeed": "2026-12-22",
+   "inFeed": "2026-12-23",
    "closedStreak": 0,
    "pageTitle": "Team Lead, Talent Acquisition",
    "failStreak": 1,
    "lastLive": "2026-12-22",
-   "pageLocation": "New York, New York, United States of America",
-   "notInFeed": "2026-12-23"
+   "pageLocation": "New York, New York, United States of America"
   },
   {
    "id": "6652d4e11b",
@@ -16528,7 +16530,7 @@
    "inFeed": "2026-12-23",
    "closedStreak": 0,
    "pageTitle": "Chief People Officer",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-22",
    "pageLocation": "Alliance Home Office, United States of America"
   },
@@ -16549,7 +16551,7 @@
    "inFeed": "2026-12-23",
    "closedStreak": 0,
    "pageTitle": "Director, Strategic Initiatives - Talent",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-22",
    "pageLocation": "Alliance Home Office, United States of America"
   },
@@ -17072,10 +17074,10 @@
    "url": "https://careers.toasttab.com/jobs/director-global-people-analytics-remote-united-states",
    "comp": "$195K - $312K",
    "added": "2026-12-23",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "4e3915a766",
@@ -17086,10 +17088,10 @@
    "url": "https://careers.toasttab.com/jobs/head-of-people-technology-remote-united-states",
    "comp": "",
    "added": "2026-12-23",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "94ae31b92d",
@@ -17100,10 +17102,10 @@
    "url": "https://asana.com/jobs/apply/8065754",
    "comp": "",
    "added": "2026-12-23",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "37fec0b9b6",
@@ -17275,9 +17277,74 @@
    "url": "https://job-boards.greenhouse.io/interfaceai/jobs/4621719006",
    "comp": "",
    "added": "2026-12-23",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-23",
+   "reason": "HTTP 404"
+  },
+  {
+   "id": "840c54627b",
+   "kind": "review",
+   "company": "Mecka.Ai",
+   "title": "People Operations Lead",
+   "location": "Toronto GTA",
+   "url": "https://jobs.ashbyhq.com/mecka.ai/62f6cc4b-c39d-486b-b0d7-03385b891300",
+   "comp": "",
+   "added": "2026-12-23",
+   "status": "live",
+   "lastChecked": "2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:mecka.ai",
+   "inFeed": "2026-12-23",
+   "pageTitle": "People Operations Lead",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-23",
+   "pageLocation": "Toronto, ON, Canada"
+  },
+  {
+   "id": "6342982eb5",
+   "kind": "ic",
+   "company": "Forus",
+   "title": "Executive Talent Partner",
+   "location": "New York office",
+   "url": "https://jobs.ashbyhq.com/forus/0e471508-633a-4382-b691-f457392d36f0",
+   "comp": "$150K – $250K",
+   "added": "2026-12-23",
+   "status": "live",
+   "lastChecked": "2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:forus",
+   "inFeed": "2026-12-23",
+   "compMax": 250000,
+   "pageTitle": "Executive Talent Partner",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-23",
+   "pageLocation": "New York, New York, United States"
+  },
+  {
+   "id": "022a99d734",
+   "kind": "review",
+   "company": "Forus",
+   "title": "Talent Strategy Lead",
+   "location": "New York office",
+   "url": "https://jobs.ashbyhq.com/forus/5947e195-7c01-4ba1-9312-b08d817a1b3b",
+   "comp": "$170K – $250K",
+   "added": "2026-12-23",
+   "status": "live",
+   "lastChecked": "2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "ashby:forus",
+   "inFeed": "2026-12-23",
+   "compMax": 250000,
+   "pageTitle": "Talent Strategy Lead",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-23",
+   "pageLocation": "New York, New York, United States"
   }
  ]
 }
