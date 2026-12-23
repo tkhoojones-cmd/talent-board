@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-23",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-23"
@@ -1227,7 +1227,7 @@
    "inFeed": "2026-12-23",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-23",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -3793,7 +3793,7 @@
    "inFeed": "2026-12-21",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-23",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -5032,13 +5032,13 @@
    "added": "2026-10-23",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-21",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
@@ -6088,7 +6088,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-23",
-   "closedStreak": 287
+   "closedStreak": 288
   },
   {
    "id": "681b5a5acb",
@@ -9111,7 +9111,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-23",
-   "closedStreak": 220
+   "closedStreak": 221
   },
   {
    "id": "bad760ffba",
@@ -9782,13 +9782,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-23",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -13502,7 +13502,7 @@
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-23",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13907,13 +13907,13 @@
    "added": "2026-12-16",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-23",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "US - CA - Santa Monica, United States of America"
   },
@@ -14070,7 +14070,7 @@
    "inFeed": "2026-12-21",
    "pageTitle": "HR Compensation Advisor - VP",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-23",
    "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America"
   },
@@ -15425,7 +15425,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:highmarkhealth:highmark",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "6e812affff",
@@ -15455,7 +15455,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:highmarkhealth:highmark",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "2edfcf92bf",
@@ -15498,10 +15498,12 @@
    "url": "https://pernodricard.wd3.myworkdayjobs.com/fr-FR/pernod-ricard/job/Director--Talent-Acquisition-Strategy_JR-054635",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 0,
+   "feed": "workday:pernodricard:pernod-ricard",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "daa5f7b8ab",
@@ -15530,11 +15532,11 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "compMax": 230000,
    "pageTitle": "Senior Director, Talent Management &amp; People Analytics",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "New York NY USA, United States of America"
   },
@@ -16101,14 +16103,14 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-23",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:blackstone:Blackstone_Careers",
    "inFeed": "2026-12-22",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "compMax": 200000,
    "pageTitle": "Human Resources - U.S. Talent Sourcing Lead, VP",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-23",
    "pageLocation": "Miami, United States of America"
   },
@@ -16195,7 +16197,7 @@
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "Team Lead HR Advisory",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-23",
    "pageLocation": "Tyson on Thompson - Springdale, Arkansas, United States of America"
   },
@@ -16517,13 +16519,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:laalliance:Alliance_Careers",
    "inFeed": "2026-12-23",
    "closedStreak": 0,
    "pageTitle": "Chief People Officer",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "Alliance Home Office, United States of America"
   },
@@ -16538,13 +16540,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:laalliance:Alliance_Careers",
    "inFeed": "2026-12-23",
    "closedStreak": 0,
    "pageTitle": "Director, Strategic Initiatives - Talent",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
    "pageLocation": "Alliance Home Office, United States of America"
   },
@@ -17013,7 +17015,9 @@
    "added": "2026-12-23",
    "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "redirected to board with error=true"
+   "reason": "redirected to board with error=true",
+   "feed": "greenhouse:figure",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "8ff199f8c8",
@@ -17026,7 +17030,9 @@
    "added": "2026-12-23",
    "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "redirected to board with error=true"
+   "reason": "redirected to board with error=true",
+   "feed": "greenhouse:evgspecialtynetwork",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "a6fbe0197e",
@@ -17111,7 +17117,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-23",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -17404,6 +17410,83 @@
    "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:sec:Samsung_Careers",
+   "inFeed": "2026-12-23",
+   "closedStreak": 0
+  },
+  {
+   "id": "6cb4ee3669",
+   "kind": "role",
+   "company": "Qualio",
+   "title": "Talent Acquisition Director",
+   "location": "North America",
+   "url": "https://job-boards.greenhouse.io/qualio/jobs/8210433003",
+   "comp": "",
+   "added": "2026-12-23",
+   "status": "live",
+   "lastChecked": "2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:qualio",
+   "inFeed": "2026-12-23",
+   "pageTitle": "Talent Acquisition Director",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-23",
+   "pageLocation": "North America"
+  },
+  {
+   "id": "67f68ce1bd",
+   "kind": "ic",
+   "company": "Evgspecialtynetwork",
+   "title": "Veterinary Recruiter - Support Staff",
+   "location": "Washington, DC",
+   "url": "https://job-boards.greenhouse.io/evgspecialtynetwork/jobs/5502376008",
+   "comp": "$60,000 - $75,000",
+   "added": "2026-12-23",
+   "status": "live",
+   "lastChecked": "2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "greenhouse:evgspecialtynetwork",
+   "inFeed": "2026-12-23",
+   "compMax": 75000,
+   "pageTitle": "Veterinary Recruiter - Support Staff",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-23",
+   "pageLocation": "Washington, DC"
+  },
+  {
+   "id": "28504e982b",
+   "kind": "role",
+   "company": "Aritzia",
+   "title": "People & Culture - Senior Director/Director, Human Resources (Food & Beverage)",
+   "location": "Vancouver, BC, Canada (SO - Vancouver)",
+   "url": "https://aritzia.wd3.myworkdayjobs.com/External/job/Vancouver-BC-Canada-SO---Vancouver/People---Culture---Senior-Manager-Manager--HRBP---Talent-Management--Food---Beverage_R0021812",
+   "comp": "",
+   "added": "2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-23",
+   "reason": "HTTP 429",
+   "source": "feed",
+   "feed": "workday:aritzia:External",
+   "inFeed": "2026-12-23",
+   "closedStreak": 0
+  },
+  {
+   "id": "4766ff73b0",
+   "kind": "role",
+   "company": "Pernod Ricard",
+   "title": "Director, Talent Acquisition Strategy",
+   "location": "New York, NY",
+   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/New-York-NY/Director--Talent-Acquisition-Strategy_JR-054635",
+   "comp": "",
+   "added": "2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-23",
+   "reason": "HTTP 429",
+   "source": "feed",
+   "feed": "workday:pernodricard:pernod-ricard",
    "inFeed": "2026-12-23",
    "closedStreak": 0
   }
