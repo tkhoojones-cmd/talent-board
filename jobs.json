@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 0,
    "lastLive": "2026-12-23",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-23"
@@ -294,7 +294,7 @@
    "lastLive": "2026-10-25",
    "feed": "workday:synchronyfinancial:careers",
    "inFeed": "2026-10-25",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "a603a39037",
@@ -402,7 +402,7 @@
    "lastLive": "2026-12-03",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-03",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "38b9f2c497",
@@ -1221,13 +1221,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-23",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 0,
    "lastLive": "2026-12-23",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1272,7 +1272,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-27",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "7654f99564",
@@ -1283,9 +1283,9 @@
    "url": "https://apply.workable.com/montera/j/49CB1A370E/",
    "comp": "$275,000 – $325,000",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "redirected to a different page: https://apply.workable.com/montera/?not_found=true",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:montera",
    "inFeed": "2026-12-01",
@@ -1295,7 +1295,7 @@
    "lastLive": "2026-12-01",
    "pageLocation": "Remote",
    "compMax": 325000,
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "ed6aa9aa1e",
@@ -3793,7 +3793,7 @@
    "inFeed": "2026-12-21",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-23",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
@@ -3964,7 +3964,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-04",
    "pageLocation": "Stamford Hub, United States of America",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "1ced805f29",
@@ -4931,7 +4931,7 @@
    "lastChecked": "2026-12-21",
    "reason": "HTTP 404",
    "feed": "workable:weekday-1",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 9
   },
   {
@@ -5032,13 +5032,13 @@
    "added": "2026-10-23",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-21",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-23",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
@@ -5090,7 +5090,7 @@
    "lastChecked": "2026-12-19",
    "reason": "no longer in the employer's job feed",
    "feed": "workable:anthro",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 0
   },
   {
@@ -5104,10 +5104,10 @@
    "added": "2026-10-24",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:anthro",
-   "inFeed": "2026-12-21",
+   "inFeed": "2026-12-23",
    "compMax": 200000,
    "pageTitle": "Head of People",
    "closedStreak": 0,
@@ -6088,7 +6088,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-23",
-   "closedStreak": 288
+   "closedStreak": 289
   },
   {
    "id": "681b5a5acb",
@@ -7364,9 +7364,9 @@
    "url": "https://apply.workable.com/hadley-designs/j/744DF3AAE8/",
    "comp": "",
    "added": "2026-11-11",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "redirected to a different page: https://apply.workable.com/hadley-designs/?not_found=true",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:hadley-designs",
    "inFeed": "2026-12-07",
@@ -7375,7 +7375,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-07",
    "pageLocation": "Remote",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "a77cb43a8f",
@@ -7397,7 +7397,7 @@
    "failStreak": 2,
    "lastLive": "2026-12-18",
    "pageLocation": "Remote",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "b5d077dfa8",
@@ -7408,9 +7408,9 @@
    "url": "https://apply.workable.com/versa-networks/j/52599B9AA8/",
    "comp": "$240,000 to $280,000",
    "added": "2026-11-11",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "redirected to a different page: https://apply.workable.com/versa-networks/?not_found=true",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:versa-networks",
    "inFeed": "2026-12-15",
@@ -7420,7 +7420,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-15",
    "pageLocation": "Santa Clara, California, United States",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "c8a91e2375",
@@ -7583,7 +7583,7 @@
    "lastChecked": "2026-12-21",
    "reason": "HTTP 404",
    "feed": "workable:versa-networks",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 6
   },
   {
@@ -7772,7 +7772,7 @@
    "reason": "HTTP 404",
    "closedStreak": 8,
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "b897d2b259",
@@ -7985,7 +7985,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workable:raydar",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "e5eb8ab4f7",
@@ -8001,7 +8001,7 @@
    "reason": "HTTP 404",
    "closedStreak": 8,
    "feed": "workable:freelance-latin-america",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "ac3c1b3744",
@@ -8053,7 +8053,7 @@
    "reason": "HTTP 404",
    "closedStreak": 7,
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "4d24729366",
@@ -8069,7 +8069,7 @@
    "reason": "HTTP 404",
    "closedStreak": 7,
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "4b5a5cbb26",
@@ -8216,9 +8216,9 @@
    "url": "https://apply.workable.com/boldr-1/j/B9C00A47C2/",
    "comp": "",
    "added": "2026-11-12",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "redirected to a different page: https://apply.workable.com/boldr-1/?not_found=true",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:boldr-1",
    "inFeed": "2026-12-14",
@@ -8227,7 +8227,7 @@
    "failStreak": 4,
    "lastLive": "2026-12-14",
    "pageLocation": "Toronto, Ontario, Canada",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "7ff9264965",
@@ -9111,7 +9111,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-23",
-   "closedStreak": 221
+   "closedStreak": 222
   },
   {
    "id": "bad760ffba",
@@ -9314,7 +9314,7 @@
   {
    "id": "bba066ff3c",
    "kind": "ic",
-   "company": "Datadog Careers | Datadog",
+   "company": "Datadog",
    "title": "Executive Recruiter",
    "location": "Boston, Massachusetts, USA; New York, New York, USA",
    "url": "https://careers.datadoghq.com/detail/8223733/?gh_jid=8223733",
@@ -9322,15 +9322,16 @@
    "added": "2026-11-16",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "greenhouse:datadog",
    "inFeed": "2026-12-23",
    "compMax": 160000,
    "pageTitle": "Executive Recruiter | Datadog Careers",
-   "closedStreak": 0,
-   "failStreak": 0,
-   "lastLive": "2026-12-23"
+   "closedStreak": 1,
+   "failStreak": 1,
+   "lastLive": "2026-12-23",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "71da82cb33",
@@ -9365,10 +9366,10 @@
    "added": "2026-11-16",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workable:flosum",
-   "inFeed": "2026-12-21",
+   "inFeed": "2026-12-23",
    "pageTitle": "Head of Talent & Performance (Fractional) - B2B SaaS, Sales & Marketing Focus",
    "closedStreak": 0,
    "failStreak": 0,
@@ -9782,13 +9783,13 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-23",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-23",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
@@ -9870,7 +9871,7 @@
    "reason": "page says: job is no longer",
    "closedStreak": 5,
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "2e8f124983",
@@ -10143,7 +10144,7 @@
    "lastChecked": "2026-12-21",
    "reason": "HTTP 404",
    "feed": "workable:versa-networks",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 5
   },
   {
@@ -10669,7 +10670,7 @@
    "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 4
   },
   {
@@ -10685,7 +10686,7 @@
    "lastChecked": "2026-12-18",
    "reason": "HTTP 404",
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 4
   },
   {
@@ -11464,11 +11465,11 @@
    "url": "https://apply.workable.com/raydar/jobs/view/7B2584AC2A.md",
    "comp": "$185K-$225K",
    "added": "2026-11-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "no Apply control found",
+   "reason": "no longer in the employer's job feed",
    "feed": "workable:raydar",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 0
   },
   {
@@ -11660,7 +11661,7 @@
    "lastChecked": "2026-12-21",
    "reason": "HTTP 404",
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 4
   },
   {
@@ -11849,7 +11850,7 @@
    "reason": "HTTP 404",
    "closedStreak": 6,
    "feed": "workable:studioxag",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "b4aef1f347",
@@ -12162,9 +12163,9 @@
    "url": "https://apply.workable.com/raydar/j/B676BA509A/",
    "comp": "$180K to $230K",
    "added": "2026-12-01",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "redirected to a different page: https://apply.workable.com/raydar/?not_found=true",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:raydar",
    "inFeed": "2026-12-14",
@@ -12174,7 +12175,7 @@
    "failStreak": 3,
    "lastLive": "2026-12-14",
    "pageLocation": "San Francisco, California, United States",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "4716310bce",
@@ -12185,9 +12186,9 @@
    "url": "https://apply.workable.com/raydar/j/3C5F6B3B4C/",
    "comp": "$150K to $200K",
    "added": "2026-12-01",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workable:raydar",
    "inFeed": "2026-12-15",
@@ -12197,7 +12198,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-23",
    "pageLocation": "San Leandro, California, United States",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "2e0a8930e1",
@@ -12674,7 +12675,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-17",
    "pageLocation": "Austin, Texas, United States",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "eb515f08f4",
@@ -13196,7 +13197,7 @@
    "lastChecked": "2026-12-22",
    "reason": "HTTP 404",
    "feed": "workable:sidetrade",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 2
   },
   {
@@ -13388,7 +13389,7 @@
    "lastChecked": "2026-12-17",
    "reason": "no longer in the employer's job feed",
    "feed": "workable:flosum",
-   "notInFeed": "2026-12-21",
+   "notInFeed": "2026-12-23",
    "closedStreak": 0
   },
   {
@@ -13496,13 +13497,13 @@
    "added": "2026-12-11",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 3,
+   "failStreak": 0,
    "lastLive": "2026-12-23",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13772,7 +13773,7 @@
    "reason": "HTTP 404",
    "closedStreak": 3,
    "feed": "workable:hadley-designs",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "afca67e492",
@@ -13788,7 +13789,7 @@
    "reason": "HTTP 404",
    "closedStreak": 3,
    "feed": "workable:curewiki-1",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "9690396440",
@@ -13799,16 +13800,16 @@
    "url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Westlake-TX/Head-of-University-and-Early-Career-Talent_2137898-2",
    "comp": "",
    "added": "2026-12-15",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "HTTP 429",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:fmr:FidelityCareers",
    "inFeed": "2026-12-22",
    "pageTitle": "Head of University and Early Career Talent",
    "closedStreak": 0,
-   "failStreak": 4,
-   "lastLive": "2026-12-22",
+   "failStreak": 0,
+   "lastLive": "2026-12-23",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   },
   {
@@ -13913,7 +13914,7 @@
    "inFeed": "2026-12-23",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-23",
    "pageLocation": "US - CA - Santa Monica, United States of America"
   },
@@ -13978,7 +13979,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-17",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "3e3fe254b5",
@@ -14064,13 +14065,13 @@
    "added": "2026-12-18",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-21",
    "pageTitle": "HR Compensation Advisor - VP",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 0,
    "lastLive": "2026-12-23",
    "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America"
   },
@@ -14297,7 +14298,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 1,
    "feed": "workable:domain-tools",
-   "notInFeed": "2026-12-21"
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "b29dd73394",
@@ -14969,12 +14970,14 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageTitle": "Head of People",
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-23",
-   "pageLocation": "Bengaluru, Karnataka, India"
+   "pageLocation": "Bengaluru, Karnataka, India",
+   "feed": "workable:botsync-1",
+   "inFeed": "2026-12-23"
   },
   {
    "id": "0416b25238",
@@ -14985,10 +14988,12 @@
    "url": "https://apply.workable.com/panorama-education/j/2DFAA6A186/",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "redirected to a different page: https://apply.workable.com/panorama-education/?not_found=true",
-   "closedStreak": 0
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 0,
+   "feed": "workable:panorama-education",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "cbc917c3dd",
@@ -14999,10 +15004,12 @@
    "url": "https://apply.workable.com/first-focus/j/D22B06AAF9",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-23",
-   "reason": "redirected to a different page: https://apply.workable.com/first-focus/?not_found=true",
-   "closedStreak": 0
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 0,
+   "feed": "workable:first-focus",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "cbbebb2ca3",
@@ -15214,14 +15221,15 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-23",
    "feed": "ashby:k1",
    "inFeed": "2026-12-23",
    "pageTitle": "Head of Recruiting",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
-   "pageLocation": "Carson City, Nevada, United States / San Francisco, California, United States"
+   "pageLocation": "Carson City, Nevada, United States / San Francisco, California, United States",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "2e9a8f7380",
@@ -15376,7 +15384,7 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-23",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -15532,13 +15540,15 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
    "compMax": 230000,
    "pageTitle": "Senior Director, Talent Management &amp; People Analytics",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-23",
-   "pageLocation": "New York NY USA, United States of America"
+   "pageLocation": "New York NY USA, United States of America",
+   "feed": "workday:breakthru:BBG-US",
+   "inFeed": "2026-12-23"
   },
   {
    "id": "5fad1ccfa7",
@@ -15743,7 +15753,9 @@
    "status": "closed",
    "lastChecked": "2026-12-22",
    "reason": "HTTP 404",
-   "closedStreak": 2
+   "closedStreak": 2,
+   "feed": "workable:freelance-latin-america",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "a762f09465",
@@ -16039,16 +16051,17 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (looked closed once, rechecking: HTTP 404); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "ashby:substack",
    "inFeed": "2026-12-23",
    "compMax": 295000,
    "pageTitle": "Head of People",
-   "closedStreak": 0,
-   "failStreak": 0,
+   "closedStreak": 1,
+   "failStreak": 1,
    "lastLive": "2026-12-23",
-   "pageLocation": "San Francisco , CA, United States"
+   "pageLocation": "San Francisco , CA, United States",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "a1d8a71b2a",
@@ -16103,14 +16116,14 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:blackstone:Blackstone_Careers",
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "compMax": 200000,
    "pageTitle": "Human Resources - U.S. Talent Sourcing Lead, VP",
-   "failStreak": 3,
+   "failStreak": 0,
    "lastLive": "2026-12-23",
    "pageLocation": "Miami, United States of America"
   },
@@ -16189,15 +16202,15 @@
    "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Team-Lead-HR-Advisory_R0491962-2",
    "comp": "",
    "added": "2026-12-22",
-   "status": "live",
+   "status": "unverifiable",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:tysonfoods:TSN",
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "Team Lead HR Advisory",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Tyson on Thompson - Springdale, Arkansas, United States of America"
   },
@@ -16341,7 +16354,8 @@
    "reason": "HTTP 429",
    "closedStreak": 0,
    "feed": "workday:barrywehmiller:BWCareers",
-   "inFeed": "2026-12-23"
+   "inFeed": "2026-12-23",
+   "notInFeed": "2026-12-23"
   },
   {
    "id": "b430531539",
@@ -16519,13 +16533,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:laalliance:Alliance_Careers",
    "inFeed": "2026-12-23",
    "closedStreak": 0,
    "pageTitle": "Chief People Officer",
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-23",
    "pageLocation": "Alliance Home Office, United States of America"
   },
@@ -16540,13 +16554,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-23",
    "source": "feed",
    "feed": "workday:laalliance:Alliance_Careers",
    "inFeed": "2026-12-23",
-   "closedStreak": 0,
+   "closedStreak": 1,
    "pageTitle": "Director, Strategic Initiatives - Talent",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-23",
    "pageLocation": "Alliance Home Office, United States of America"
   },
@@ -17117,7 +17131,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-23",
-   "reason": "HTTP 500",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
