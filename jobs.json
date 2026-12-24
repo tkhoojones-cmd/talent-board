@@ -107,7 +107,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "aba406458f",
@@ -190,7 +190,7 @@
    "lastLive": "2026-10-21",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "5a4e8ab135",
@@ -201,16 +201,16 @@
    "url": "https://manh.wd5.myworkdayjobs.com/External/job/Senior-Director-Talent-Management_16995",
    "comp": "",
    "added": "2026-09-28",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "opened normally with an Apply control",
+   "reason": "no longer in the employer's job feed",
    "pageLocation": "Atlanta, GA, United States of America",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-24",
    "feed": "workday:manh:External",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "d8a44c471f",
@@ -294,7 +294,7 @@
    "lastLive": "2026-10-25",
    "feed": "workday:synchronyfinancial:careers",
    "inFeed": "2026-10-25",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "a603a39037",
@@ -392,9 +392,9 @@
    "url": "https://nvent.wd5.myworkdayjobs.com/nVent/job/St-Louis-Park-MN-US/Vice-President--Human-Resources_R21295",
    "comp": "",
    "added": "2026-10-07",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "pageLocation": "St Louis Park, MN, US, United States of America",
    "pageTitle": "Vice President, Human Resources",
    "closedStreak": 0,
@@ -402,7 +402,7 @@
    "lastLive": "2026-12-03",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-03",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "38b9f2c497",
@@ -650,7 +650,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "a863d6b8a3",
@@ -672,7 +672,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "da087f01eb",
@@ -694,7 +694,7 @@
    "pageLocation": "Beemok Hospitality Holdings, United States of America",
    "feed": "workday:beemok:BHC_Careers",
    "inFeed": "2026-10-21",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "aa800c87a5",
@@ -1219,15 +1219,15 @@
    "url": "https://manh.wd5.myworkdayjobs.com/External/job/Atlanta-GA/Senior-Director-Talent-Management_16995",
    "comp": "",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
    "source": "feed",
    "feed": "workday:manh:External",
-   "inFeed": "2026-12-23",
+   "inFeed": "2026-12-24",
    "pageTitle": "Senior Director Talent Management",
-   "closedStreak": 0,
-   "failStreak": 3,
+   "closedStreak": 1,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1272,7 +1272,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-27",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "7654f99564",
@@ -2019,15 +2019,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795080",
    "comp": "",
    "added": "2026-10-08",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-10-08",
    "pageTitle": "Executive Director, HR Business Advisor - Global Investment Banking (Client Aligned)",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Locations"
   },
@@ -3585,15 +3585,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799285",
    "comp": "",
    "added": "2026-10-12",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-10-12",
    "pageTitle": "Executive Director, Talent & Performance Management",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Locations"
   },
@@ -3953,9 +3953,9 @@
    "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Stamford-Hub/VP--HR---Operations-Governance-and-Controls_2602428",
    "comp": "",
    "added": "2026-10-15",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:synchronyfinancial:careers",
    "inFeed": "2026-11-04",
@@ -3964,7 +3964,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-04",
    "pageLocation": "Stamford Hub, United States of America",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "1ced805f29",
@@ -3975,15 +3975,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210747088",
    "comp": "",
    "added": "2026-10-16",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-10-16",
    "pageTitle": "Influencer & Creator Marketing Lead, Talent Partnerships & Culture, Vice President",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Locations"
   },
@@ -4325,15 +4325,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801874",
    "comp": "",
    "added": "2026-10-19",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-10-19",
    "pageTitle": "HR Business Intelligence - Vice President",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Wilmington, DE, United States"
   },
@@ -4716,15 +4716,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794415",
    "comp": "",
    "added": "2026-10-21",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-10-21",
    "pageTitle": "Product & Design Recruiting, Vice President",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "and 2 more"
   },
@@ -4872,15 +4872,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802546",
    "comp": "",
    "added": "2026-10-22",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-10-22",
    "pageTitle": "Executive Director, HR Business Advisor - Enterprise Technology",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Locations"
   },
@@ -5031,15 +5031,15 @@
    "comp": "",
    "added": "2026-10-23",
    "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "lastChecked": "2026-12-24",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-21",
    "pageTitle": "Head of Talent Planning",
    "closedStreak": 0,
-   "failStreak": 2,
-   "lastLive": "2026-12-23",
+   "failStreak": 0,
+   "lastLive": "2026-12-24",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
   {
@@ -6088,7 +6088,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-24",
-   "closedStreak": 292
+   "closedStreak": 293
   },
   {
    "id": "681b5a5acb",
@@ -6479,15 +6479,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806353",
    "comp": "",
    "added": "2026-11-04",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-11-04",
    "pageTitle": "Vice President, HR Business Advisor - Technology",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "and 1 more"
   },
@@ -7040,15 +7040,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808367",
    "comp": "",
    "added": "2026-11-11",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-11-11",
    "pageTitle": "Recruiting Vice President - Private Bank",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "and 1 more"
   },
@@ -8459,15 +8459,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808823",
    "comp": "",
    "added": "2026-11-12",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-11-12",
    "pageTitle": "Executive Director, Talent & Performance Management",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "New York, NY, United States"
   },
@@ -8837,15 +8837,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808026",
    "comp": "",
    "added": "2026-11-13",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-11-13",
    "pageTitle": "Vice President, Business Resiliency Manager, HR",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "New York, NY, United States"
   },
@@ -9111,7 +9111,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-24",
-   "closedStreak": 225
+   "closedStreak": 226
   },
   {
    "id": "bad760ffba",
@@ -9599,15 +9599,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809881",
    "comp": "",
    "added": "2026-11-17",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-11-17",
    "pageTitle": "Early Careers Recruiter, Vice President - Commercial & Investment Bank",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Locations"
   },
@@ -10044,15 +10044,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810593",
    "comp": "",
    "added": "2026-11-19",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-11-19",
    "pageTitle": "Vice President, HR Business Advisor Ask JPMC Advisory - Asset & Wealth Management",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "and 3 more"
   },
@@ -10065,15 +10065,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810356",
    "comp": "",
    "added": "2026-11-19",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-11-19",
    "pageTitle": "Client & Employee Experience – Commercial Real Estate Sales Optimization - Vice President",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "New York, NY, United States"
   },
@@ -12688,15 +12688,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814241",
    "comp": "",
    "added": "2026-12-03",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-12-03",
    "pageTitle": "Head of Recruitment for the Commercial Bank and Global Corporate Bank",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Chicago, IL, United States"
   },
@@ -13117,15 +13117,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814825",
    "comp": "",
    "added": "2026-12-08",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-12-08",
    "pageTitle": "Vice President, HR Business Advisor Ask JPMC - Consumer & Community Banking",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "and 2 more"
   },
@@ -13376,7 +13376,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-21",
    "pageLocation": "Scottsdale-9501 East Shea Blvd, United States of America",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "198db0a84c",
@@ -13499,13 +13499,13 @@
    "added": "2026-12-11",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
-   "inFeed": "2026-12-22",
+   "inFeed": "2026-12-24",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-24",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13661,15 +13661,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812138",
    "comp": "",
    "added": "2026-12-14",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-12-14",
    "pageTitle": "Vice President, Talent Strategy & Insights - Promotion Strategy",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Jersey City, NJ, United States"
   },
@@ -13802,15 +13802,15 @@
    "url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Westlake-TX/Head-of-University-and-Early-Career-Talent_2137898-2",
    "comp": "",
    "added": "2026-12-15",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:fmr:FidelityCareers",
    "inFeed": "2026-12-22",
    "pageTitle": "Head of University and Early Career Talent",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   },
@@ -13908,16 +13908,16 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Santa-Monica/Executive-Director--Human-Resources---Kite_R0057167-3",
    "comp": "",
    "added": "2026-12-16",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-24",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
-   "failStreak": 4,
-   "lastLive": "2026-12-23",
+   "failStreak": 0,
+   "lastLive": "2026-12-24",
    "pageLocation": "US - CA - Santa Monica, United States of America"
   },
   {
@@ -13981,7 +13981,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-17",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "3e3fe254b5",
@@ -14396,15 +14396,15 @@
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817583",
    "comp": "",
    "added": "2026-12-21",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
    "inFeed": "2026-12-21",
    "pageTitle": "Vice President, HR Business Advisor Ask JPMC Advisory - Global Technology, Data, Product",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Jersey City, NJ, United States"
   },
@@ -15386,7 +15386,7 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -15403,7 +15403,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 1,
    "feed": "workday:horizonmedia:CareerOpportunities",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "efc63f5161",
@@ -15419,7 +15419,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 1,
    "feed": "workday:abglobal:alliancebernsteincareers",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "5cf5a7fdd8",
@@ -15449,7 +15449,9 @@
    "status": "closed",
    "lastChecked": "2026-12-22",
    "reason": "page says: page you are looking for doesn't exist",
-   "closedStreak": 2
+   "closedStreak": 2,
+   "feed": "workday:blackstone:BX_External_Site",
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "dbc6421038",
@@ -16118,14 +16120,14 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
    "source": "feed",
    "feed": "workday:blackstone:Blackstone_Careers",
-   "inFeed": "2026-12-22",
+   "inFeed": "2026-12-24",
    "closedStreak": 0,
    "compMax": 200000,
    "pageTitle": "Human Resources - U.S. Talent Sourcing Lead, VP",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-24",
    "pageLocation": "Miami, United States of America"
   },
@@ -16384,10 +16386,10 @@
    "url": "https://rtddenver.wd5.myworkdayjobs.com/en-US/Careers/job/Blake-Street/Deputy-Chief-People-Officer_R7095",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "page says: page you are looking for doesn't exist",
+   "closedStreak": 2
   },
   {
    "id": "2963d74dc7",
@@ -16490,7 +16492,7 @@
    "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:horizonmedia:CareerOpportunities",
-   "inFeed": "2026-12-23",
+   "inFeed": "2026-12-24",
    "closedStreak": 0,
    "pageTitle": "Team Lead, Talent Acquisition",
    "failStreak": 1,
@@ -16533,15 +16535,15 @@
    "url": "https://laalliance.wd5.myworkdayjobs.com/Alliance_Careers/job/Alliance-Home-Office/Chief-People-Officer_JR101539",
    "comp": "",
    "added": "2026-12-22",
-   "status": "live",
-   "lastChecked": "2026-12-23",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-23",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
    "source": "feed",
    "feed": "workday:laalliance:Alliance_Careers",
    "inFeed": "2026-12-24",
-   "closedStreak": 0,
+   "closedStreak": 1,
    "pageTitle": "Chief People Officer",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-23",
    "pageLocation": "Alliance Home Office, United States of America"
   },
@@ -16622,13 +16624,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:mcgill:mcgill_careers",
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "McGill University - Appointment of Vice-President (People &amp; Culture) (apply using link within text)",
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-24",
    "pageLocation": "James Admin. Bldg., Canada"
   },
@@ -17377,7 +17379,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "page had almost no text (blocked or not rendered)",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:aritzia:External",
    "inFeed": "2026-12-24",
@@ -17394,7 +17396,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "page had almost no text (blocked or not rendered)",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:aritzia:External",
    "inFeed": "2026-12-24",
@@ -17427,14 +17429,13 @@
    "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Director--HR-Transformation_R122153-1",
    "comp": "",
    "added": "2026-12-23",
-   "status": "closed",
+   "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "no longer in the employer's job feed",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:sec:Samsung_Careers",
-   "inFeed": "2026-12-23",
-   "closedStreak": 0,
-   "notInFeed": "2026-12-24"
+   "inFeed": "2026-12-24",
+   "closedStreak": 0
   },
   {
    "id": "6cb4ee3669",
@@ -17494,7 +17495,8 @@
    "source": "feed",
    "feed": "workday:aritzia:External",
    "inFeed": "2026-12-24",
-   "closedStreak": 0
+   "closedStreak": 0,
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "4766ff73b0",
@@ -17513,7 +17515,7 @@
    "inFeed": "2026-12-24",
    "closedStreak": 0,
    "pageTitle": "Director, Talent Acquisition Strategy",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-24",
    "pageLocation": "US - New York - Office, United States of America"
   },
@@ -18095,7 +18097,7 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -18109,8 +18111,8 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "HTTP 429",
+   "closedStreak": 0
   },
   {
    "id": "5872cb8606",
@@ -18137,8 +18139,8 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "HTTP 429",
+   "closedStreak": 0
   },
   {
    "id": "c7d2d5ce99",
@@ -18149,10 +18151,12 @@
    "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-Jersey/Vice-President---Talent-Acquisition--Corporate-_43637",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 1,
+   "feed": "workday:blackstone:Blackstone_Careers",
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "c636aa468b",
@@ -18193,8 +18197,8 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "closedStreak": 1
   },
   {
    "id": "fe293d714f",
@@ -18207,8 +18211,8 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "closedStreak": 1
   },
   {
    "id": "4a88504769",
@@ -18336,7 +18340,7 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -18534,10 +18538,10 @@
    "url": "https://apply.workable.com/domain-tools/jobs/view/2CA492B7A1.md",
    "comp": "$175k-275k",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "68bc239b9c",
@@ -18548,9 +18552,11 @@
    "url": "https://jobs.lever.co/coingecko/ed721731-b933-4ac5-97bf-fcd2138ec2ad",
    "comp": "",
    "added": "2026-12-24",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-24",
+   "reason": "no longer in the employer's job feed",
+   "feed": "lever:coingecko",
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "a628b2b703",
@@ -18561,9 +18567,10 @@
    "url": "https://matsprogram.org/careers/head-of-people",
    "comp": "",
    "added": "2026-12-24",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "b10022dca2",
@@ -18574,9 +18581,10 @@
    "url": "https://snapsoft.recruitee.com/o/vp-of-people",
    "comp": "",
    "added": "2026-12-24",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "7eedd987a3",
@@ -18587,9 +18595,26 @@
    "url": "https://job-boards.greenhouse.io/marqeta/jobs/7719047",
    "comp": "",
    "added": "2026-12-24",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-24",
+   "reason": "HTTP 404"
+  },
+  {
+   "id": "5c01cc680c",
+   "kind": "role",
+   "company": "Blackstone",
+   "title": "Talent Partner, VP",
+   "location": "",
+   "url": "https://blackstone.wd1.myworkdayjobs.com/BX_External_Site/job/New-Jersey/Talent-Partner--VP_42443",
+   "comp": "",
+   "added": "2026-12-24",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-24",
+   "reason": "HTTP 429",
+   "source": "feed",
+   "feed": "workday:blackstone:BX_External_Site",
+   "inFeed": "2026-12-24",
+   "closedStreak": 0
   }
  ]
 }
