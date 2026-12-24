@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-24",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-24"
@@ -1219,16 +1219,16 @@
    "url": "https://manh.wd5.myworkdayjobs.com/External/job/Atlanta-GA/Senior-Director-Talent-Management_16995",
    "comp": "",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-24",
    "pageTitle": "Senior Director Talent Management",
-   "closedStreak": 1,
-   "failStreak": 4,
-   "lastLive": "2026-12-23",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-24",
    "pageLocation": "Atlanta, GA, United States of America"
   },
   {
@@ -3131,7 +3131,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-18",
    "pageLocation": "Austin, TX, United States of America",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "17c9428719",
@@ -5019,7 +5019,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-06",
    "pageLocation": "Minneapolis, MN, United States of America",
-   "notInFeed": "2026-12-22"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "b4f71f5dd5",
@@ -6088,7 +6088,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-24",
-   "closedStreak": 293
+   "closedStreak": 294
   },
   {
    "id": "681b5a5acb",
@@ -9111,7 +9111,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-24",
-   "closedStreak": 226
+   "closedStreak": 227
   },
   {
    "id": "bad760ffba",
@@ -9782,18 +9782,17 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Assoc-Director--Global-Learning-Enablement---Employee-Engagement_R0056151-2",
    "comp": "",
    "added": "2026-11-18",
-   "status": "closed",
+   "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "no longer in the employer's job feed",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
-   "inFeed": "2026-12-23",
+   "inFeed": "2026-12-24",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
    "failStreak": 0,
-   "lastLive": "2026-12-23",
-   "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-24"
+   "lastLive": "2026-12-24",
+   "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
    "id": "91ec92b6dd",
@@ -12774,13 +12773,14 @@
    "url": "https://www.okta.com/company/careers/opportunity/8447261?gh_jid=8447261",
    "comp": "$148,000—$203,500",
    "added": "2026-12-04",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": null,
+   "reason": "title mismatch: we have 'Lead Technical Recruiter, Federal ', page says 'Careers at Okta'",
    "compMax": 203500,
    "source": "feed",
    "feed": "greenhouse:okta",
-   "inFeed": "2026-12-24"
+   "inFeed": "2026-12-24",
+   "closedStreak": 0
   },
   {
    "id": "5f1708fb04",
@@ -13495,13 +13495,13 @@
    "added": "2026-12-11",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-24",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-24",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13906,13 +13906,13 @@
    "added": "2026-12-16",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-24",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-24",
    "pageLocation": "US - CA - Santa Monica, United States of America"
   },
@@ -15074,9 +15074,10 @@
    "url": "https://careers.intuitive.com/en/jobs/744000121068137/JOB214563/vice-president-global-talent-management/",
    "comp": "",
    "added": "2026-12-22",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": null
+   "reason": "HTTP 403",
+   "closedStreak": 0
   },
   {
    "id": "f230181e3b",
@@ -15430,7 +15431,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:highmarkhealth:highmark",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "6e812affff",
@@ -15462,7 +15463,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:highmarkhealth:highmark",
-   "notInFeed": "2026-12-23"
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "2edfcf92bf",
@@ -15539,11 +15540,11 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
    "compMax": 230000,
    "pageTitle": "Senior Director, Talent Management &amp; People Analytics",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-24",
    "pageLocation": "New York NY USA, United States of America",
    "feed": "workday:breakthru:BBG-US",
@@ -15558,9 +15559,10 @@
    "url": "https://careers.walmart.com/us/jobs/WD2101817-senior-director-talent-acquisition-executive-recruiting",
    "comp": "$130,000-$260,000",
    "added": "2026-12-22",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": null
+   "reason": "looked closed once, rechecking: page says: no longer exists",
+   "closedStreak": 1
   },
   {
    "id": "55fe87433d",
@@ -15571,9 +15573,10 @@
    "url": "https://careers.walmart.com/us/jobs/WD2029603-head-of-executive-recruiting",
    "comp": "",
    "added": "2026-12-22",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": null
+   "reason": "looked closed once, rechecking: page says: no longer exists",
+   "closedStreak": 1
   },
   {
    "id": "e6752d8619",
@@ -15599,9 +15602,10 @@
    "url": "https://careers.walmart.com/us/jobs/WD2018635-director-talent-acquisition-military-talent-pipelines",
    "comp": "",
    "added": "2026-12-22",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": null
+   "reason": "looked closed once, rechecking: page says: no longer exists",
+   "closedStreak": 1
   },
   {
    "id": "b2ee802400",
@@ -15696,9 +15700,10 @@
    "url": "https://www.okta.com/company/careers/opportunity/7838837",
    "comp": "$210,000-$289,000 (Bay Area)",
    "added": "2026-12-22",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": null
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "0c21c2af35",
@@ -16111,14 +16116,14 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:blackstone:Blackstone_Careers",
    "inFeed": "2026-12-24",
    "closedStreak": 0,
    "compMax": 200000,
    "pageTitle": "Human Resources - U.S. Talent Sourcing Lead, VP",
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-24",
    "pageLocation": "Miami, United States of America"
   },
@@ -16526,16 +16531,16 @@
    "url": "https://laalliance.wd5.myworkdayjobs.com/Alliance_Careers/job/Alliance-Home-Office/Chief-People-Officer_JR101539",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:laalliance:Alliance_Careers",
    "inFeed": "2026-12-24",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "pageTitle": "Chief People Officer",
-   "failStreak": 4,
-   "lastLive": "2026-12-23",
+   "failStreak": 0,
+   "lastLive": "2026-12-24",
    "pageLocation": "Alliance Home Office, United States of America"
   },
   {
@@ -16615,13 +16620,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
    "source": "feed",
    "feed": "workday:mcgill:mcgill_careers",
    "inFeed": "2026-12-22",
    "closedStreak": 0,
    "pageTitle": "McGill University - Appointment of Vice-President (People &amp; Culture) (apply using link within text)",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-24",
    "pageLocation": "James Admin. Bldg., Canada"
   },
@@ -17482,7 +17487,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "workday:aritzia:External",
    "inFeed": "2026-12-24",
@@ -17500,13 +17505,13 @@
    "added": "2026-12-23",
    "status": "live",
    "lastChecked": "2026-12-24",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-24",
+   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-24",
    "source": "feed",
    "feed": "workday:pernodricard:pernod-ricard",
    "inFeed": "2026-12-24",
    "closedStreak": 0,
    "pageTitle": "Director, Talent Acquisition Strategy",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-24",
    "pageLocation": "US - New York - Office, United States of America"
   },
@@ -18072,10 +18077,12 @@
    "url": "https://dssmith.wd3.myworkdayjobs.com/en-US/careers/job/Group-Head-of-Talent---Organisation-Development_R-14400",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 0,
+   "feed": "workday:dssmith:careers",
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "99458fc4db",
@@ -18102,8 +18109,8 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "closedStreak": 1
   },
   {
    "id": "5872cb8606",
@@ -18128,10 +18135,12 @@
    "url": "https://tti.wd1.myworkdayjobs.com/en-US/Milwaukee/job/VP-Talent-Technology_R76742-1",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "no longer in the employer's job feed",
+   "closedStreak": 0,
+   "feed": "workday:tti:Milwaukee",
+   "notInFeed": "2026-12-24"
   },
   {
    "id": "c7d2d5ce99",
@@ -18188,8 +18197,8 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "HTTP 429",
+   "closedStreak": 0
   },
   {
    "id": "fe293d714f",
@@ -18202,8 +18211,8 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "HTTP 429",
+   "closedStreak": 0
   },
   {
    "id": "4a88504769",
@@ -18317,7 +18326,7 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -18345,7 +18354,7 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-24",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -18558,10 +18567,10 @@
    "url": "https://matsprogram.org/careers/head-of-people",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "b10022dca2",
@@ -18572,10 +18581,10 @@
    "url": "https://snapsoft.recruitee.com/o/vp-of-people",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-24",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "7eedd987a3",
