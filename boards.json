@@ -350,7 +350,23 @@
   "spektr",
   "machindustries",
   "thatch",
-  "capstoneinvestmentadvisors"
+  "capstoneinvestmentadvisors",
+  "amaehealth",
+  "mineralystherapeutics",
+  "flowcode",
+  "lightningai",
+  "nabis",
+  "usenourish",
+  "pilothq",
+  "rangeviewinc",
+  "charterup",
+  "octopuslegacy",
+  "wakam",
+  "constructorknowledg",
+  "skylighthq",
+  "katalyst",
+  "merge",
+  "flygreen"
  ],
  "lever": [
   "zoox",
@@ -424,7 +440,8 @@
   "knownwell",
   "cohere",
   "neednova",
-  "gametime"
+  "gametime",
+  "lumafield"
  ],
  "ashby": [
   "pylon-labs",
@@ -703,7 +720,13 @@
   "auctor",
   "forus",
   "beaconsoftware",
-  "arch.co"
+  "arch.co",
+  "story",
+  "American Terawatt",
+  "far.ai",
+  "novo",
+  "marianaminerals",
+  "nectar-social"
  ],
  "workday": [
   {
@@ -1155,9 +1178,166 @@
    "wd": "wd1",
    "site": "External",
    "company": "Management Sciences for Health"
+  },
+  {
+   "tenant": "dssmith",
+   "wd": "wd3",
+   "site": "careers",
+   "company": "DS Smith"
+  },
+  {
+   "tenant": "rsli",
+   "wd": "wd5",
+   "site": "RSLIJobs",
+   "company": "RSLI"
+  },
+  {
+   "tenant": "vhr-jazz",
+   "wd": "wd1",
+   "site": "jazzpharmaceuticals",
+   "company": "Jazz Pharmaceuticals"
+  },
+  {
+   "tenant": "tti",
+   "wd": "wd1",
+   "site": "Milwaukee",
+   "company": "Milwaukee Tool"
+  },
+  {
+   "tenant": "asmglobal",
+   "wd": "wd1",
+   "site": "careers",
+   "company": "Legends / ASM Global"
+  },
+  {
+   "tenant": "nidec",
+   "wd": "wd1",
+   "site": "Nidec",
+   "company": "Nidec"
+  },
+  {
+   "tenant": "vantagedc",
+   "wd": "wd1",
+   "site": "Vantage",
+   "company": "Vantage"
+  },
+  {
+   "tenant": "weareeverise",
+   "wd": "wd1",
+   "site": "EveriseCareers",
+   "company": "Everise"
+  },
+  {
+   "tenant": "pjtpartners",
+   "wd": "wd1",
+   "site": "Careers",
+   "company": "PJT Partners"
+  },
+  {
+   "tenant": "livenation",
+   "wd": "wd1",
+   "site": "LNExternalSite",
+   "company": "Live Nation"
+  },
+  {
+   "tenant": "simpro",
+   "wd": "wd3",
+   "site": "Simpro_External_Careers",
+   "company": "Simpro"
+  },
+  {
+   "tenant": "probegroup",
+   "wd": "wd3",
+   "site": "Careers",
+   "company": "Probe CX"
+  },
+  {
+   "tenant": "pladis",
+   "wd": "wd3",
+   "site": "pladis_Careers",
+   "company": "pladis"
+  },
+  {
+   "tenant": "biibhr",
+   "wd": "wd3",
+   "site": "external",
+   "company": "Biogen"
+  },
+  {
+   "tenant": "galderma",
+   "wd": "wd3",
+   "site": "External",
+   "company": "Galderma"
+  },
+  {
+   "tenant": "cc",
+   "wd": "wd3",
+   "site": "ChanelCareers",
+   "company": "Chanel"
+  },
+  {
+   "tenant": "flagstar",
+   "wd": "wd5",
+   "site": "flagstar",
+   "company": "Flagstar"
+  },
+  {
+   "tenant": "blueorigin",
+   "wd": "wd5",
+   "site": "BlueOrigin",
+   "company": "Blue Origin"
+  },
+  {
+   "tenant": "allegion",
+   "wd": "wd5",
+   "site": "careers",
+   "company": "Allegion"
+  },
+  {
+   "tenant": "ech",
+   "wd": "wd5",
+   "site": "ech",
+   "company": "ECH"
   }
  ],
- "candidates": [],
+ "candidates": [
+  "Ukio",
+  "Realty Income",
+  "Nakisa",
+  "The Lumistella Company",
+  "BigHat Biosciences",
+  "Propeller Industries",
+  "Fay Group",
+  "Crocs Inc",
+  "Chubb",
+  "Sierra Nevada Corporation",
+  "Ecolab",
+  "Penguin Solutions",
+  "Triumph Arcade",
+  "Plato.so",
+  "USMLE Galaxy",
+  "Finch Legal",
+  "insitro",
+  "Sonatus",
+  "Kastle AI Inc",
+  "ADI Global",
+  "S&P Global",
+  "Caring for Family of Companies",
+  "AffiniPay",
+  "Robots & Pencils",
+  "New York Life Insurance",
+  "Little Flower Children and Family Services",
+  "Wise",
+  "LawZero",
+  "Dream",
+  "Spare Labs",
+  "Dapper Labs/CryptoKitties",
+  "Solution Community",
+  "Galileo, Inc.",
+  "Startup Talents",
+  "OpenLoop Health",
+  "Pahara Institute"
+ ],
  "tried": {
   "UniUni": 1,
   "Cognition AI": 4,
@@ -2639,7 +2819,9 @@
   "first-focus",
   "mention-me-ltd",
   "joss-search",
-  "arondite"
+  "arondite",
+  "abu-dhabi-investment-council",
+  "iceye"
  ],
  "rippling": [
   "smartsuite",
@@ -2700,7 +2882,9 @@
   "VoyagePriv",
   "leoforce",
   "seek",
-  "syscogb"
+  "syscogb",
+  "ValtechNorthAmerica",
+  "Netcompany1"
  ],
  "recruitee": [
   "riderlevettbucknall",
@@ -2716,7 +2900,8 @@
   "tether",
   "aikidosecurity",
   "brain",
-  "synera"
+  "synera",
+  "qualifyzegmbh"
  ],
  "misses": {
   "greenhouse:figma": 0,
@@ -4080,7 +4265,9 @@
   "careers-accoy",
   "careers-americas",
   "careers-concoracredit",
-  "careers-bancorpbank"
+  "careers-bancorpbank",
+  "searchcareers-omniemployment",
+  "careers-granicus"
  ],
  "oracle": [
   {
