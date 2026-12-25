@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T07:57:02.893Z",
+ "at": "2026-12-25T11:10:10.183Z",
  "sources": [
   {
    "id": "ashby:1password",
@@ -23,7 +23,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "greenhouse:6sense",
@@ -47,7 +47,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "workable:abu-dhabi-investment-council",
@@ -55,7 +55,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "icims:careers-accoy",
@@ -63,7 +63,7 @@
    "ats": "icims",
    "ok": false,
    "jobs": 0,
-   "failStreak": 43
+   "failStreak": 44
   },
   {
    "id": "ashby:accurx",
@@ -79,7 +79,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "greenhouse:achievementfirstnetworksupportcareers",
@@ -111,7 +111,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:adelphi-ai",
@@ -127,7 +127,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "workday:adobe:external_experienced",
@@ -135,7 +135,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 2
+   "failStreak": 3
   },
   {
    "id": "rippling:advanced-navigation",
@@ -143,7 +143,15 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
+  },
+  {
+   "id": "ashby:advanced-systems-group",
+   "company": "Advanced Systems Group",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 31,
+   "failStreak": 0
   },
   {
    "id": "smartrecruiters:advantagesolutions",
@@ -175,7 +183,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:affirm",
@@ -197,9 +205,9 @@
    "id": "greenhouse:aipn",
    "company": "Aipn",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 9,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:air",
@@ -239,7 +247,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "greenhouse:alignmenthealth",
@@ -247,7 +255,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 381
+   "failStreak": 382
   },
   {
    "id": "workday:allegion:careers",
@@ -255,7 +263,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "workday:abglobal:alliancebernsteincareers",
@@ -263,7 +271,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "ashby:allocate",
@@ -287,7 +295,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "greenhouse:alphasense",
@@ -319,7 +327,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "bigtech:amazon",
@@ -335,7 +343,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 22
+   "failStreak": 23
   },
   {
    "id": "ashby:amca",
@@ -367,15 +375,15 @@
    "ats": "icims",
    "ok": false,
    "jobs": 0,
-   "failStreak": 43
+   "failStreak": 44
   },
   {
    "id": "workday:ameriprise:ameriprise",
    "company": "Ameriprise",
    "ats": "workday",
-   "ok": true,
-   "jobs": 22,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "recruitee:amilia",
@@ -407,7 +415,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 295
+   "failStreak": 296
   },
   {
    "id": "lever:anchorage",
@@ -437,9 +445,9 @@
    "id": "greenhouse:ansabiotechnologies",
    "company": "Ansa Biotechnologies",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 7,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:antares",
@@ -463,7 +471,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:anthropic",
@@ -487,7 +495,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 118
+   "failStreak": 119
   },
   {
    "id": "workday:athene:apollononpubliccareersite",
@@ -495,7 +503,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "bigtech:apple",
@@ -518,7 +526,7 @@
    "company": "AppsFlyer",
    "ats": "greenhouse",
    "ok": true,
-   "jobs": 42,
+   "jobs": 41,
    "failStreak": 0
   },
   {
@@ -543,7 +551,7 @@
    "ats": "ashby",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "ashby:ariesglobal",
@@ -559,7 +567,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:arizeai",
@@ -583,7 +591,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:arteriaai",
@@ -626,6 +634,14 @@
    "failStreak": 0
   },
   {
+   "id": "ashby:astra",
+   "company": "Astra",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 5,
+   "failStreak": 0
+  },
+  {
    "id": "greenhouse:astranis",
    "company": "Astranis",
    "ats": "greenhouse",
@@ -655,7 +671,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 13
+   "failStreak": 14
   },
   {
    "id": "lever:atomcomputing",
@@ -671,7 +687,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "greenhouse:atoms",
@@ -701,9 +717,9 @@
    "id": "greenhouse:auterion",
    "company": "Auterion",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 27,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "workday:autodesk:Ext",
@@ -711,7 +727,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "greenhouse:avegantcorp",
@@ -735,7 +751,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "ashby:axelera",
@@ -807,7 +823,7 @@
    "ats": "icims",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "workday:ghr:Lateral-US",
@@ -815,7 +831,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 8
+   "failStreak": 9
   },
   {
    "id": "greenhouse:banyansoftware",
@@ -831,7 +847,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "ashby:base-power",
@@ -858,12 +874,20 @@
    "failStreak": 0
   },
   {
+   "id": "workday:bdx:EXTERNAL_CAREER_SITE_USA",
+   "company": "BD",
+   "ats": "workday",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "greenhouse:beaconsoftware",
    "company": "Beacon Software",
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 245
+   "failStreak": 246
   },
   {
    "id": "ashby:beaconsoftware",
@@ -871,7 +895,7 @@
    "ats": "ashby",
    "ok": false,
    "jobs": 0,
-   "failStreak": 308
+   "failStreak": 309
   },
   {
    "id": "ashby:bedrock-robotics",
@@ -887,15 +911,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 217
+   "failStreak": 218
   },
   {
    "id": "workday:beemok:BHC_Careers",
    "company": "Beemok",
    "ats": "workday",
-   "ok": true,
-   "jobs": 4,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:behavox",
@@ -903,7 +927,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "smartrecruiters:believe",
@@ -922,6 +946,14 @@
    "failStreak": 0
   },
   {
+   "id": "icims:careers-berkley",
+   "company": "Berkley",
+   "ats": "icims",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "workday:bestbuycanada:BestBuyCA_Career",
    "company": "Best Buy Canada",
    "ats": "workday",
@@ -935,7 +967,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "greenhouse:bitpanda",
@@ -943,7 +975,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "lever:blablacar",
@@ -965,9 +997,9 @@
    "id": "workday:blackrock:BlackRock_Professional",
    "company": "BlackRock",
    "ats": "workday",
-   "ok": true,
-   "jobs": 13,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:blacksmith",
@@ -983,7 +1015,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "workday:blackstone:BX_External_Site",
@@ -991,7 +1023,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:block",
@@ -1013,9 +1045,9 @@
    "id": "workday:blueorigin:BlueOrigin",
    "company": "Blue Origin",
    "ats": "workday",
-   "ok": false,
-   "jobs": 0,
-   "failStreak": 2
+   "ok": true,
+   "jobs": 30,
+   "failStreak": 0
   },
   {
    "id": "workable:boldr-1",
@@ -1023,7 +1055,15 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
+  },
+  {
+   "id": "greenhouse:boldscience",
+   "company": "BOLDSCIENCE",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "workable:botsync-1",
@@ -1031,7 +1071,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "recruitee:brain",
@@ -1047,7 +1087,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
+  },
+  {
+   "id": "workable:brandbastion",
+   "company": "Brandbastion",
+   "ats": "workable",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:braze",
@@ -1063,7 +1111,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 7
+   "failStreak": 8
   },
   {
    "id": "greenhouse:breezecash",
@@ -1071,7 +1119,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 12
+   "failStreak": 13
   },
   {
    "id": "ashby:brettonai",
@@ -1101,9 +1149,9 @@
    "id": "workday:bsigroup:bsi_careers",
    "company": "BSI",
    "ats": "workday",
-   "ok": true,
-   "jobs": 42,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:bubble",
@@ -1143,7 +1191,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:cais",
@@ -1207,7 +1255,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:carta",
@@ -1231,7 +1279,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 9
+   "failStreak": 10
   },
   {
    "id": "lever:CesiumAstro",
@@ -1255,7 +1303,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:changedotorgsourcing",
@@ -1263,7 +1311,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 236
+   "failStreak": 237
   },
   {
    "id": "greenhouse:chaosindustries",
@@ -1279,7 +1327,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:checkr",
@@ -1295,7 +1343,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 188
+   "failStreak": 189
+  },
+  {
+   "id": "workday:cni:CNI",
+   "company": "Chickasaw Nation Industries",
+   "ats": "workday",
+   "ok": true,
+   "jobs": 1,
+   "failStreak": 0
   },
   {
    "id": "greenhouse:chime",
@@ -1319,7 +1375,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "ashby:circle",
@@ -1335,23 +1391,23 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "workday:citi:2",
    "company": "Citi",
    "ats": "workday",
    "ok": true,
-   "jobs": 59,
+   "jobs": 93,
    "failStreak": 0
   },
   {
    "id": "workday:cityblockhealth:CityblockExternalCareerSite",
    "company": "Cityblock Health",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "jobs": 0,
-   "failStreak": 0
+   "failStreak": 1
   },
   {
    "id": "greenhouse:clara",
@@ -1407,7 +1463,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 397
+   "failStreak": 398
   },
   {
    "id": "ashby:clickhouse",
@@ -1421,9 +1477,9 @@
    "id": "workday:clio:ClioCareerSite",
    "company": "Clio",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "jobs": 0,
-   "failStreak": 0
+   "failStreak": 1
   },
   {
    "id": "greenhouse:cloudflare",
@@ -1445,9 +1501,9 @@
    "id": "greenhouse:clutch",
    "company": "Clutch",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 73,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:codepath",
@@ -1487,7 +1543,7 @@
    "ats": "lever",
    "ok": false,
    "jobs": 0,
-   "failStreak": 340
+   "failStreak": 341
   },
   {
    "id": "ashby:cohere",
@@ -1517,9 +1573,9 @@
    "id": "greenhouse:colabsoftware",
    "company": "CoLab Software",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 23,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:collibra",
@@ -1543,7 +1599,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "rippling:community-phone-careers",
@@ -1551,7 +1607,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 13
+   "failStreak": 14
   },
   {
    "id": "ashby:commure",
@@ -1575,7 +1631,7 @@
    "ats": "icims",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "greenhouse:conductor",
@@ -1583,7 +1639,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 246
+   "failStreak": 247
   },
   {
    "id": "greenhouse:conga",
@@ -1599,7 +1655,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "lever:copia",
@@ -1626,12 +1682,20 @@
    "failStreak": 0
   },
   {
+   "id": "greenhouse:corvusrobotics",
+   "company": "Corvus Robotics",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "greenhouse:counterpart",
    "company": "Counterpart",
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:cowboyspace",
@@ -1671,7 +1735,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:crunchyroll",
@@ -1727,7 +1791,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "ashby:curri",
@@ -1743,7 +1807,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "taleo:drhorton:2",
@@ -1790,7 +1854,7 @@
    "company": "Dataiku",
    "ats": "greenhouse",
    "ok": true,
-   "jobs": 33,
+   "jobs": 32,
    "failStreak": 0
   },
   {
@@ -1800,6 +1864,14 @@
    "ok": true,
    "jobs": 17,
    "failStreak": 0
+  },
+  {
+   "id": "workday:davita:dkc_external",
+   "company": "DaVita",
+   "ats": "workday",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:decagon",
@@ -1815,7 +1887,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:deepfissioninc",
@@ -1823,7 +1895,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:deepgram",
@@ -1847,14 +1919,14 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "greenhouse:dept",
    "company": "Dept",
    "ats": "greenhouse",
    "ok": true,
-   "jobs": 231,
+   "jobs": 229,
    "failStreak": 0
   },
   {
@@ -1871,7 +1943,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:dhigroupinc",
@@ -1879,6 +1951,14 @@
    "ats": "greenhouse",
    "ok": true,
    "jobs": 3,
+   "failStreak": 0
+  },
+  {
+   "id": "workday:diligent:Diligent_Careers",
+   "company": "Diligent",
+   "ats": "workday",
+   "ok": true,
+   "jobs": 4,
    "failStreak": 0
   },
   {
@@ -1895,7 +1975,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "ashby:dispatch",
@@ -1938,12 +2018,20 @@
    "failStreak": 0
   },
   {
+   "id": "greenhouse:divergent",
+   "company": "Divergent",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "workable:domain-tools",
    "company": "Domain Tools",
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:doordashusa",
@@ -1957,17 +2045,17 @@
    "id": "greenhouse:doppel",
    "company": "Doppel",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 22,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:dorsia",
    "company": "Dorsia",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 17,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:dropbox",
@@ -1983,7 +2071,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 2
+   "failStreak": 3
   },
   {
    "id": "greenhouse:duolingo",
@@ -1994,12 +2082,20 @@
    "failStreak": 0
   },
   {
+   "id": "workday:ebi:afbcareers",
+   "company": "ebi",
+   "ats": "workday",
+   "ok": true,
+   "jobs": 1,
+   "failStreak": 0
+  },
+  {
    "id": "workday:ech:ech",
    "company": "ECH",
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "ashby:edgecom",
@@ -2037,9 +2133,9 @@
    "id": "workday:elevancehealth:ANT",
    "company": "Elevance Health",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "jobs": 0,
-   "failStreak": 0
+   "failStreak": 1
   },
   {
    "id": "rippling:elevationcapital",
@@ -2047,14 +2143,14 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 39
+   "failStreak": 40
   },
   {
    "id": "ashby:elevenlabs",
    "company": "ElevenLabs",
    "ats": "ashby",
    "ok": true,
-   "jobs": 68,
+   "jobs": 66,
    "failStreak": 0
   },
   {
@@ -2079,7 +2175,15 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
+  },
+  {
+   "id": "ashby:elorian-ai-inc",
+   "company": "Elorian Ai Inc",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 10,
+   "failStreak": 0
   },
   {
    "id": "ashby:emergence",
@@ -2103,7 +2207,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "greenhouse:empowerpharmacy",
@@ -2111,7 +2215,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "ashby:encord",
@@ -2135,7 +2239,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:enmacc",
@@ -2143,7 +2247,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "ashby:eon",
@@ -2157,8 +2261,16 @@
    "id": "greenhouse:eonio",
    "company": "Eon.io",
    "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
+   "id": "ashby:epackpro",
+   "company": "Epackpro",
+   "ats": "ashby",
    "ok": true,
-   "jobs": 28,
+   "jobs": 8,
    "failStreak": 0
   },
   {
@@ -2197,9 +2309,9 @@
    "id": "greenhouse:eucalyptus",
    "company": "Eucalyptus",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 75,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:eudia",
@@ -2207,7 +2319,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:eve",
@@ -2215,7 +2327,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:evergreenservicesgroup",
@@ -2229,9 +2341,9 @@
    "id": "workday:weareeverise:EveriseCareers",
    "company": "Everise",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "jobs": 0,
-   "failStreak": 0
+   "failStreak": 1
   },
   {
    "id": "greenhouse:everlaw",
@@ -2239,7 +2351,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:evgspecialtynetwork",
@@ -2247,7 +2359,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:evolutioncloudservicesevocs",
@@ -2287,7 +2399,15 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
+  },
+  {
+   "id": "greenhouse:ezcaterinc",
+   "company": "Ezcaterinc",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:factory",
@@ -2314,12 +2434,20 @@
    "failStreak": 0
   },
   {
+   "id": "workable:farohealth",
+   "company": "Farohealth",
+   "ats": "workable",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "greenhouse:feastables",
    "company": "Feastables",
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "ashby:felix",
@@ -2357,9 +2485,9 @@
    "id": "workday:fmr:FidelityCareers",
    "company": "Fidelity",
    "ats": "workday",
-   "ok": true,
-   "jobs": 38,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:fieldguide",
@@ -2383,7 +2511,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:figureai",
@@ -2407,7 +2535,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "ashby:finch-legal",
@@ -2447,7 +2575,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 282
+   "failStreak": 283
   },
   {
    "id": "workable:first-focus",
@@ -2455,7 +2583,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:fivetran",
@@ -2471,7 +2599,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "workable:fleetio",
@@ -2479,7 +2607,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:flexport",
@@ -2503,7 +2631,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:flowcode",
@@ -2511,7 +2639,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "lever:flowlife",
@@ -2535,7 +2663,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
+  },
+  {
+   "id": "ashby:forerunner",
+   "company": "Forerunner",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 8,
+   "failStreak": 0
   },
   {
    "id": "ashby:forus",
@@ -2551,7 +2687,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:foundry-robotics",
@@ -2575,7 +2711,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "ashby:freshpaint",
@@ -2583,6 +2719,14 @@
    "ats": "ashby",
    "ok": true,
    "jobs": 4,
+   "failStreak": 0
+  },
+  {
+   "id": "ashby:constructor",
+   "company": "function Object() { [native code] }",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 35,
    "failStreak": 0
   },
   {
@@ -2599,7 +2743,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "workday:galderma:es",
@@ -2607,7 +2751,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:galileo",
@@ -2615,7 +2759,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "rippling:galvanizetherapeutics",
@@ -2623,7 +2767,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "lever:gametime",
@@ -2631,7 +2775,7 @@
    "ats": "lever",
    "ok": false,
    "jobs": 0,
-   "failStreak": 246
+   "failStreak": 247
   },
   {
    "id": "ashby:garage",
@@ -2679,7 +2823,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 296
+   "failStreak": 297
   },
   {
    "id": "greenhouse:gigs",
@@ -2687,15 +2831,23 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 208
+   "failStreak": 209
   },
   {
    "id": "workday:gilead:gileadcareers",
    "company": "Gilead",
    "ats": "workday",
-   "ok": true,
-   "jobs": 28,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
+   "id": "workday:gilead:gileadhotjobcareers",
+   "company": "Gilead",
+   "ats": "workday",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:gitlab",
@@ -2706,12 +2858,20 @@
    "failStreak": 0
   },
   {
+   "id": "greenhouse:givecampus",
+   "company": "GiveCampus",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "greenhouse:givedirectly",
    "company": "GiveDirectly",
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "smartrecruiters:glean",
@@ -2727,7 +2887,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:goldenpetbrands",
@@ -2735,7 +2895,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "smartrecruiters:gong",
@@ -2781,9 +2941,9 @@
    "id": "greenhouse:goremutualinsurance",
    "company": "Goremutualinsurance",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 13,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:gorgias",
@@ -2802,12 +2962,20 @@
    "failStreak": 0
   },
   {
+   "id": "lever:grailbio",
+   "company": "Grailbio",
+   "ats": "lever",
+   "ok": true,
+   "jobs": 31,
+   "failStreak": 0
+  },
+  {
    "id": "greenhouse:grammarly",
    "company": "Grammarly",
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 282
+   "failStreak": 283
   },
   {
    "id": "ashby:gravie",
@@ -2815,6 +2983,14 @@
    "ats": "ashby",
    "ok": true,
    "jobs": 19,
+   "failStreak": 0
+  },
+  {
+   "id": "ashby:Gray Swan AI",
+   "company": "Gray Swan AI",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 17,
    "failStreak": 0
   },
   {
@@ -2829,9 +3005,9 @@
    "id": "greenhouse:greatminds",
    "company": "Great Minds",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 17,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "recruitee:greatminds",
@@ -2871,7 +3047,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "greenhouse:growthloop",
@@ -2879,6 +3055,14 @@
    "ats": "greenhouse",
    "ok": true,
    "jobs": 5,
+   "failStreak": 0
+  },
+  {
+   "id": "workday:gsk:gskcareers",
+   "company": "GSK",
+   "ats": "workday",
+   "ok": true,
+   "jobs": 48,
    "failStreak": 0
   },
   {
@@ -2927,7 +3111,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "ashby:halter",
@@ -3039,7 +3223,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 2
+   "failStreak": 3
   },
   {
    "id": "greenhouse:highradius",
@@ -3055,7 +3239,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 157
+   "failStreak": 158
+  },
+  {
+   "id": "ashby:hike-medical",
+   "company": "Hike Medical",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 12,
+   "failStreak": 0
   },
   {
    "id": "ashby:hims-and-hers",
@@ -3079,7 +3271,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 24
+   "failStreak": 25
   },
   {
    "id": "ashby:hivemq",
@@ -3127,7 +3319,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:hootsuite",
@@ -3143,7 +3335,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:hotwireprus",
@@ -3151,15 +3343,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 135
+   "failStreak": 136
   },
   {
    "id": "workday:hp:ExternalCareerSite",
    "company": "HP",
    "ats": "workday",
-   "ok": true,
-   "jobs": 25,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:hubspotjobs",
@@ -3175,15 +3367,15 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "workday:humana:Humana_External_Career_Site",
    "company": "Humana",
    "ats": "workday",
-   "ok": false,
-   "jobs": 0,
-   "failStreak": 15
+   "ok": true,
+   "jobs": 20,
+   "failStreak": 0
   },
   {
    "id": "ashby:hyperbolic",
@@ -3199,7 +3391,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "workable:iceye",
@@ -3207,7 +3399,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:iconcareers",
@@ -3215,7 +3407,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:iconiq",
@@ -3231,7 +3423,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 306
+   "failStreak": 307
   },
   {
    "id": "ashby:ideogram",
@@ -3255,7 +3447,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "ashby:improbable",
@@ -3271,7 +3463,7 @@
    "ats": "ashby",
    "ok": false,
    "jobs": 0,
-   "failStreak": 2
+   "failStreak": 3
   },
   {
    "id": "greenhouse:inflectionai",
@@ -3333,9 +3525,9 @@
    "id": "workday:insulet:insuletcareers",
    "company": "Insulet",
    "ats": "workday",
-   "ok": true,
-   "jobs": 42,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "workday:intel:External",
@@ -3343,7 +3535,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 2
+   "failStreak": 3
   },
   {
    "id": "ashby:interface-ai",
@@ -3359,7 +3551,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 245
+   "failStreak": 246
   },
   {
    "id": "smartrecruiters:Intuitive",
@@ -3373,9 +3565,9 @@
    "id": "greenhouse:inversionspace",
    "company": "Inversionspace",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 49,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "smartrecruiters:invisibletechnologies",
@@ -3391,7 +3583,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "smartrecruiters:IQEQ",
@@ -3431,15 +3623,15 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "lever:jobgether",
    "company": "Jobgether",
    "ats": "lever",
-   "ok": true,
-   "jobs": 3000,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "icims:careers-jobyaviation",
@@ -3447,7 +3639,15 @@
    "ats": "icims",
    "ok": false,
    "jobs": 0,
-   "failStreak": 43
+   "failStreak": 44
+  },
+  {
+   "id": "ashby:joko",
+   "company": "Joko",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 31,
+   "failStreak": 0
   },
   {
    "id": "workable:joss-search",
@@ -3455,7 +3655,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "oracle:jpmc.fa.oraclecloud.com:CX_1001",
@@ -3463,7 +3663,7 @@
    "ats": "oracle",
    "ok": false,
    "jobs": 0,
-   "failStreak": 7
+   "failStreak": 8
   },
   {
    "id": "greenhouse:justworks",
@@ -3535,7 +3735,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:kensingtontours",
@@ -3557,9 +3757,9 @@
    "id": "greenhouse:keplergroup",
    "company": "Keplergroup",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 69,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:kevgroup",
@@ -3567,7 +3767,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 88
+   "failStreak": 89
   },
   {
    "id": "greenhouse:keyfactorinc",
@@ -3599,7 +3799,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:klaviyo",
@@ -3639,7 +3839,7 @@
    "ats": "lever",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "greenhouse:komodohealth",
@@ -3671,7 +3871,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "greenhouse:labelbox",
@@ -3735,7 +3935,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:leagueapps",
@@ -3749,9 +3949,9 @@
    "id": "workday:asmglobal:careers",
    "company": "Legends / ASM Global",
    "ats": "workday",
-   "ok": true,
-   "jobs": 35,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:legora",
@@ -3775,7 +3975,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 81
+   "failStreak": 82
   },
   {
    "id": "greenhouse:lightningai",
@@ -3783,7 +3983,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:lightspeedhq",
@@ -3802,12 +4002,20 @@
    "failStreak": 0
   },
   {
+   "id": "greenhouse:lisc",
+   "company": "Lisc",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "workday:livenation:LNExternalSite",
    "company": "Live Nation",
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "smartrecruiters:livenationentertainment",
@@ -3847,7 +4055,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:lovable",
@@ -3861,9 +4069,17 @@
    "id": "greenhouse:loyal36",
    "company": "Loyal36",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 3,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
+   "id": "workable:lrn-corporation",
+   "company": "Lrn Corporation",
+   "ats": "workable",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:lucidcomputing",
@@ -3927,7 +4143,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "ashby:lumos",
@@ -3959,7 +4175,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "greenhouse:machindustries",
@@ -3967,7 +4183,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:mach9",
@@ -3999,15 +4215,15 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 12
+   "failStreak": 13
   },
   {
    "id": "workday:manh:External",
    "company": "Manh",
    "ats": "workday",
-   "ok": true,
-   "jobs": 4,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:manifest-os",
@@ -4031,7 +4247,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "greenhouse:martellgrowthsolutions",
@@ -4047,7 +4263,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "lever:matchgroup",
@@ -4063,15 +4279,23 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
+  },
+  {
+   "id": "workable:maviance",
+   "company": "Maviance",
+   "ats": "workable",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "workday:maxar:Vantor",
    "company": "Maxar",
    "ats": "workday",
-   "ok": true,
-   "jobs": 11,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:maybern",
@@ -4087,7 +4311,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "ashby:mazedesign",
@@ -4101,9 +4325,9 @@
    "id": "workday:mcgill:mcgill_careers",
    "company": "McGill University",
    "ats": "workday",
-   "ok": true,
-   "jobs": 1,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "lever:mcgovern",
@@ -4143,7 +4367,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "ashby:mercor",
@@ -4167,7 +4391,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "lever:merlinlabs",
@@ -4191,7 +4415,7 @@
    "ats": "own site",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "lever:metr",
@@ -4213,9 +4437,9 @@
    "id": "workday:micron:External",
    "company": "Micron",
    "ats": "workday",
-   "ok": true,
-   "jobs": 47,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "bigtech:microsoft",
@@ -4223,15 +4447,23 @@
    "ats": "own site",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "workday:tti:Milwaukee",
    "company": "Milwaukee Tool",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "jobs": 0,
-   "failStreak": 0
+   "failStreak": 1
+  },
+  {
+   "id": "rippling:mindfulhealthsolutions",
+   "company": "Mindfulhealthsolutions",
+   "ats": "rippling",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:mineralystherapeutics",
@@ -4239,7 +4471,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "lever:minesense",
@@ -4285,9 +4517,9 @@
    "id": "greenhouse:mochihealth",
    "company": "Mochihealth",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 9,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:modal",
@@ -4341,9 +4573,9 @@
    "id": "workday:montage:Montage_International",
    "company": "Montage International",
    "ats": "workday",
-   "ok": true,
-   "jobs": 53,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "workable:montera",
@@ -4351,7 +4583,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:monzo",
@@ -4359,7 +4591,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "greenhouse:mosaicservicepartners",
@@ -4370,12 +4602,20 @@
    "failStreak": 0
   },
   {
+   "id": "ashby:move concierge",
+   "company": "Move Concierge",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 9,
+   "failStreak": 0
+  },
+  {
    "id": "workable:move-talent",
    "company": "Move Talent",
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "ashby:move%20concierge",
@@ -4399,7 +4639,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:multiverse",
@@ -4431,7 +4671,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:nakedfarmer",
@@ -4439,7 +4679,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:nakisa",
@@ -4447,7 +4687,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:nametag",
@@ -4471,7 +4711,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "ashby:nectar-social",
@@ -4479,7 +4719,7 @@
    "ats": "ashby",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "lever:neednova",
@@ -4487,7 +4727,7 @@
    "ats": "lever",
    "ok": false,
    "jobs": 0,
-   "failStreak": 327
+   "failStreak": 328
   },
   {
    "id": "ashby:neko-health",
@@ -4549,9 +4789,9 @@
    "id": "greenhouse:newsbreak",
    "company": "Newsbreak",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 33,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:nextdoor",
@@ -4565,9 +4805,9 @@
    "id": "workday:nidec:Nidec",
    "company": "Nidec",
    "ats": "workday",
-   "ok": true,
-   "jobs": 4,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "lever:nitra",
@@ -4615,7 +4855,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "ashby:notion",
@@ -4645,9 +4885,9 @@
    "id": "greenhouse:numa",
    "company": "Numa",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 4,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:numeral",
@@ -4666,12 +4906,20 @@
    "failStreak": 0
   },
   {
+   "id": "greenhouse:nutrafol",
+   "company": "Nutrafol",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "workday:nvent:nVent",
    "company": "Nvent",
    "ats": "workday",
-   "ok": true,
-   "jobs": 46,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "workday:nvidia:NVIDIAExternalCareerSite",
@@ -4679,7 +4927,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 2
+   "failStreak": 3
   },
   {
    "id": "greenhouse:octanelending",
@@ -4703,7 +4951,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "lever:odaseva",
@@ -4730,12 +4978,20 @@
    "failStreak": 0
   },
   {
+   "id": "greenhouse:omadahealth",
+   "company": "Omadahealth",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "workable:omass-therapeutics",
    "company": "OMass Therapeutics",
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "ashby:omnea",
@@ -4783,7 +5039,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "greenhouse:openfx",
@@ -4858,6 +5114,14 @@
    "failStreak": 0
   },
   {
+   "id": "workday:outrigger:OutriggerEnterprisesGroup",
+   "company": "Outrigger",
+   "ats": "workday",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "ashby:outset",
    "company": "Outset",
    "ats": "ashby",
@@ -4911,7 +5175,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:parachutehome",
@@ -4935,7 +5199,15 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
+  },
+  {
+   "id": "greenhouse:parsleyhealth",
+   "company": "Parsleyhealth",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:pathrobotics",
@@ -4951,7 +5223,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "ashby:patlytics",
@@ -4965,9 +5237,9 @@
    "id": "workday:paypal:jobs",
    "company": "PayPal",
    "ats": "workday",
-   "ok": true,
-   "jobs": 17,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:payscale",
@@ -4975,6 +5247,14 @@
    "ats": "ashby",
    "ok": true,
    "jobs": 10,
+   "failStreak": 0
+  },
+  {
+   "id": "ashby:pearlhealth",
+   "company": "Pearlhealth",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 7,
    "failStreak": 0
   },
   {
@@ -5045,9 +5325,9 @@
    "id": "workday:pernodricard:pernod-ricard",
    "company": "Pernod Ricard",
    "ats": "workday",
-   "ok": true,
-   "jobs": 21,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:perplexity",
@@ -5061,9 +5341,9 @@
    "id": "greenhouse:perryellisinternational",
    "company": "Perryellisinternational",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 28,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:perryweather",
@@ -5117,9 +5397,9 @@
    "id": "greenhouse:picsart",
    "company": "PicsArt",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "jobs": 0,
-   "failStreak": 0
+   "failStreak": 1
   },
   {
    "id": "lever:pigment",
@@ -5135,7 +5415,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:pinecone",
@@ -5157,9 +5437,9 @@
    "id": "greenhouse:pirateship",
    "company": "Pirateship",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 2,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "lever:pivotenergy",
@@ -5175,7 +5455,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "workday:pladis:pladis_Careers",
@@ -5183,7 +5463,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "ashby:plaid",
@@ -5194,12 +5474,20 @@
    "failStreak": 0
   },
   {
+   "id": "ashby:plasmidsaurus",
+   "company": "Plasmidsaurus",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 25,
+   "failStreak": 0
+  },
+  {
    "id": "greenhouse:platacard",
    "company": "Plata Card",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 140,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "workable:plateful",
@@ -5207,7 +5495,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:plume",
@@ -5215,7 +5503,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "ashby:polymarket",
@@ -5271,7 +5559,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "smartrecruiters:ProcoreTechnologies",
@@ -5317,9 +5605,9 @@
    "id": "workday:pru:Careers",
    "company": "Prudential",
    "ats": "workday",
-   "ok": false,
-   "jobs": 0,
-   "failStreak": 40
+   "ok": true,
+   "jobs": 40,
+   "failStreak": 0
   },
   {
    "id": "greenhouse:psiquantum",
@@ -5367,7 +5655,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "recruitee:qualifyzegmbh",
@@ -5383,7 +5671,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:qualitate",
@@ -5415,7 +5703,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "lever:quantummetric",
@@ -5463,7 +5751,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 17
+   "failStreak": 18
   },
   {
    "id": "greenhouse:radixark",
@@ -5471,7 +5759,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 74
+   "failStreak": 75
   },
   {
    "id": "ashby:radixark",
@@ -5511,7 +5799,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:rangeviewinc",
@@ -5519,7 +5807,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "workable:raydar",
@@ -5527,7 +5815,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "smartrecruiters:reactiondynamics",
@@ -5573,9 +5861,9 @@
    "id": "workday:reitmr:Sonesta",
    "company": "Reitmr",
    "ats": "workday",
-   "ok": true,
-   "jobs": 1,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:relaygraduateschoolofeducation",
@@ -5583,7 +5871,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:remote",
@@ -5607,7 +5895,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "ashby:render",
@@ -5615,6 +5903,14 @@
    "ats": "ashby",
    "ok": true,
    "jobs": 48,
+   "failStreak": 0
+  },
+  {
+   "id": "ashby:repeatbuilders",
+   "company": "Repeatbuilders",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 5,
    "failStreak": 0
   },
   {
@@ -5647,7 +5943,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:retool",
@@ -5655,7 +5951,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 157
+   "failStreak": 158
   },
   {
    "id": "ashby:rev",
@@ -5719,7 +6015,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "lever:rise",
@@ -5735,7 +6031,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:robco",
@@ -5759,7 +6055,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "ashby:rogo",
@@ -5783,7 +6079,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 307
+   "failStreak": 308
   },
   {
    "id": "greenhouse:rondoenergy",
@@ -5807,7 +6103,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "workday:rtddenver:Careers",
@@ -5815,7 +6111,15 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 11
+   "failStreak": 12
+  },
+  {
+   "id": "ashby:runpod",
+   "company": "Runpod",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 15,
+   "failStreak": 0
   },
   {
    "id": "ashby:runway",
@@ -5861,9 +6165,9 @@
    "id": "workday:sec:Samsung_Careers",
    "company": "Samsung",
    "ats": "workday",
-   "ok": true,
-   "jobs": 2,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:sanity",
@@ -5901,9 +6205,9 @@
    "id": "greenhouse:scoutmotors",
    "company": "Scoutmotors",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 172,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:scribe",
@@ -5927,7 +6231,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 124
+   "failStreak": 125
   },
   {
    "id": "ashby:searchable",
@@ -5989,9 +6293,9 @@
    "id": "greenhouse:serhant",
    "company": "Serhant",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 23,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:serval",
@@ -6039,7 +6343,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 148
+   "failStreak": 149
+  },
+  {
+   "id": "greenhouse:sharkninjaoperatingllc",
+   "company": "Sharkninjaoperatingllc",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "lever:shieldai",
@@ -6063,7 +6375,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "ashby:sierra",
@@ -6111,7 +6423,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 1
+   "failStreak": 2
   },
   {
    "id": "greenhouse:skylighthq",
@@ -6119,7 +6431,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:skyryse",
@@ -6159,7 +6471,15 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
+  },
+  {
+   "id": "workday:smiinc:smicareers",
+   "company": "smiinc",
+   "ats": "workday",
+   "ok": true,
+   "jobs": 1,
+   "failStreak": 0
   },
   {
    "id": "recruitee:snapsoft",
@@ -6231,7 +6551,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:sonobello",
@@ -6248,6 +6568,14 @@
    "ok": true,
    "jobs": 94,
    "failStreak": 0
+  },
+  {
+   "id": "workday:seh:SoutheastHealth",
+   "company": "Southeast Health",
+   "ats": "workday",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:spacex",
@@ -6279,7 +6607,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "greenhouse:spektr",
@@ -6287,7 +6615,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:splice",
@@ -6314,6 +6642,14 @@
    "failStreak": 0
   },
   {
+   "id": "greenhouse:squad",
+   "company": "Squad",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "greenhouse:squarespace",
    "company": "Squarespace",
    "ats": "greenhouse",
@@ -6325,9 +6661,9 @@
    "id": "greenhouse:stabilityai",
    "company": "Stability AI",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 5,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:stacks",
@@ -6365,9 +6701,9 @@
    "id": "greenhouse:stratolaunch",
    "company": "Stratolaunch",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 86,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:stripe",
@@ -6391,7 +6727,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "ashby:substack",
@@ -6402,7 +6738,7 @@
    "failStreak": 0
   },
   {
-   "id": "ashby:Suite-Studios",
+   "id": "ashby:suite-studios",
    "company": "Suite Studios",
    "ats": "ashby",
    "ok": true,
@@ -6410,7 +6746,7 @@
    "failStreak": 0
   },
   {
-   "id": "ashby:suite-studios",
+   "id": "ashby:Suite-Studios",
    "company": "Suite Studios",
    "ats": "ashby",
    "ok": true,
@@ -6426,12 +6762,20 @@
    "failStreak": 0
   },
   {
+   "id": "workday:summitbhc:Summit_BHC",
+   "company": "Summit BHC",
+   "ats": "workday",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
    "id": "workday:sunlife:Experienced-Jobs",
    "company": "Sun Life",
    "ats": "workday",
-   "ok": true,
-   "jobs": 13,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:suno",
@@ -6463,7 +6807,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:sweetgreen",
@@ -6471,15 +6815,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 4
+   "failStreak": 5
   },
   {
    "id": "workday:synchronyfinancial:careers",
    "company": "Synchronyfinancial",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "jobs": 0,
-   "failStreak": 0
+   "failStreak": 1
   },
   {
    "id": "recruitee:synera",
@@ -6549,17 +6893,17 @@
    "id": "workday:target:targetcareers",
    "company": "Target",
    "ats": "workday",
-   "ok": true,
-   "jobs": 24,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "workday:taskus:Careers",
    "company": "TaskUs",
    "ats": "workday",
-   "ok": true,
-   "jobs": 6,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:teamworks",
@@ -6623,7 +6967,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:terminal",
@@ -6687,7 +7031,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:thenuclearcompany",
@@ -6695,7 +7039,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "lever:thetrevorproject",
@@ -6711,7 +7055,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:thefarmersdog",
@@ -6719,15 +7063,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:theorchard",
    "company": "Theorchard",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 19,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:thinkific",
@@ -6815,7 +7159,23 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
+  },
+  {
+   "id": "workday:toryburch:toryburchcareers",
+   "company": "Tory Burch",
+   "ats": "workday",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
+  },
+  {
+   "id": "greenhouse:tpgcareers",
+   "company": "Tpgcareers",
+   "ats": "greenhouse",
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "recruitee:trafilea",
@@ -6871,7 +7231,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 245
+   "failStreak": 246
   },
   {
    "id": "greenhouse:trueanomalyinc",
@@ -6903,7 +7263,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 245
+   "failStreak": 246
   },
   {
    "id": "ashby:turn-river",
@@ -6959,15 +7319,15 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 15
+   "failStreak": 16
   },
   {
    "id": "workday:usbank:US_Bank_Careers",
    "company": "U.S. Bank",
    "ats": "workday",
-   "ok": true,
-   "jobs": 2,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "smartrecruiters:uber",
@@ -6999,7 +7359,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:umaeducationinc",
@@ -7047,7 +7407,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "smartrecruiters:universalmusicgroup",
@@ -7061,9 +7421,9 @@
    "id": "workday:uobgroup:UOBExternal",
    "company": "UOB",
    "ats": "workday",
-   "ok": true,
-   "jobs": 44,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:usenourish",
@@ -7071,7 +7431,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "lever:utilityglobal",
@@ -7085,9 +7445,9 @@
    "id": "greenhouse:valaratomics",
    "company": "Valar Atomics",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 150,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:valon",
@@ -7127,7 +7487,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 17
+   "failStreak": 18
   },
   {
    "id": "greenhouse:vannahealth",
@@ -7135,7 +7495,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 243
+   "failStreak": 244
   },
   {
    "id": "greenhouse:vannevarlabs",
@@ -7165,9 +7525,9 @@
    "id": "workday:vantagedc:Vantage",
    "company": "Vantage",
    "ats": "workday",
-   "ok": true,
-   "jobs": 8,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:vapi",
@@ -7183,7 +7543,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "greenhouse:vay",
@@ -7205,9 +7565,9 @@
    "id": "greenhouse:veir",
    "company": "VEIR",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 6,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:velir",
@@ -7234,6 +7594,14 @@
    "failStreak": 0
   },
   {
+   "id": "ashby:verisoul",
+   "company": "Verisoul",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 6,
+   "failStreak": 0
+  },
+  {
    "id": "greenhouse:verkada",
    "company": "Verkada",
    "ats": "greenhouse",
@@ -7255,7 +7623,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "lever:versapay",
@@ -7295,7 +7663,15 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
+  },
+  {
+   "id": "workday:viatris:External",
+   "company": "Viatris",
+   "ats": "workday",
+   "ok": true,
+   "jobs": 10,
+   "failStreak": 0
   },
   {
    "id": "greenhouse:videoamp",
@@ -7319,7 +7695,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 2
+   "failStreak": 3
   },
   {
    "id": "greenhouse:visier",
@@ -7327,7 +7703,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 163
+   "failStreak": 164
   },
   {
    "id": "greenhouse:visiersolutionsinc",
@@ -7335,7 +7711,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 382
+   "failStreak": 383
   },
   {
    "id": "lever:visioninvest",
@@ -7407,7 +7783,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "rippling:vulcanforms",
@@ -7415,7 +7791,7 @@
    "ats": "rippling",
    "ok": false,
    "jobs": 0,
-   "failStreak": 42
+   "failStreak": 43
   },
   {
    "id": "greenhouse:wakam",
@@ -7423,7 +7799,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "workday:walmart:WalmartExternal",
@@ -7431,7 +7807,7 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 412
+   "failStreak": 413
   },
   {
    "id": "workday:walmart:Non-WorkdayInternal",
@@ -7439,15 +7815,15 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 19
+   "failStreak": 20
   },
   {
    "id": "workday:warnerbros:global",
    "company": "Warner Bros Discovery",
    "ats": "workday",
-   "ok": true,
-   "jobs": 22,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "greenhouse:waymark",
@@ -7495,7 +7871,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:wellist",
@@ -7509,9 +7885,9 @@
    "id": "workday:wf:WellsFargoJobs",
    "company": "Wells Fargo",
    "ats": "workday",
-   "ok": true,
-   "jobs": 8,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "smartrecruiters:westerndigital",
@@ -7575,7 +7951,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 5
+   "failStreak": 6
   },
   {
    "id": "ashby:wispr-flow",
@@ -7586,20 +7962,36 @@
    "failStreak": 0
   },
   {
+   "id": "ashby:wordsmith",
+   "company": "Wordsmith",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 30,
+   "failStreak": 0
+  },
+  {
    "id": "workday:workday:Workday",
    "company": "Workday",
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
+  },
+  {
+   "id": "workday:workiva:careers",
+   "company": "Workiva",
+   "ats": "workday",
+   "ok": true,
+   "jobs": 10,
+   "failStreak": 0
   },
   {
    "id": "greenhouse:wpp",
    "company": "Wpp",
    "ats": "greenhouse",
-   "ok": true,
-   "jobs": 192,
-   "failStreak": 0
+   "ok": false,
+   "jobs": 0,
+   "failStreak": 1
   },
   {
    "id": "ashby:writer",
@@ -7615,15 +8007,15 @@
    "ats": "workday",
    "ok": false,
    "jobs": 0,
-   "failStreak": 11
+   "failStreak": 12
   },
   {
    "id": "workday:wwecorp:wwecorp",
    "company": "Wwecorp",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "jobs": 0,
-   "failStreak": 0
+   "failStreak": 1
   },
   {
    "id": "ashby:xero",
@@ -7639,7 +8031,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 212
+   "failStreak": 213
   },
   {
    "id": "greenhouse:yipitdata",
@@ -7674,6 +8066,14 @@
    "failStreak": 0
   },
   {
+   "id": "ashby:zetta2",
+   "company": "Zetta2",
+   "ats": "ashby",
+   "ok": true,
+   "jobs": 5,
+   "failStreak": 0
+  },
+  {
    "id": "lever:zilliz",
    "company": "Zilliz",
    "ats": "lever",
@@ -7695,7 +8095,7 @@
    "ats": "workable",
    "ok": false,
    "jobs": 0,
-   "failStreak": 6
+   "failStreak": 7
   },
   {
    "id": "greenhouse:ziprecruiter",
@@ -7703,7 +8103,7 @@
    "ats": "greenhouse",
    "ok": false,
    "jobs": 0,
-   "failStreak": 3
+   "failStreak": 4
   },
   {
    "id": "greenhouse:zoominfo",
@@ -7731,11 +8131,56 @@
   }
  ],
  "waitingForFeed": [
-  "nectar-social",
-  "searchcareers-omniemployment",
-  "careers-granicus",
   "INFINITE",
-  "Infinite"
+  "Infinite",
+  "Voltify",
+  "Eligo Bioscience",
+  "WorkMotion",
+  "TeleClinic",
+  "75F",
+  "Comprehensive Pharmacy Services",
+  "Genstone",
+  "Rapid7",
+  "Uniswap Labs",
+  "Hearst Media Services",
+  "AXIS Insurance",
+  "Shift4",
+  "Academia.edu",
+  "HqO",
+  "Taiho Oncology",
+  "The Scripps Research Institute",
+  "Southern Hobby Supply",
+  "Back on My Feet",
+  "Boys & Girls Clubs of America",
+  "WeLoveNoCode",
+  "Ripcord",
+  "Valon Mortgage",
+  "Remington Hospitality",
+  "Ameriprise Financial",
+  "TopDog Law",
+  "Bitly",
+  "eProductivity Software",
+  "HireRight",
+  "Pax Christi Academies",
+  "Graphic Packaging",
+  "Keller Williams Realty",
+  "Lumos Labs",
+  "Syndio Solutions",
+  "EvenUp",
+  "Cboe",
+  "Torani",
+  "Sephora",
+  "Frasier",
+  "Hire Velocity",
+  "RFK Community Alliance",
+  "Comtech Telecommunications",
+  "Levi Strauss & Co.",
+  "Voi",
+  "PayNearMe",
+  "Evidence Action",
+  "Reach University",
+  "infinite",
+  "knownwell"
  ],
  "gaveUp": [
   "Slate Auto",
@@ -8511,6 +8956,9 @@
   "Amagi Media Labs",
   "Portillo's",
   "MPS Limited",
-  "Stowers Group of Companies"
+  "Stowers Group of Companies",
+  "nectar-social",
+  "searchcareers-omniemployment",
+  "careers-granicus"
  ]
 }
