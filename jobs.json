@@ -107,7 +107,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "aba406458f",
@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-27"
@@ -294,7 +294,7 @@
    "lastLive": "2026-10-25",
    "feed": "workday:synchronyfinancial:careers",
    "inFeed": "2026-10-25",
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "a603a39037",
@@ -402,7 +402,7 @@
    "lastLive": "2026-12-03",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-03",
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "38b9f2c497",
@@ -650,7 +650,7 @@
    "feed": "workday:reitmr:Sonesta",
    "inFeed": "2026-10-26",
    "compMax": 290000,
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "a863d6b8a3",
@@ -1221,13 +1221,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-27",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1272,7 +1272,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-27",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "7654f99564",
@@ -3713,12 +3713,12 @@
    "added": "2026-10-13",
    "status": "unverifiable",
    "lastChecked": "2026-12-27",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:fmr:FidelityCareers",
    "inFeed": "2026-10-26",
    "pageTitle": "Director Executive Talent Management",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "failStreak": 1,
    "lastLive": "2026-10-26",
    "pageLocation": "Two Destiny Way, Westlake TX, United States of America",
@@ -3963,7 +3963,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-04",
    "pageLocation": "Stamford Hub, United States of America",
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "1ced805f29",
@@ -6088,7 +6088,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-27",
-   "closedStreak": 310
+   "closedStreak": 311
   },
   {
    "id": "681b5a5acb",
@@ -9111,7 +9111,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-27",
-   "closedStreak": 243
+   "closedStreak": 244
   },
   {
    "id": "bad760ffba",
@@ -9783,15 +9783,16 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-27",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
-   "pageLocation": "US - CA - Foster City, United States of America"
+   "pageLocation": "US - CA - Foster City, United States of America",
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "91ec92b6dd",
@@ -13495,13 +13496,13 @@
    "added": "2026-12-11",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-27",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13904,16 +13905,16 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Santa-Monica/Executive-Director--Human-Resources---Kite_R0057167-3",
    "comp": "",
    "added": "2026-12-16",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-27",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
-   "failStreak": 4,
-   "lastLive": "2026-12-25",
+   "failStreak": 0,
+   "lastLive": "2026-12-27",
    "pageLocation": "US - CA - Santa Monica, United States of America"
   },
   {
@@ -13977,7 +13978,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-17",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "3e3fe254b5",
@@ -14063,13 +14064,13 @@
    "added": "2026-12-18",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-26",
    "pageTitle": "HR Compensation Advisor - VP",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America"
   },
@@ -15512,7 +15513,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:pernodricard:pernod-ricard",
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "daa5f7b8ab",
@@ -15528,7 +15529,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:mcgill:mcgill_careers",
-   "notInFeed": "2026-12-25"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "c7ec8c44c3",
@@ -15541,11 +15542,11 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "compMax": 230000,
    "pageTitle": "Senior Director, Talent Management &amp; People Analytics",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "New York NY USA, United States of America",
    "feed": "workday:breakthru:BBG-US",
@@ -16117,14 +16118,14 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:blackstone:Blackstone_Careers",
    "inFeed": "2026-12-26",
    "closedStreak": 0,
    "compMax": 200000,
    "pageTitle": "Human Resources - U.S. Talent Sourcing Lead, VP",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "Miami, United States of America"
   },
@@ -16139,11 +16140,11 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-27",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:montage:Montage_International",
    "inFeed": "2026-12-26",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "pageTitle": "Corporate Director, Executive Talent Acquisition",
    "failStreak": 4,
    "lastLive": "2026-12-25",
@@ -16160,11 +16161,11 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-27",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:montage:Montage_International",
    "inFeed": "2026-12-26",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "pageTitle": "Director of People - EC",
    "failStreak": 4,
    "lastLive": "2026-12-25",
@@ -16533,13 +16534,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:laalliance:Alliance_Careers",
    "inFeed": "2026-12-25",
-   "closedStreak": 0,
+   "closedStreak": 1,
    "pageTitle": "Chief People Officer",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-27",
    "pageLocation": "Alliance Home Office, United States of America"
   },
@@ -16623,10 +16624,10 @@
    "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:mcgill:mcgill_careers",
-   "inFeed": "2026-12-25",
+   "inFeed": "2026-12-27",
    "closedStreak": 0,
    "pageTitle": "McGill University - Appointment of Vice-President (People &amp; Culture) (apply using link within text)",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-27",
    "pageLocation": "James Admin. Bldg., Canada"
   },
@@ -16948,7 +16949,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-27",
-   "reason": "HTTP 500",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -16962,7 +16963,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-27",
-   "reason": "HTTP 500",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -16979,7 +16980,7 @@
    "reason": "kept: last check failed (HTTP 403); last confirmed 2026-12-26",
    "closedStreak": 0,
    "pageTitle": "HRBP Director, GTM Sales",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-26",
    "pageLocation": "Austin, Texas, United States of America"
   },
@@ -17284,13 +17285,13 @@
    "added": "2026-12-23",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:wsecu:WSECU",
    "inFeed": "2026-12-27",
    "closedStreak": 0,
    "pageTitle": "Director, Talent Development",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "Olympia, Washington, United States of America",
    "notInFeed": "2026-12-27"
@@ -17514,10 +17515,10 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-27",
-   "reason": "HTTP 429",
+   "reason": "page had almost no text (blocked or not rendered)",
    "source": "feed",
    "feed": "workday:pernodricard:pernod-ricard",
-   "inFeed": "2026-12-26",
+   "inFeed": "2026-12-27",
    "closedStreak": 0,
    "pageTitle": "Director, Talent Acquisition Strategy",
    "failStreak": 4,
@@ -18262,11 +18263,11 @@
    "added": "2026-12-24",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "closedStreak": 0,
    "compMax": 250000,
    "pageTitle": "Senior Vice President - Lateral Recruiting Lead",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "New York, United States of America",
    "feed": "workday:pjtpartners:Careers",
@@ -18300,7 +18301,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:pernodricard:pernod-ricard",
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "98f111ba32",
@@ -18666,13 +18667,13 @@
    "added": "2026-12-24",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:hp:ExternalCareerSite",
    "inFeed": "2026-12-26",
    "closedStreak": 0,
    "pageTitle": "Vice President, People Organization (Enterprise Operations)",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "TEX01 - Houston, Texas (TEX01), United States of America"
   },
@@ -19297,16 +19298,16 @@
    "url": "https://cni.wd503.myworkdayjobs.com/en-US/CNI/job/Vice-President-of-Human-Resources_R9758",
    "comp": "$150k to $235k",
    "added": "2026-12-25",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "feed": "workday:cni:CNI",
    "inFeed": "2026-12-27",
    "compMax": 235000,
    "pageTitle": "Vice President of Human Resources",
    "closedStreak": 0,
-   "failStreak": 4,
-   "lastLive": "2026-12-25",
+   "failStreak": 0,
+   "lastLive": "2026-12-27",
    "pageLocation": "Remote, United States of America"
   },
   {
@@ -19366,7 +19367,7 @@
    "added": "2026-12-25",
    "status": "unverifiable",
    "lastChecked": "2026-12-27",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -19429,7 +19430,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:pernodricard:pernod-ricard",
-   "notInFeed": "2026-12-26"
+   "notInFeed": "2026-12-27"
   },
   {
    "id": "1b27853829",
@@ -19455,13 +19456,13 @@
    "url": "https://ech.wd5.myworkdayjobs.com/en-US/ech/job/Senior-Director--Integrated-Talent-and-People-Strategy---FT---Days---Human-Resources---MV_R00016902",
    "comp": "$108.94 - $163.42 USD Hour",
    "added": "2026-12-25",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "HTTP 429",
+   "reason": "opened normally with an Apply control",
    "pageTitle": "Senior Director, Integrated Talent and People Strategy - FT - Days - Human Resources @ MV",
    "closedStreak": 0,
-   "failStreak": 4,
-   "lastLive": "2026-12-25",
+   "failStreak": 0,
+   "lastLive": "2026-12-27",
    "pageLocation": "Mountain View, CA, United States of America"
   },
   {
@@ -19672,13 +19673,13 @@
    "added": "2026-12-25",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:galderma:External",
    "inFeed": "2026-12-26",
    "closedStreak": 0,
    "pageTitle": "Head of HR EMEA",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "Frankfurt, Germany"
   },
@@ -19693,14 +19694,14 @@
    "added": "2026-12-25",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:cityblockhealth:CityblockExternalCareerSite",
    "inFeed": "2026-12-25",
    "compMax": 175000,
    "pageTitle": "Director, People Strategy &amp; Optimization",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "USA, United States of America"
   },
@@ -19715,14 +19716,14 @@
    "added": "2026-12-25",
    "status": "live",
    "lastChecked": "2026-12-27",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-27",
    "source": "feed",
    "feed": "workday:cityblockhealth:CityblockExternalCareerSite",
    "inFeed": "2026-12-25",
    "compMax": 175000,
    "pageTitle": "Principal, Workforce Innovation &amp; People AI",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-27",
    "pageLocation": "USA, United States of America"
   },
@@ -19818,7 +19819,7 @@
    "closedStreak": 0,
    "compMax": 236000,
    "pageTitle": "Director, Global HR M&amp;A",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-27",
    "pageLocation": "United States Remote Office, United States of America",
    "notInFeed": "2026-12-26"
@@ -19866,8 +19867,8 @@
    "added": "2026-12-27",
    "status": "unverifiable",
    "lastChecked": "2026-12-27",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "HTTP 429",
+   "closedStreak": 0
   },
   {
    "id": "20cd39f9c9",
@@ -19880,7 +19881,7 @@
    "added": "2026-12-27",
    "status": "unverifiable",
    "lastChecked": "2026-12-27",
-   "reason": "HTTP 500",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -19970,7 +19971,7 @@
    "source": "feed",
    "feed": "lever:revi",
    "inFeed": "2026-12-27",
-   "closedStreak": 2
+   "closedStreak": 3
   },
   {
    "id": "60ca9a2b3b",
@@ -20037,10 +20038,10 @@
    "url": "https://apply.workable.com/curewiki-1/jobs/view/C5F76A6ED6.md",
    "comp": "",
    "added": "2026-12-27",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-27",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "0666c65146",
@@ -20051,9 +20052,10 @@
    "url": "https://apply.workable.com/move-talent/jobs/view/B76635BF90.md",
    "comp": "",
    "added": "2026-12-27",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-27",
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   }
  ]
 }
