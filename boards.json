@@ -415,7 +415,9 @@
   "westernunion",
   "vega",
   "fastly",
-  "furiosaai"
+  "furiosaai",
+  "heliosx",
+  "scaleops"
  ],
  "lever": [
   "zoox",
@@ -496,7 +498,8 @@
   "knownwell",
   "cohere",
   "neednova",
-  "gametime"
+  "gametime",
+  "egen"
  ],
  "ashby": [
   "pylon-labs",
@@ -825,7 +828,9 @@
   "scan-com",
   "hackerone",
   "beaconsoftware",
-  "arch.co"
+  "arch.co",
+  "august",
+  "adonis"
  ],
  "workday": [
   {
@@ -1499,11 +1504,45 @@
    "wd": "wd5",
    "site": "EXT",
    "company": "Meredith"
+  },
+  {
+   "tenant": "snc",
+   "wd": "wd1",
+   "site": "SNC_External_Career_Site",
+   "company": "SNC"
+  },
+  {
+   "tenant": "broadviewfcu",
+   "wd": "wd1",
+   "site": "Broadviewconfidential",
+   "company": "Broadview Federal Credit Union"
+  },
+  {
+   "tenant": "obama",
+   "wd": "wd5",
+   "site": "Careers",
+   "company": "Obama Foundation"
+  },
+  {
+   "tenant": "audubon",
+   "wd": "wd5",
+   "site": "Audubon",
+   "company": "Audubon"
   }
  ],
  "candidates": [
   "careers-structurepoint",
-  "careers2-vistaequitypartners"
+  "careers2-vistaequitypartners",
+  "Fussy",
+  "Quorso",
+  "FlightStory",
+  "IMPaCT Care",
+  "Seedtag",
+  "Nutrien",
+  "Federal Reserve Bank of Boston",
+  "ArcherReview",
+  "Dapper Labs",
+  "jobsmatter"
  ],
  "tried": {
   "UniUni": 1,
@@ -3405,7 +3444,10 @@
   "atlas-data-storage",
   "mindfulhealthsolutions",
   "good-roots-hiring-fy-2025",
-  "dynamic-slr"
+  "dynamic-slr",
+  "openai-foundation",
+  "bay-fc-jobs",
+  "builders-vision"
  ],
  "smartrecruiters": [
   "glean",
@@ -3445,7 +3487,13 @@
   "seek",
   "syscogb",
   "ValtechNorthAmerica",
-  "Netcompany1"
+  "Netcompany1",
+  "Bertelsmann-Jobs",
+  "HarvardUniversity",
+  "AdtalemGlobalEducation",
+  "GoodwillOlympicsRainierRegion",
+  "GearBoothLLC",
+  "Verisk"
  ],
  "recruitee": [
   "riderlevettbucknall",
@@ -3463,7 +3511,9 @@
   "brain",
   "synera",
   "qualifyzegmbh",
-  "bbc"
+  "bbc",
+  "accelecom",
+  "newsenselab"
  ],
  "misses": {
   "greenhouse:figma": 0,
@@ -5030,7 +5080,8 @@
   "careers-accoy",
   "careers-americas",
   "careers-concoracredit",
-  "careers-bancorpbank"
+  "careers-bancorpbank",
+  "careers-mlssoccer"
  ],
  "oracle": [
   {
