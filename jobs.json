@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-31",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-31"
@@ -392,9 +392,9 @@
    "url": "https://nvent.wd5.myworkdayjobs.com/nVent/job/St-Louis-Park-MN-US/Vice-President--Human-Resources_R21295",
    "comp": "",
    "added": "2026-10-07",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "pageLocation": "St Louis Park, MN, US, United States of America",
    "pageTitle": "Vice President, Human Resources",
    "closedStreak": 0,
@@ -402,7 +402,7 @@
    "lastLive": "2026-12-03",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-03",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "38b9f2c497",
@@ -1222,13 +1222,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-31",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-31",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1273,7 +1273,7 @@
    "failStreak": 0,
    "lastLive": "2026-11-27",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "7654f99564",
@@ -3734,9 +3734,9 @@
    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Talent---Performance-Strategy-Principal---Hybrid_26012575",
    "comp": "",
    "added": "2026-10-13",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:cigna:cignacareers",
    "inFeed": "2026-11-25",
@@ -3745,7 +3745,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-25",
    "pageLocation": "CT, Bloomfield, 900 Cottage Grove Rd Wilde Bldg, United States of America",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "bd6e3d254b",
@@ -5064,7 +5064,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-27",
    "pageLocation": "USA-SAN JOSE, United States of America",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "6f188bf006",
@@ -6090,7 +6090,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-31",
-   "closedStreak": 332
+   "closedStreak": 333
   },
   {
    "id": "681b5a5acb",
@@ -6918,7 +6918,7 @@
    "failStreak": 1,
    "lastLive": "2026-11-12",
    "pageLocation": "144039-NC-550 S Tryon, United States of America",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "c5ec59b861",
@@ -9114,7 +9114,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-31",
-   "closedStreak": 265
+   "closedStreak": 266
   },
   {
    "id": "bad760ffba",
@@ -11632,10 +11632,10 @@
    "url": "https://disney.wd5.myworkdayjobs.com/en-US/disneycareer/job/VP--Transformation-Management-Office_10154698",
    "comp": "",
    "added": "2026-11-25",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "page says: page you are looking for doesn't exist",
+   "closedStreak": 2
   },
   {
    "id": "c4c7176df0",
@@ -13901,18 +13901,17 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Santa-Monica/Executive-Director--Human-Resources---Kite_R0057167-3",
    "comp": "",
    "added": "2026-12-16",
-   "status": "closed",
+   "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "no longer in the employer's job feed",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
-   "inFeed": "2026-12-30",
+   "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
    "failStreak": 1,
    "lastLive": "2026-12-30",
-   "pageLocation": "US - CA - Santa Monica, United States of America",
-   "notInFeed": "2026-12-31"
+   "pageLocation": "US - CA - Santa Monica, United States of America"
   },
   {
    "id": "4655fedd2b",
@@ -13930,7 +13929,7 @@
    "feed": "workday:micron:External",
    "inFeed": "2026-12-20",
    "closedStreak": 0,
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "82b82ad255",
@@ -13964,9 +13963,9 @@
    "url": "https://nvent.wd5.myworkdayjobs.com/nVent/job/St-Louis-Park-MN-US/Vice-President--Talent-and-Organizational-Effectiveness_R23995",
    "comp": "",
    "added": "2026-12-16",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:nvent:nVent",
    "inFeed": "2026-12-17",
@@ -13975,7 +13974,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-17",
    "pageLocation": "St Louis Park, MN, US, United States of America",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "3e3fe254b5",
@@ -14059,16 +14058,16 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/HR-Compensation-Advisor---VP_261011829-1",
    "comp": "",
    "added": "2026-12-18",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-30",
    "pageTitle": "HR Compensation Advisor - VP",
-   "closedStreak": 1,
-   "failStreak": 4,
-   "lastLive": "2026-12-30",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-31",
    "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America"
   },
   {
@@ -15347,12 +15346,12 @@
    "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts-Acton---Office/Director--Talent-Practices--Hybrid---Acton--MA-_REQ-2026-18819",
    "comp": "",
    "added": "2026-12-22",
-   "status": "live",
-   "lastChecked": "2026-12-30",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-30",
-   "closedStreak": 0,
+   "status": "unverifiable",
+   "lastChecked": "2026-12-31",
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "closedStreak": 1,
    "pageTitle": "Director, Talent Practices (Hybrid - Acton, MA)",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-30",
    "pageLocation": "US - Massachusetts (Acton - Office), United States of America",
    "feed": "workday:insulet:insuletcareers",
@@ -15399,7 +15398,7 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 500",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -15448,7 +15447,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 1,
    "feed": "workday:highmarkhealth:highmark",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "6e812affff",
@@ -15464,7 +15463,7 @@
    "reason": "page says: page you are looking for doesn't exist",
    "closedStreak": 3,
    "feed": "workday:blackstone:BX_External_Site",
-   "notInFeed": "2026-12-29"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "dbc6421038",
@@ -15480,7 +15479,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 1,
    "feed": "workday:highmarkhealth:highmark",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "2edfcf92bf",
@@ -15561,10 +15560,10 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "compMax": 230000,
    "pageTitle": "Senior Director, Talent Management &amp; People Analytics",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-28",
    "pageLocation": "New York NY USA, United States of America",
@@ -15608,11 +15607,11 @@
    "url": "https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Director-Talent-Solutions_R0485390",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "no longer in the employer's job feed",
    "feed": "workday:tysonfoods:TSN",
-   "notInFeed": "2026-12-22",
+   "notInFeed": "2026-12-31",
    "closedStreak": 1
   },
   {
@@ -16162,10 +16161,10 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "opened normally with an Apply control",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:montage:Montage_International",
-   "inFeed": "2026-12-30",
+   "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Corporate Director, Executive Talent Acquisition",
    "failStreak": 0,
@@ -16181,13 +16180,13 @@
    "url": "https://montage.wd1.myworkdayjobs.com/Montage_International/job/BRB---St-Peter-Barbados/Director-of-People---EC_R45254",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "page says: page you are looking for doesn't exist",
    "source": "feed",
    "feed": "workday:montage:Montage_International",
-   "inFeed": "2026-12-30",
-   "closedStreak": 1,
+   "inFeed": "2026-12-31",
+   "closedStreak": 2,
    "pageTitle": "Director of People - EC",
    "failStreak": 4,
    "lastLive": "2026-12-29",
@@ -16202,13 +16201,13 @@
    "url": "https://montage.wd1.myworkdayjobs.com/Montage_International/job/USA---FL---Tampa/Director-of-People---EC_R45112",
    "comp": "",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "page says: page you are looking for doesn't exist",
    "source": "feed",
    "feed": "workday:montage:Montage_International",
-   "inFeed": "2026-12-30",
-   "closedStreak": 1,
+   "inFeed": "2026-12-31",
+   "closedStreak": 2,
    "pageTitle": "Director, People - EC",
    "failStreak": 4,
    "lastLive": "2026-12-29",
@@ -16228,7 +16227,7 @@
    "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:tysonfoods:TSN",
-   "inFeed": "2026-12-22",
+   "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Team Lead HR Advisory",
    "failStreak": 4,
@@ -16254,7 +16253,8 @@
    "closedStreak": 2,
    "failStreak": 4,
    "lastLive": "2026-12-22",
-   "pageLocation": "Corporate - Springdale, Arkansas, United States of America"
+   "pageLocation": "Corporate - Springdale, Arkansas, United States of America",
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "205a3ad782",
@@ -16392,7 +16392,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:laalliance:Alliance_Careers",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "5928b60314",
@@ -16506,18 +16506,17 @@
    "url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Team-Lead--Talent-Acquisition_R0017721",
    "comp": "",
    "added": "2026-12-22",
-   "status": "closed",
+   "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "no longer in the employer's job feed",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:horizonmedia:CareerOpportunities",
-   "inFeed": "2026-12-30",
+   "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Team Lead, Talent Acquisition",
    "failStreak": 1,
    "lastLive": "2026-12-22",
-   "pageLocation": "New York, New York, United States of America",
-   "notInFeed": "2026-12-31"
+   "pageLocation": "New York, New York, United States of America"
   },
   {
    "id": "6652d4e11b",
@@ -16555,9 +16554,9 @@
    "url": "https://laalliance.wd5.myworkdayjobs.com/Alliance_Careers/job/Alliance-Home-Office/Chief-People-Officer_JR101539",
    "comp": "",
    "added": "2026-12-22",
-   "status": "live",
-   "lastChecked": "2026-12-30",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-30",
+   "status": "closed",
+   "lastChecked": "2026-12-31",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:laalliance:Alliance_Careers",
    "inFeed": "2026-12-30",
@@ -16565,7 +16564,8 @@
    "pageTitle": "Chief People Officer",
    "failStreak": 3,
    "lastLive": "2026-12-30",
-   "pageLocation": "Alliance Home Office, United States of America"
+   "pageLocation": "Alliance Home Office, United States of America",
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "82bf6767ac",
@@ -16576,9 +16576,9 @@
    "url": "https://laalliance.wd5.myworkdayjobs.com/Alliance_Careers/job/Alliance-Home-Office/Director--Strategic-Initiatives---Talent_JR101621",
    "comp": "",
    "added": "2026-12-22",
-   "status": "live",
-   "lastChecked": "2026-12-30",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-30",
+   "status": "closed",
+   "lastChecked": "2026-12-31",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:laalliance:Alliance_Careers",
    "inFeed": "2026-12-30",
@@ -16586,7 +16586,8 @@
    "pageTitle": "Director, Strategic Initiatives - Talent",
    "failStreak": 3,
    "lastLive": "2026-12-30",
-   "pageLocation": "Alliance Home Office, United States of America"
+   "pageLocation": "Alliance Home Office, United States of America",
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "fa396c0d04",
@@ -16643,13 +16644,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:mcgill:mcgill_careers",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "McGill University - Appointment of Vice-President (People &amp; Culture) (apply using link within text)",
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-31",
    "pageLocation": "James Admin. Bldg., Canada"
   },
@@ -16975,7 +16976,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -16989,7 +16990,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -17419,7 +17420,8 @@
    "pageTitle": "People &amp; Culture - Director, Talent Management, Supply Chain",
    "failStreak": 4,
    "lastLive": "2026-12-27",
-   "pageLocation": "North Las Vegas, NV, United States (DC04), United States of America"
+   "pageLocation": "North Las Vegas, NV, United States (DC04), United States of America",
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "f9af2d2357",
@@ -17436,7 +17438,8 @@
    "source": "feed",
    "feed": "workday:aritzia:External",
    "inFeed": "2026-12-31",
-   "closedStreak": 0
+   "closedStreak": 0,
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "5f414ffc37",
@@ -18195,8 +18198,8 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
-   "closedStreak": 0,
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "closedStreak": 1,
    "feed": "workday:tti:Milwaukee",
    "notInFeed": "2026-12-30"
   },
@@ -18273,12 +18276,12 @@
    "url": "https://vantagedc.wd1.myworkdayjobs.com/en-US/Vantage/job/Vice-President--Global-HR-Technology---People-Platforms--Global_R23727",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:vantagedc:Vantage",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "4a88504769",
@@ -18305,13 +18308,13 @@
    "url": "https://pjtpartners.wd1.myworkdayjobs.com/en-US/Careers/job/Senior-Vice-President---Lateral-Recruiting-Lead_R0003376",
    "comp": "$215,000 to $250,000",
    "added": "2026-12-24",
-   "status": "live",
-   "lastChecked": "2026-12-30",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-30",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-31",
+   "reason": "HTTP 429",
    "closedStreak": 0,
    "compMax": 250000,
    "pageTitle": "Senior Vice President - Lateral Recruiting Lead",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-30",
    "pageLocation": "New York, United States of America",
    "feed": "workday:pjtpartners:Careers",
@@ -18363,8 +18366,8 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
-   "closedStreak": 0,
+   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "closedStreak": 1,
    "feed": "workday:biibhr:external",
    "notInFeed": "2026-12-29"
   },
@@ -18465,12 +18468,12 @@
    "url": "https://allegion.wd5.myworkdayjobs.com/en-US/careers/job/Director--Talent-Attraction---Acquisition---Carmel--IN_JR37073",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "page says: page you are looking for doesn't exist",
    "feed": "workday:allegion:careers",
    "notInFeed": "2026-12-30",
-   "closedStreak": 1
+   "closedStreak": 2
   },
   {
    "id": "08c830f8f8",
@@ -18697,14 +18700,14 @@
    "added": "2026-12-24",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
    "source": "feed",
    "feed": "workday:blackstone:BX_External_Site",
-   "inFeed": "2026-12-29",
+   "inFeed": "2026-12-31",
    "closedStreak": 0,
    "compMax": 225000,
    "pageTitle": "Talent Partner, VP",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-31",
    "pageLocation": "New Jersey, United States of America"
   },
@@ -18778,19 +18781,18 @@
    "url": "https://vantagedc.wd1.myworkdayjobs.com/Vantage/job/Denver-Colorado/Director--People---Culture--Global_R24546",
    "comp": "$170,000 - $180,000",
    "added": "2026-12-24",
-   "status": "closed",
-   "lastChecked": "2026-12-30",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-31",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:vantagedc:Vantage",
-   "inFeed": "2026-12-29",
+   "inFeed": "2026-12-31",
    "closedStreak": 0,
    "compMax": 180000,
    "pageTitle": "Director, People &amp; Culture, Global",
    "failStreak": 4,
    "lastLive": "2026-12-29",
-   "pageLocation": "CO11, United States of America",
-   "notInFeed": "2026-12-30"
+   "pageLocation": "CO11, United States of America"
   },
   {
    "id": "c4b1b36156",
@@ -19353,8 +19355,7 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-31",
-   "pageLocation": "Ames, United States of America",
-   "notInFeed": "2026-12-31"
+   "pageLocation": "Ames, United States of America"
   },
   {
    "id": "3160807647",
@@ -19434,7 +19435,7 @@
    "added": "2026-12-25",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -19861,15 +19862,15 @@
    "comp": "",
    "added": "2026-12-26",
    "status": "live",
-   "lastChecked": "2026-12-30",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-30",
+   "lastChecked": "2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:davita:dkc_external",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Director, Talent Acquisition",
-   "failStreak": 3,
-   "lastLive": "2026-12-30",
+   "failStreak": 0,
+   "lastLive": "2026-12-31",
    "pageLocation": "09500 - Florida Remote, United States of America"
   },
   {
@@ -19904,9 +19905,9 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Vice-President--Total-Rewards--Executive-Compensation_R-292621",
    "comp": "$221,000 - $353,000",
    "added": "2026-12-26",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:mastercard:CorporateCareers",
    "inFeed": "2026-12-30",
@@ -19916,7 +19917,7 @@
    "failStreak": 1,
    "lastLive": "2026-12-31",
    "pageLocation": "Purchase, New York, United States of America",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "39ef885d14",
@@ -19960,7 +19961,7 @@
    "added": "2026-12-27",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 500",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -20050,7 +20051,7 @@
    "source": "feed",
    "feed": "lever:revi",
    "inFeed": "2026-12-31",
-   "closedStreak": 24
+   "closedStreak": 25
   },
   {
    "id": "60ca9a2b3b",
@@ -20085,14 +20086,14 @@
    "added": "2026-12-27",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
    "source": "feed",
    "feed": "workday:pjtpartners:Careers",
    "inFeed": "2026-12-30",
    "closedStreak": 0,
    "compMax": 185000,
    "pageTitle": "Vice President - Human Resources (HR Operations, Payroll &amp; Benefits)",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-31",
    "pageLocation": "New York, United States of America",
    "notInFeed": "2026-12-30"
@@ -20393,13 +20394,13 @@
    "added": "2026-12-28",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
    "source": "feed",
    "feed": "workday:uobgroup:UOBExternal",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "VP, Learning &amp; Development",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-31",
    "pageLocation": "Bangkok (City Area), Thailand"
   },
@@ -21021,7 +21022,7 @@
    "added": "2026-12-29",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -21215,17 +21216,18 @@
    "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Executive-Director--Talent-Partner---Corporate-Functions_R1138082-1",
    "comp": "",
    "added": "2026-12-29",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Talent Partner - Corporate Functions",
    "failStreak": 0,
-   "lastLive": "2026-12-30",
-   "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
+   "lastLive": "2026-12-31",
+   "pageLocation": "Hartford-Farmington Ave Rogers, United States of America",
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "fbe51ff82e",
@@ -21485,7 +21487,7 @@
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Head of University and Early Career Talent",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-31",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   },
@@ -21627,28 +21629,6 @@
    "pageLocation": "Canada - Remote"
   },
   {
-   "id": "3cee474867",
-   "kind": "role",
-   "company": "TaskUs",
-   "title": "Director, Talent Acquisition",
-   "location": "PHL - Pasig City - Phoenix, Philippines",
-   "url": "https://taskus.wd1.myworkdayjobs.com/Careers/job/Pasig-NCR-Philippines/Director--Talent-Acquisition_R_2612_17471",
-   "comp": "",
-   "added": "2026-12-30",
-   "status": "live",
-   "lastChecked": "2026-12-31",
-   "reason": "in the employer's job feed today and the page shows the role",
-   "source": "feed",
-   "feed": "workday:taskus:Careers",
-   "inFeed": "2026-12-31",
-   "closedStreak": 0,
-   "notInFeed": "2026-12-31",
-   "pageTitle": "Director, Talent Acquisition",
-   "failStreak": 0,
-   "lastLive": "2026-12-31",
-   "pageLocation": "PHL - Pasig City - Phoenix, Philippines"
-  },
-  {
    "id": "e2a7c2f478",
    "kind": "role",
    "company": "Posh",
@@ -21762,10 +21742,10 @@
    "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/New-York-New-York/Vice-President--Global-Head-of-Talent-Strategy---Development_R26_2645",
    "comp": "",
    "added": "2026-12-31",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
-   "closedStreak": 1
+   "reason": "page says: page you are looking for doesn't exist",
+   "closedStreak": 2
   },
   {
    "id": "c92dfa2330",
@@ -21846,19 +21826,6 @@
    "pageLocation": "New York, New York, United States"
   },
   {
-   "id": "36d6241989",
-   "kind": "role",
-   "company": "Asana",
-   "title": "Head of Technical Recruiting",
-   "location": "Hybrid (Vancouver, BC)",
-   "url": "https://asana.com/jobs/apply/8049872",
-   "comp": "CA$187K-$220K",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
    "id": "1cf7a61d3e",
    "kind": "role",
    "company": "Asana",
@@ -21867,9 +21834,10 @@
    "url": "https://asana.com/jobs/apply/8028603",
    "comp": "",
    "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-31",
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "aa803d18f0",
@@ -21880,9 +21848,10 @@
    "url": "https://asana.com/jobs/apply/8065753",
    "comp": "",
    "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "unverifiable",
+   "lastChecked": "2026-12-31",
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "981724c101",
@@ -21893,295 +21862,91 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7075592",
    "comp": "",
    "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "closed",
+   "lastChecked": "2026-12-31",
+   "reason": "no longer in the employer's job feed",
+   "feed": "greenhouse:doordashusa",
+   "notInFeed": "2026-12-31"
   },
   {
-   "id": "86c6ee0c1d",
+   "id": "f01cd2d662",
    "kind": "role",
-   "company": "Avegant",
-   "title": "Head of People",
-   "location": "Hybrid (San Mateo, CA)",
-   "url": "https://job-boards.greenhouse.io/avegantcorp/jobs/5150861008",
+   "company": "KIPP",
+   "title": "Director of Talent Acquisition",
+   "location": "San Antonio, TX, us",
+   "url": "https://jobs.smartrecruiters.com/kipp/744000167966889",
    "comp": "",
    "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "smartrecruiters:kipp",
+   "inFeed": "2026-12-31",
+   "pageTitle": "Sorry, Internet Explorer 11 is no longer supported by SmartRecruiters",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-31"
   },
   {
-   "id": "531a97dadb",
+   "id": "7f435d1c1a",
    "kind": "role",
-   "company": "Wellist",
-   "title": "Chief People Officer",
-   "location": "Boston (hybrid)",
-   "url": "https://job-boards.greenhouse.io/wellist/jobs/8431772002",
+   "company": "KIPP",
+   "title": "Director of Talent Acquisition",
+   "location": "Dallas, TX, us",
+   "url": "https://jobs.smartrecruiters.com/kipp/744000167966302",
    "comp": "",
    "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "smartrecruiters:kipp",
+   "inFeed": "2026-12-31",
+   "pageTitle": "Sorry, Internet Explorer 11 is no longer supported by SmartRecruiters",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-31"
   },
   {
-   "id": "29bbdea91b",
+   "id": "6a6d6d29f9",
    "kind": "role",
-   "company": "Conductor",
-   "title": "Head of Human Resources",
-   "location": "On-site (New York, NY)",
-   "url": "https://job-boards.greenhouse.io/conductor/jobs/7078709",
+   "company": "KIPP",
+   "title": "Director of Talent Acquisition",
+   "location": "Austin, TX, us",
+   "url": "https://jobs.smartrecruiters.com/kipp/744000167966829",
    "comp": "",
    "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "smartrecruiters:kipp",
+   "inFeed": "2026-12-31",
+   "pageTitle": "Sorry, Internet Explorer 11 is no longer supported by SmartRecruiters",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-31"
   },
   {
-   "id": "318ae62486",
+   "id": "3b71081f9f",
    "kind": "role",
-   "company": "Gametime",
-   "title": "Chief People Officer",
-   "location": "Remote",
-   "url": "https://jobs.lever.co/gametime/6710eb48-3de8-4f37-b272-7a321d76e1c9",
+   "company": "KIPP",
+   "title": "Director of Talent Acquisition",
+   "location": "Houston, TX, us",
+   "url": "https://jobs.smartrecruiters.com/kipp/744000167965997",
    "comp": "",
    "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "b09f63a10a",
-   "kind": "role",
-   "company": "Backstory (People.ai)",
-   "title": "VP of People",
-   "location": "Remote",
-   "url": "https://jobs.lever.co/people-ai/145cfacf-3f14-4d32-8a63-8b04c7e83908",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0313fdc598",
-   "kind": "role",
-   "company": "Greenhouse",
-   "title": "VP, Talent",
-   "location": "Remote (US)",
-   "url": "https://job-boards.greenhouse.io/greenhouse/jobs/7875615",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "91430c9eb0",
-   "kind": "role",
-   "company": "GitLab",
-   "title": "Senior Director, People Business Partner",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8592710002",
-   "comp": "$184,800-$380,400",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "29d3005a1b",
-   "kind": "role",
-   "company": "Arize AI",
-   "title": "Director of People Operations",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/arizeai/jobs/5799341004",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "2aeafd75a9",
-   "kind": "role",
-   "company": "Baidu USA",
-   "title": "Head of Human Resources",
-   "location": "On-site (Mountain View, CA)",
-   "url": "https://job-boards.greenhouse.io/baidu/jobs/7344738",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "8a2b77ff35",
-   "kind": "role",
-   "company": "DomainTools",
-   "title": "VP, People",
-   "location": "Remote",
-   "url": "https://apply.workable.com/domain-tools/jobs/view/625C094638",
-   "comp": "$175K–$275K",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "4d24729366",
-   "kind": "role",
-   "company": "DomainTools",
-   "title": "VP, People",
-   "location": "Remote",
-   "url": "https://apply.workable.com/domain-tools/jobs/view/F1D6917813",
-   "comp": "$175K–$275K",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "15e17d94ad",
-   "kind": "role",
-   "company": "Versa Networks",
-   "title": "VP of People & HR",
-   "location": "Santa Clara, CA",
-   "url": "https://apply.workable.com/versa-networks/jobs/view/86DCA3DCD1",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "13f9e79e35",
-   "kind": "role",
-   "company": "Smartsheet",
-   "title": "Senior Director, Talent Experience",
-   "location": "",
-   "url": "https://www.smartsheet.com/careers/position/8191572/senior-director-talent-experience",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "53d04cce36",
-   "kind": "role",
-   "company": "Asana",
-   "title": "Head of People Partners, R&D",
-   "location": "",
-   "url": "https://asana.com/jobs/apply/8072574",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "6f188bf006",
-   "kind": "role",
-   "company": "Expedia Group",
-   "title": "Senior Director, Talent Strategy Partner",
-   "location": "Seattle, WA",
-   "url": "https://careers.expediagroup.com/job/talent-strategy-partner-senior-director/seattle-wa/R-105725/",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "8cb8945dbc",
-   "kind": "role",
-   "company": "Expedia Group",
-   "title": "Director, HR Business Partner - Product & Tech",
-   "location": "Seattle, WA",
-   "url": "https://careers.expediagroup.com/job/director-hr-business-partner-product-amp-tech/seattle-WA/R-98794",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "0899078f16",
-   "kind": "role",
-   "company": "Procore Technologies",
-   "title": "Director, HR Portfolio",
-   "location": "",
-   "url": "https://jobs.smartrecruiters.com/ProcoreTechnologies/744000033755208",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "56b55718f7",
-   "kind": "role",
-   "company": "Procore Technologies",
-   "title": "Director, People Analytics",
-   "location": "",
-   "url": "https://jobs.smartrecruiters.com/ProcoreTechnologies/744000037930993",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "2e8f124983",
-   "kind": "role",
-   "company": "Procore",
-   "title": "Sr. Director, HRBP G&A",
-   "location": "",
-   "url": "https://smartrecruiters.com/ProcoreTechnologies/744000018699539",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "95e4c395a3",
-   "kind": "role",
-   "company": "Etsy",
-   "title": "Director, People Systems and Technology",
-   "location": "New York, NY",
-   "url": "https://careers.etsy.com/jobs/director-people-systems-and-technology-new-york-united-states",
-   "comp": "$183k-$237k",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "5f535bbdfd",
-   "kind": "role",
-   "company": "Procore",
-   "title": "Director, Talent Operations & Analytics",
-   "location": "Austin, TX",
-   "url": "https://careers.procore.com/jobs/director-talent-operations-analytics-austin-tx-united-states",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
-  },
-  {
-   "id": "ff19a60692",
-   "kind": "role",
-   "company": "FitXR",
-   "title": "Head of People and Talent",
-   "location": "",
-   "url": "https://fitxr-1642768457.teamtailor.com/jobs/5017831-head-of-people-and-talent",
-   "comp": "",
-   "added": "2026-12-31",
-   "status": "new",
-   "lastChecked": null,
-   "reason": null
+   "status": "live",
+   "lastChecked": "2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
+   "source": "feed",
+   "feed": "smartrecruiters:kipp",
+   "inFeed": "2026-12-31",
+   "pageTitle": "Sorry, Internet Explorer 11 is no longer supported by SmartRecruiters",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2026-12-31"
   }
  ]
 }
