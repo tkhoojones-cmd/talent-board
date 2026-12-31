@@ -244,11 +244,11 @@
    "added": "2026-10-07",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-31",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2026-12-31"
@@ -1222,13 +1222,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2026-12-31",
    "pageTitle": "Senior Director Talent Management",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-31",
    "pageLocation": "Atlanta, GA, United States of America"
   },
@@ -1463,13 +1463,13 @@
    "added": "2026-10-08",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
    "source": "feed",
    "feed": "workday:pru:Careers",
    "inFeed": "2026-12-31",
    "pageTitle": "VP, Wealth Management Recruiting - Prudential Wealth Advisors (Virtual)",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-31",
    "pageLocation": "1270 Avenue of the Americas, New York, NY, United States of America",
    "notInFeed": "2026-12-31"
@@ -3785,18 +3785,17 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Operations-and-Technology_261000677",
    "comp": "",
    "added": "2026-10-14",
-   "status": "closed",
-   "lastChecked": "2026-12-30",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-31",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:citi:2",
-   "inFeed": "2026-12-29",
+   "inFeed": "2026-12-31",
    "pageTitle": "Head of Early Career Talent for Operations and Technology",
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2026-12-29",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-30"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
   {
    "id": "cbb49c7758",
@@ -4686,7 +4685,7 @@
    "failStreak": 1,
    "lastLive": "2026-10-29",
    "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "639269755f",
@@ -5043,7 +5042,7 @@
    "failStreak": 0,
    "lastLive": "2026-12-24",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "cb4033cd48",
@@ -6091,7 +6090,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2026-12-31",
-   "closedStreak": 334
+   "closedStreak": 335
   },
   {
    "id": "681b5a5acb",
@@ -9115,7 +9114,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2026-12-31",
-   "closedStreak": 267
+   "closedStreak": 268
   },
   {
    "id": "bad760ffba",
@@ -9156,7 +9155,7 @@
    "compMax": 505700,
    "pageTitle": "VP, People Business Partners &amp; Talent Development",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-31",
    "pageLocation": "Toronto, Canada"
   },
@@ -9785,18 +9784,17 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Assoc-Director--Global-Learning-Enablement---Employee-Engagement_R0056151-2",
    "comp": "",
    "added": "2026-11-18",
-   "status": "closed",
+   "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "no longer in the employer's job feed",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
-   "inFeed": "2026-12-30",
+   "inFeed": "2026-12-31",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 2,
-   "lastLive": "2026-12-30",
-   "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2026-12-31"
+   "failStreak": 0,
+   "lastLive": "2026-12-31",
+   "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
    "id": "91ec92b6dd",
@@ -13506,7 +13504,7 @@
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Executive Talent Practice Leader",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-31",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -13902,16 +13900,16 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Santa-Monica/Executive-Director--Human-Resources---Kite_R0057167-3",
    "comp": "",
    "added": "2026-12-16",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
-   "failStreak": 1,
-   "lastLive": "2026-12-30",
+   "failStreak": 0,
+   "lastLive": "2026-12-31",
    "pageLocation": "US - CA - Santa Monica, United States of America"
   },
   {
@@ -14059,9 +14057,9 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/HR-Compensation-Advisor---VP_261011829-1",
    "comp": "",
    "added": "2026-12-18",
-   "status": "live",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "reason": "no longer in the employer's job feed",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-30",
@@ -14069,7 +14067,8 @@
    "closedStreak": 0,
    "failStreak": 1,
    "lastLive": "2026-12-31",
-   "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America"
+   "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America",
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "ea398e89da",
@@ -15356,7 +15355,8 @@
    "lastLive": "2026-12-30",
    "pageLocation": "US - Massachusetts (Acton - Office), United States of America",
    "feed": "workday:insulet:insuletcareers",
-   "inFeed": "2026-12-30"
+   "inFeed": "2026-12-30",
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "cccebc1693",
@@ -15399,7 +15399,7 @@
    "added": "2026-12-22",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -15559,14 +15559,14 @@
    "url": "https://breakthru.wd5.myworkdayjobs.com/en-US/BBG-US/job/Senior-Director--Talent---People-Analytics_R0044033",
    "comp": "$184,000 - $230,000",
    "added": "2026-12-22",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "compMax": 230000,
    "pageTitle": "Senior Director, Talent Management &amp; People Analytics",
    "closedStreak": 0,
-   "failStreak": 4,
-   "lastLive": "2026-12-28",
+   "failStreak": 0,
+   "lastLive": "2026-12-31",
    "pageLocation": "New York NY USA, United States of America",
    "feed": "workday:breakthru:BBG-US",
    "inFeed": "2026-12-31"
@@ -16168,7 +16168,7 @@
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Corporate Director, Executive Talent Acquisition",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-31",
    "pageLocation": "USA - FL - Fort Lauderdale, United States of America"
   },
@@ -16233,7 +16233,8 @@
    "pageTitle": "Team Lead HR Advisory",
    "failStreak": 4,
    "lastLive": "2026-12-29",
-   "pageLocation": "Tyson on Thompson - Springdale, Arkansas, United States of America"
+   "pageLocation": "Tyson on Thompson - Springdale, Arkansas, United States of America",
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "81e74a4c2a",
@@ -16377,7 +16378,7 @@
    "reason": "HTTP 429",
    "closedStreak": 0,
    "feed": "workday:barrywehmiller:BWCareers",
-   "inFeed": "2026-12-29"
+   "inFeed": "2026-12-31"
   },
   {
    "id": "b430531539",
@@ -16651,7 +16652,7 @@
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "McGill University - Appointment of Vice-President (People &amp; Culture) (apply using link within text)",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-31",
    "pageLocation": "James Admin. Bldg., Canada"
   },
@@ -16977,7 +16978,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -16991,7 +16992,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -17169,7 +17170,7 @@
    "added": "2026-12-23",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -17413,13 +17414,13 @@
    "added": "2026-12-23",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
    "source": "feed",
    "feed": "workday:aritzia:External",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "People &amp; Culture - Director, Talent Management, Supply Chain",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-31",
    "pageLocation": "North Las Vegas, NV, United States (DC04), United States of America",
    "notInFeed": "2026-12-31"
@@ -17474,7 +17475,8 @@
    "source": "feed",
    "feed": "workday:sec:Samsung_Careers",
    "inFeed": "2026-12-31",
-   "closedStreak": 0
+   "closedStreak": 0,
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "6cb4ee3669",
@@ -18197,12 +18199,12 @@
    "url": "https://tti.wd1.myworkdayjobs.com/en-US/Milwaukee/job/VP-Talent-Technology_R76742-1",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:tti:Milwaukee",
-   "notInFeed": "2026-12-30"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "c7d2d5ce99",
@@ -18229,12 +18231,12 @@
    "url": "https://barrywehmiller.wd1.myworkdayjobs.com/en-CA/BWCareers/job/Executive-Vice-President--People---Platform_R019177",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:barrywehmiller:BWCareers",
-   "notInFeed": "2026-12-29"
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "a84078ad73",
@@ -18383,7 +18385,7 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "no Apply control found",
+   "reason": "HTTP 429",
    "closedStreak": 0
   },
   {
@@ -18413,7 +18415,7 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -18427,7 +18429,7 @@
    "added": "2026-12-24",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -18701,14 +18703,14 @@
    "added": "2026-12-24",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:blackstone:BX_External_Site",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "compMax": 225000,
    "pageTitle": "Talent Partner, VP",
-   "failStreak": 2,
+   "failStreak": 0,
    "lastLive": "2026-12-31",
    "pageLocation": "New Jersey, United States of America"
   },
@@ -18721,17 +18723,18 @@
    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/VP-People--Enterprise-Operations_3147272-2",
    "comp": "",
    "added": "2026-12-24",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:hp:ExternalCareerSite",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Vice President, People Organization (Enterprise Operations)",
-   "failStreak": 4,
-   "lastLive": "2026-12-30",
-   "pageLocation": "TEX01 - Houston, Texas (TEX01), United States of America"
+   "failStreak": 0,
+   "lastLive": "2026-12-31",
+   "pageLocation": "TEX01 - Houston, Texas (TEX01), United States of America",
+   "notInFeed": "2026-12-31"
   },
   {
    "id": "760483f107",
@@ -18760,18 +18763,17 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Early-Career-Talent-for-Banking_261002549",
    "comp": "",
    "added": "2026-12-24",
-   "status": "closed",
-   "lastChecked": "2026-12-30",
-   "reason": "no longer in the employer's job feed",
+   "status": "unverifiable",
+   "lastChecked": "2026-12-31",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:citi:2",
-   "inFeed": "2026-12-29",
+   "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Head of Early Career Talent for Banking",
    "failStreak": 0,
    "lastLive": "2026-12-29",
-   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America",
-   "notInFeed": "2026-12-30"
+   "pageLocation": "388 GREENWICH STREET - TOWER, United States of America"
   },
   {
    "id": "3c72fcc00b",
@@ -19318,7 +19320,7 @@
    "inFeed": "2026-12-31",
    "pageTitle": "Senior Director, Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-31",
    "pageLocation": "Office: US - New York, United States of America"
   },
@@ -19369,12 +19371,12 @@
    "added": "2026-12-25",
    "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "HTTP 429",
    "feed": "workday:cni:CNI",
    "inFeed": "2026-12-31",
    "compMax": 235000,
    "pageTitle": "Vice President of Human Resources",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "failStreak": 4,
    "lastLive": "2026-12-28",
    "pageLocation": "Remote, United States of America"
@@ -19870,7 +19872,7 @@
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Director, Talent Acquisition",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2026-12-31",
    "pageLocation": "09500 - Florida Remote, United States of America"
   },
@@ -20052,7 +20054,7 @@
    "source": "feed",
    "feed": "lever:revi",
    "inFeed": "2026-12-31",
-   "closedStreak": 26
+   "closedStreak": 27
   },
   {
    "id": "60ca9a2b3b",
@@ -20094,7 +20096,7 @@
    "closedStreak": 0,
    "compMax": 185000,
    "pageTitle": "Vice President - Human Resources (HR Operations, Payroll &amp; Benefits)",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-31",
    "pageLocation": "New York, United States of America",
    "notInFeed": "2026-12-30"
@@ -20394,13 +20396,13 @@
    "added": "2026-12-28",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
    "source": "feed",
    "feed": "workday:uobgroup:UOBExternal",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "VP, Learning &amp; Development",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2026-12-31",
    "pageLocation": "Bangkok (City Area), Thailand"
   },
@@ -20817,10 +20819,10 @@
    "url": "https://careers.adtalem.com/job/vice-president-human-resources-hybrid-in-chicago-jid-2238",
    "comp": "",
    "added": "2026-12-29",
-   "status": "new",
+   "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": null,
-   "closedStreak": 0
+   "reason": "looked closed once, rechecking: HTTP 404",
+   "closedStreak": 1
   },
   {
    "id": "69780949fe",
@@ -21218,13 +21220,13 @@
    "added": "2026-12-29",
    "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:cvshealth:CVS_Health_Careers",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Talent Partner - Corporate Functions",
-   "failStreak": 1,
+   "failStreak": 0,
    "lastLive": "2026-12-31",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America",
    "notInFeed": "2026-12-31"
@@ -21479,15 +21481,15 @@
    "url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Westlake-TX/Head-of-University-and-Early-Career-Talent_2137898-2",
    "comp": "",
    "added": "2026-12-30",
-   "status": "live",
+   "status": "unverifiable",
    "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:fmr:FidelityCareers",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Head of University and Early Career Talent",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-31",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   },
@@ -21752,14 +21754,19 @@
    "kind": "role",
    "company": "Visa",
    "title": "Senior Director, People Business Partner (Legal, Ethics & Compliance)",
-   "location": "",
+   "location": "San Francisco, CA, United States of America",
    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/Senior-Director--People-Business-Partner--Legal--Ethics---Compliance-_REF091419W",
-   "comp": "$173,200-$326,100",
+   "comp": "$173,200 to $326,100",
    "added": "2026-12-31",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2026-12-31",
-   "reason": "HTTP 429",
-   "closedStreak": 0
+   "reason": "opened normally with an Apply control",
+   "closedStreak": 0,
+   "compMax": 326100,
+   "pageTitle": "Senior Director, People Business Partner (Legal, Ethics &amp; Compliance)",
+   "failStreak": 0,
+   "lastLive": "2026-12-31",
+   "pageLocation": "San Francisco, CA, United States of America"
   },
   {
    "id": "edec754731",
