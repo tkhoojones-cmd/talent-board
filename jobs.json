@@ -248,7 +248,7 @@
    "pageLocation": "Westminster, CO, United States of America",
    "pageTitle": "Head of Talent Acquisition",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2027-01-01",
    "feed": "workday:maxar:Vantor",
    "inFeed": "2027-01-01"
@@ -1220,16 +1220,16 @@
    "url": "https://manh.wd5.myworkdayjobs.com/External/job/Atlanta-GA/Senior-Director-Talent-Management_16995",
    "comp": "",
    "added": "2026-10-08",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2027-01-01",
-   "reason": "looked closed once, rechecking: page says: page you are looking for doesn't exist",
+   "reason": "in the employer's job feed today and the page shows the role",
    "source": "feed",
    "feed": "workday:manh:External",
    "inFeed": "2027-01-01",
    "pageTitle": "Senior Director Talent Management",
-   "closedStreak": 1,
+   "closedStreak": 0,
    "failStreak": 0,
-   "lastLive": "2026-12-31",
+   "lastLive": "2027-01-01",
    "pageLocation": "Atlanta, GA, United States of America"
   },
   {
@@ -5031,15 +5031,15 @@
    "comp": "",
    "added": "2026-10-23",
    "status": "live",
-   "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2026-12-31",
+   "lastChecked": "2027-01-01",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:citi:2",
    "inFeed": "2026-12-31",
    "pageTitle": "Head of Talent Planning",
-   "closedStreak": 1,
-   "failStreak": 2,
-   "lastLive": "2026-12-31",
+   "closedStreak": 0,
+   "failStreak": 0,
+   "lastLive": "2027-01-01",
    "pageLocation": "5900 HURONTARIO STREET MISSISSAUGA, Canada"
   },
   {
@@ -6088,7 +6088,7 @@
    "source": "feed",
    "feed": "ashby:greptile",
    "inFeed": "2027-01-01",
-   "closedStreak": 338
+   "closedStreak": 339
   },
   {
    "id": "681b5a5acb",
@@ -9112,7 +9112,7 @@
    "source": "feed",
    "feed": "ashby:turnkey",
    "inFeed": "2027-01-01",
-   "closedStreak": 271
+   "closedStreak": 272
   },
   {
    "id": "bad760ffba",
@@ -9784,16 +9784,15 @@
    "added": "2026-11-18",
    "status": "live",
    "lastChecked": "2027-01-01",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2027-01-01",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2027-01-01",
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
    "closedStreak": 0,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2027-01-01",
-   "pageLocation": "US - CA - Foster City, United States of America",
-   "notInFeed": "2027-01-01"
+   "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
    "id": "91ec92b6dd",
@@ -13899,15 +13898,15 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Santa-Monica/Executive-Director--Human-Resources---Kite_R0057167-3",
    "comp": "",
    "added": "2026-12-16",
-   "status": "live",
-   "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "status": "unverifiable",
+   "lastChecked": "2027-01-01",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:gilead:gileadcareers",
    "inFeed": "2027-01-01",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Human Resources - Kite",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-31",
    "pageLocation": "US - CA - Santa Monica, United States of America"
   },
@@ -14064,7 +14063,7 @@
    "inFeed": "2026-12-31",
    "pageTitle": "HR Compensation Advisor - VP",
    "closedStreak": 0,
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2027-01-01",
    "pageLocation": "3800 CITIGROUP CENTER DRIVE BUILDING A TAMPA, United States of America"
   },
@@ -15526,7 +15525,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:pernodricard:pernod-ricard",
-   "notInFeed": "2026-12-31"
+   "notInFeed": "2027-01-01"
   },
   {
    "id": "daa5f7b8ab",
@@ -15557,13 +15556,13 @@
    "url": "https://breakthru.wd5.myworkdayjobs.com/en-US/BBG-US/job/Senior-Director--Talent---People-Analytics_R0044033",
    "comp": "$184,000 - $230,000",
    "added": "2026-12-22",
-   "status": "live",
-   "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "status": "unverifiable",
+   "lastChecked": "2027-01-01",
+   "reason": "HTTP 429",
    "compMax": 230000,
    "pageTitle": "Senior Director, Talent Management &amp; People Analytics",
    "closedStreak": 0,
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-31",
    "pageLocation": "New York NY USA, United States of America",
    "feed": "workday:breakthru:BBG-US",
@@ -16166,7 +16165,7 @@
    "inFeed": "2027-01-01",
    "closedStreak": 0,
    "pageTitle": "Corporate Director, Executive Talent Acquisition",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-31",
    "pageLocation": "USA - FL - Fort Lauderdale, United States of America"
   },
@@ -16187,7 +16186,7 @@
    "inFeed": "2027-01-01",
    "closedStreak": 0,
    "pageTitle": "Director of People - EC",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-31",
    "pageLocation": "BRB - St. Peter, Barbados, Barbados"
   },
@@ -16208,7 +16207,7 @@
    "inFeed": "2027-01-01",
    "closedStreak": 0,
    "pageTitle": "Director, People - EC",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-31",
    "pageLocation": "USA - FL - Tampa, United States of America"
   },
@@ -16223,13 +16222,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2027-01-01",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2027-01-01",
    "source": "feed",
    "feed": "workday:tysonfoods:TSN",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Team Lead HR Advisory",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2027-01-01",
    "pageLocation": "Tyson on Thompson - Springdale, Arkansas, United States of America",
    "notInFeed": "2026-12-31"
@@ -16644,13 +16643,13 @@
    "added": "2026-12-22",
    "status": "live",
    "lastChecked": "2027-01-01",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2027-01-01",
    "source": "feed",
    "feed": "workday:mcgill:mcgill_careers",
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "McGill University - Appointment of Vice-President (People &amp; Culture) (apply using link within text)",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2027-01-01",
    "pageLocation": "James Admin. Bldg., Canada"
   },
@@ -17552,7 +17551,7 @@
    "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:pernodricard:pernod-ricard",
-   "inFeed": "2026-12-31",
+   "inFeed": "2027-01-01",
    "closedStreak": 0,
    "pageTitle": "Director, Talent Acquisition Strategy",
    "failStreak": 0,
@@ -18198,7 +18197,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:tti:Milwaukee",
-   "notInFeed": "2026-12-31"
+   "notInFeed": "2027-01-01"
   },
   {
    "id": "c7d2d5ce99",
@@ -18294,7 +18293,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:weareeverise:EveriseCareers",
-   "notInFeed": "2026-12-31"
+   "notInFeed": "2027-01-01"
   },
   {
    "id": "9f944bd473",
@@ -18307,11 +18306,11 @@
    "added": "2026-12-24",
    "status": "live",
    "lastChecked": "2027-01-01",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2027-01-01",
    "closedStreak": 0,
    "compMax": 250000,
    "pageTitle": "Senior Vice President - Lateral Recruiting Lead",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2027-01-01",
    "pageLocation": "New York, United States of America",
    "feed": "workday:pjtpartners:Careers",
@@ -18346,7 +18345,7 @@
    "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:pernodricard:pernod-ricard",
-   "notInFeed": "2026-12-31",
+   "notInFeed": "2027-01-01",
    "pageTitle": "Director, Talent Acquisition Strategy",
    "failStreak": 0,
    "lastLive": "2026-12-31",
@@ -18695,16 +18694,16 @@
    "url": "https://blackstone.wd1.myworkdayjobs.com/BX_External_Site/job/New-Jersey/Talent-Partner--VP_42443",
    "comp": "$160,000 - $225,000",
    "added": "2026-12-24",
-   "status": "live",
-   "lastChecked": "2026-12-31",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
+   "status": "unverifiable",
+   "lastChecked": "2027-01-01",
+   "reason": "HTTP 429",
    "source": "feed",
    "feed": "workday:blackstone:BX_External_Site",
    "inFeed": "2027-01-01",
    "closedStreak": 0,
    "compMax": 225000,
    "pageTitle": "Talent Partner, VP",
-   "failStreak": 3,
+   "failStreak": 4,
    "lastLive": "2026-12-31",
    "pageLocation": "New Jersey, United States of America"
   },
@@ -19364,7 +19363,8 @@
    "closedStreak": 0,
    "failStreak": 0,
    "lastLive": "2027-01-01",
-   "pageLocation": "Ames, United States of America"
+   "pageLocation": "Ames, United States of America",
+   "notInFeed": "2027-01-01"
   },
   {
    "id": "3160807647",
@@ -19450,7 +19450,7 @@
    "added": "2026-12-25",
    "status": "unverifiable",
    "lastChecked": "2027-01-01",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -19464,7 +19464,7 @@
    "added": "2026-12-25",
    "status": "unverifiable",
    "lastChecked": "2027-01-01",
-   "reason": "HTTP 429",
+   "reason": "HTTP 500",
    "closedStreak": 0
   },
   {
@@ -19508,12 +19508,12 @@
    "url": "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Vice-President--People-Business-Partner---Pernod-Ricard-North-America_JR-054741",
    "comp": "$226,600 to $283,200",
    "added": "2026-12-25",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2027-01-01",
-   "reason": "HTTP 429",
+   "reason": "no longer in the employer's job feed",
    "closedStreak": 0,
    "feed": "workday:pernodricard:pernod-ricard",
-   "notInFeed": "2026-12-31"
+   "notInFeed": "2027-01-01"
   },
   {
    "id": "1b27853829",
@@ -19545,7 +19545,7 @@
    "reason": "kept: last check failed (HTTP 429); last confirmed 2026-12-31",
    "pageTitle": "Senior Director, Integrated Talent and People Strategy - FT - Days - Human Resources @ MV",
    "closedStreak": 0,
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-31",
    "pageLocation": "Mountain View, CA, United States of America"
   },
@@ -19757,13 +19757,13 @@
    "added": "2026-12-25",
    "status": "live",
    "lastChecked": "2027-01-01",
-   "reason": "kept: last check failed (HTTP 429); last confirmed 2027-01-01",
+   "reason": "kept: last check failed (page had almost no text (blocked or not rendered)); last confirmed 2027-01-01",
    "source": "feed",
    "feed": "workday:galderma:External",
    "inFeed": "2027-01-01",
    "closedStreak": 0,
    "pageTitle": "Head of HR EMEA",
-   "failStreak": 1,
+   "failStreak": 2,
    "lastLive": "2027-01-01",
    "pageLocation": "Frankfurt, Germany"
   },
@@ -19879,13 +19879,13 @@
    "added": "2026-12-26",
    "status": "live",
    "lastChecked": "2027-01-01",
-   "reason": "in the employer's job feed today and the page shows the role",
+   "reason": "kept: last check failed (HTTP 429); last confirmed 2027-01-01",
    "source": "feed",
    "feed": "workday:davita:dkc_external",
    "inFeed": "2027-01-01",
    "closedStreak": 0,
    "pageTitle": "Director, Talent Acquisition",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2027-01-01",
    "pageLocation": "09500 - Florida Remote, United States of America"
   },
@@ -20066,7 +20066,7 @@
    "source": "feed",
    "feed": "lever:revi",
    "inFeed": "2027-01-01",
-   "closedStreak": 30
+   "closedStreak": 31
   },
   {
    "id": "60ca9a2b3b",
@@ -20416,7 +20416,8 @@
    "pageTitle": "VP, Learning &amp; Development",
    "failStreak": 4,
    "lastLive": "2026-12-31",
-   "pageLocation": "Bangkok (City Area), Thailand"
+   "pageLocation": "Bangkok (City Area), Thailand",
+   "notInFeed": "2027-01-01"
   },
   {
    "id": "f1d64269b3",
@@ -20641,7 +20642,7 @@
    "failStreak": 4,
    "lastLive": "2026-12-29",
    "pageLocation": "Molino, Philippines",
-   "notInFeed": "2026-12-31"
+   "notInFeed": "2027-01-01"
   },
   {
    "id": "c35599e9fd",
@@ -20695,16 +20696,16 @@
    "url": "https://gilead.wd1.myworkdayjobs.com/gileadhotjobcareers/job/United-States---California---Foster-City/Assoc-Director--Global-Learning-Enablement---Employee-Engagement_R0056151",
    "comp": "",
    "added": "2026-12-28",
-   "status": "unverifiable",
+   "status": "live",
    "lastChecked": "2027-01-01",
-   "reason": "HTTP 429",
+   "reason": "opened normally with an Apply control",
    "source": "feed",
    "feed": "workday:gilead:gileadhotjobcareers",
    "inFeed": "2026-12-28",
    "closedStreak": 0,
    "pageTitle": "Assoc Director, Global Learning Enablement &amp; Employee Engagement",
-   "failStreak": 4,
-   "lastLive": "2026-12-29",
+   "failStreak": 0,
+   "lastLive": "2027-01-01",
    "pageLocation": "US - CA - Foster City, United States of America"
   },
   {
@@ -21239,7 +21240,7 @@
    "inFeed": "2026-12-31",
    "closedStreak": 0,
    "pageTitle": "Executive Director, Talent Partner - Corporate Functions",
-   "failStreak": 2,
+   "failStreak": 3,
    "lastLive": "2026-12-31",
    "pageLocation": "Hartford-Farmington Ave Rogers, United States of America"
   },
@@ -21495,13 +21496,13 @@
    "added": "2026-12-30",
    "status": "live",
    "lastChecked": "2027-01-01",
-   "reason": "opened normally with an Apply control",
+   "reason": "kept: last check failed (looked closed once, rechecking: page says: page you are looking for doesn't exist); last confirmed 2027-01-01",
    "source": "feed",
    "feed": "workday:fmr:FidelityCareers",
    "inFeed": "2026-12-31",
-   "closedStreak": 0,
+   "closedStreak": 1,
    "pageTitle": "Head of University and Early Career Talent",
-   "failStreak": 0,
+   "failStreak": 1,
    "lastLive": "2027-01-01",
    "pageLocation": "One Destiny Way, Westlake TX, United States of America"
   },
@@ -21759,7 +21760,9 @@
    "status": "closed",
    "lastChecked": "2026-12-31",
    "reason": "page says: page you are looking for doesn't exist",
-   "closedStreak": 2
+   "closedStreak": 2,
+   "feed": "workday:ameriprise:Ameriprise",
+   "notInFeed": "2027-01-01"
   },
   {
    "id": "c92dfa2330",
@@ -22022,10 +22025,10 @@
    "url": "https://pur.recruitee.com/o/chief-people-officer",
    "comp": "",
    "added": "2027-01-01",
-   "status": "unverifiable",
+   "status": "closed",
    "lastChecked": "2027-01-01",
-   "reason": "looked closed once, rechecking: HTTP 404",
-   "closedStreak": 1
+   "reason": "HTTP 404",
+   "closedStreak": 2
   },
   {
    "id": "e70557b5b6",
